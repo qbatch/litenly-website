@@ -5,7 +5,7 @@ import PageHeader from '../components/PageHeader.astro';
 import { site } from '../data/site';
 
 // Change this date whenever the policy text changes.
-const updated = { iso: '2026-11-27', label: '27 November 2026' };
+const updated = { iso: '2026-12-03', label: '3 December 2026' };
 
 const sections = [
   ['introduction', 'Introduction'],
@@ -26,7 +26,7 @@ const sections = [
 const num = (id: string) => sections.findIndex(([s]) => s === id) + 1;
 const title = (id: string) => `${num(id)}. ${sections[num(id) - 1][1]}`;
 ---
-<MainLayout title="Privacy Policy | Litenly" description="How Litenly handles your photos, documents and app data on your iPhone, and what this website collects.">
+<MainLayout title="Privacy Policy | Litenly" description="How Litenly handles your photos, videos, documents and app data on your iPhone, and what this website collects.">
   <PageHeader title="Privacy Policy">
     <p>Last updated: <time datetime={updated.iso}>{updated.label}</time></p>
   </PageHeader>
@@ -41,16 +41,17 @@ const title = (id: string) => `${num(id)}. ${sections[num(id) - 1][1]}`;
       <article>
         <h2 id="introduction">{title('introduction')}</h2>
         <p>This policy covers the {site.fullName} app for iPhone and this website. In this policy, “we” and “us” mean the publisher of the app.</p>
-        <p>In short: the app processes your files on your iPhone. It has no user accounts, advertising, analytics tools or crash-reporting tools from third parties, and it does not upload your photos or documents to us.</p>
+        <p>In short: the app processes your files on your iPhone. It has no user accounts, advertising, analytics tools or crash-reporting tools from third parties, and it does not upload your photos, videos or documents to us.</p>
 
         <h2 id="information-we-collect">{title('information-we-collect')}</h2>
         <p>The app does not send information to us. To do its job, it accesses and stores the following <strong>on your device</strong>:</p>
         <ul>
-          <li><strong>Files you choose:</strong> photos, image files and PDF documents that you open for compression.</li>
-          <li><strong>Photo library:</strong> saving the result of a library photo needs Photos access, as do deleting a photo you confirm and using Smart Gallery, which reads the photos you choose, or your library if you scan it.</li>
+          <li><strong>Files you choose:</strong> photos, image files, videos and PDF documents that you open for compression.</li>
+          <li><strong>Photo library:</strong> saving results to Photos needs Photos access, as do deleting an original or a copy you confirm and using Smart Gallery, which reads the photos and videos you choose, or your library if you scan it.</li>
           <li><strong>Image metadata:</strong> details embedded in a file, such as format, dimensions, date and location. How they are handled depends on where the result goes, as described below.</li>
           <li><strong>Compression history:</strong> file names, sizes, dimensions, dates, where a result was saved, copies of compressed outputs and small preview thumbnails.</li>
-          <li><strong>Smart Gallery records:</strong> photo identifiers, file sizes and a record of the jobs, copies and replacements, so the app can verify results and avoid repeating work.</li>
+          <li><strong>Free plan usage records:</strong> kept in your device’s Keychain, as described under Litenly Pro below.</li>
+          <li><strong>Smart Gallery records:</strong> photo and video identifiers, file sizes and a record of the jobs, copies and replacements, so the app can verify results and avoid repeating work.</li>
           <li><strong>Preferences and temporary files:</strong> settings such as appearance, remembered photo choices, reminder and alert settings, and working files created during compression.</li>
         </ul>
 
@@ -59,7 +60,12 @@ const title = (id: string) => `${num(id)}. ${sections[num(id) - 1][1]}`;
           <li><strong>Saved to Files or shared:</strong> for single photos, metadata and location are removed by default. You can choose to keep supported metadata.</li>
           <li><strong>Files already within your limit:</strong> such a file may be used as it is, with its metadata.</li>
           <li><strong>Saved back to your photo library:</strong> a copy made from a library photo keeps the original’s date, location, favourite status and regular albums.</li>
+          <li><strong>Videos:</strong> location metadata is removed from smaller videos.</li>
         </ul>
+
+        <h3>Litenly Pro</h3>
+        <p>Litenly Pro is sold through Apple’s In-App Purchase. Apple processes the payment; Litenly does not receive your payment card or Apple Account details. The app asks Apple’s StoreKit on your device whether you own Litenly Pro.</p>
+        <p>To apply the free plan’s limits, the app keeps usage records in your device’s Keychain: scrambled (hashed) identifiers and dates of completed PDF and video jobs, identifiers of photos and videos processed by Smart Gallery, and the days on which a job succeeded. These records stay on your device, are not sent to us, and are not removed by Clear All Data or by reinstalling the app.</p>
 
         <h2 id="personal-information">{title('personal-information')}</h2>
         <p>The app does not ask for your name, email address, phone number, payment details or an account, and we do not collect them through it. Your files may contain personal information, but it is processed on your device.</p>
@@ -74,15 +80,16 @@ const title = (id: string) => `${num(id)}. ${sections[num(id) - 1][1]}`;
           <li>compressing, resizing, converting and previewing your files;</li>
           <li>estimating possible savings and checking copies and replacements;</li>
           <li>showing history and your settings;</li>
+          <li>applying the free plan’s limits and checking whether you own Litenly Pro;</li>
           <li>sending the local reminders and low-storage alerts you turn on.</li>
         </ul>
 
         <h2 id="storage-security">{title('storage-security')}</h2>
         <p>App data is stored in the app’s private storage on your iPhone and relies on the protections of iOS and your device passcode. Depending on your iOS settings, some app data may be included in device backups, such as iCloud Backup. No method of storage is completely secure.</p>
-        <p>Smart Gallery does not download photos that exist only in iCloud. When you pick a photo with the iOS photo picker, iOS may download it from iCloud so it can be provided to the app.</p>
+        <p>Smart Gallery does not download photos or videos that exist only in iCloud. When you pick a photo with the iOS photo picker, iOS may download it from iCloud so it can be provided to the app.</p>
         <h3>Permissions</h3>
         <ul>
-          <li><strong>Photos:</strong> to save the results of library photos, to delete an original or a copy only after you confirm, and to read the photos used by Smart Gallery. You can change access at any time in iOS Settings.</li>
+          <li><strong>Photos:</strong> to let you choose a photo or video, to save compressed photos and videos, to delete an original or a copy only after you confirm, and in Smart Gallery to find photos and videos that could take less space. You can change access at any time in iOS Settings.</li>
           <li><strong>Notifications:</strong> only for reminders and low-storage alerts. These are created on your device.</li>
           <li><strong>Background refresh:</strong> to check free storage for the optional low-storage alert.</li>
         </ul>
@@ -91,7 +98,7 @@ const title = (id: string) => `${num(id)}. ${sections[num(id) - 1][1]}`;
         <p>This website does not set cookies and uses no tracking technologies. Fonts and images are served with the site. The app does not use tracking technologies or track you across other apps and websites.</p>
 
         <h2 id="third-parties">{title('third-parties')}</h2>
-        <p>The app includes no third-party software libraries or services. It uses features provided by Apple, such as Photos, Files, notifications and the share sheet. Links that open in your browser lead to pages with their own privacy practices.</p>
+        <p>The app includes no third-party software libraries or services. It uses features provided by Apple, such as Photos, Files, In-App Purchase, notifications and the share sheet. Links that open in your browser lead to pages with their own privacy practices.</p>
 
         <h2 id="sharing">{title('sharing')}</h2>
         <p>Because the app does not send your files or app data to us, we do not sell or share them. When you save or share a result, you choose the destination, and that app or service handles it under its own policy.</p>
@@ -103,10 +110,11 @@ const title = (id: string) => `${num(id)}. ${sections[num(id) - 1][1]}`;
           <li>use <strong>Settings, then Clear All Data</strong> to remove history, scan results, settings, reminders and temporary files;</li>
           <li>delete the app to remove its private storage. Existing device backups follow your backup settings.</li>
         </ul>
+        <p>The free plan usage records in the Keychain are the exception: Clear All Data and reinstalling do not remove them.</p>
         <p>These actions do not delete photos or files you saved to Photos, Files or elsewhere. Originals you move to Recently Deleted are managed by Apple Photos. Any server logs recorded by the website host are retained according to that provider’s practices.</p>
 
         <h2 id="your-rights">{title('your-rights')}</h2>
-        <p>You control the data in the app: you can change permissions, delete history, clear all data or delete the app. Depending on where you live, you may have rights to access, correct, delete or restrict the processing of personal data, to object to processing, and to complain to a data protection authority.</p>
+        <p>You control the data in the app: you can change permissions, delete history, clear all data or delete the app, except for the Keychain usage records described above. Depending on where you live, you may have rights to access, correct, delete or restrict the processing of personal data, to object to processing, and to complain to a data protection authority.</p>
 
         <h2 id="children">{title('children')}</h2>
         <p>The app has no accounts and does not send personal information to us.</p>

@@ -7,7 +7,8 @@ import PhoneFrame from '../components/PhoneFrame.astro';
 import Icon, { type IconName } from '../components/Icon.astro';
 import CTA from '../components/CTA.astro';
 import editorShot from '../assets/screens/editor.png';
-import reviewShot from '../assets/screens/review.png';
+import homeShot from '../assets/screens/home.png';
+import videoShot from '../assets/screens/video.png';
 import compareShot from '../assets/screens/compare.png';
 import galleryShot from '../assets/screens/gallery.png';
 import pdfShot from '../assets/screens/pdf.png';
@@ -15,31 +16,38 @@ import imagesPdfShot from '../assets/screens/images-pdf.png';
 import { site, withBase } from '../data/site';
 
 const features: { icon: IconName; title: string; text: string }[] = [
-  { icon: 'target', title: 'Maximum file size first', text: 'Start with a maximum file size, with a recommended value already suggested. Quality stays within it.' },
-  { icon: 'gauge', title: 'Quality you control', text: 'Choose Gentle, Balanced or Smallest, or fine-tune with the slider. Balanced is the default.' },
-  { icon: 'compare', title: 'Compare the result', text: 'The result screen puts the original and the compressed photo side by side.' },
-  { icon: 'crop', title: 'Resize and crop', text: 'Keep the original dimensions, fit within a size, or set exact dimensions with crop options.' },
+  { icon: 'target', title: 'Set a size limit', text: 'Start from a recommended size for a photo or video, or enter your own. Quality controls are there when you want them.' },
+  { icon: 'gauge', title: 'Smaller videos', text: 'Make a video smaller to send or keep, saved as an MP4 no larger than the size you choose.' },
+  { icon: 'compare', title: 'Compare the result', text: 'A photo result puts the original and the compressed version side by side.' },
+  { icon: 'crop', title: 'Resize and crop', text: 'Keep the original size, resize a photo to fit, or use a ready-made crop.' },
   { icon: 'file', title: 'Smaller PDFs', text: 'Selectable text is kept where rewriting the document makes it smaller.' },
   { icon: 'file', title: 'Images to PDF and back', text: 'Put up to 30 pictures into one PDF, or turn PDF pages into JPEG, PNG or HEIC files.' },
-  { icon: 'grid', title: 'Smart Gallery', text: 'Choose photos or scan your full gallery. Scanning changes nothing.' },
-  { icon: 'history', title: 'History', text: 'Look back at your recent compressions, and use Clear All Data when you want a fresh start.' },
+  { icon: 'grid', title: 'Smart Gallery', text: 'Choose photos and videos or scan your full gallery. Scanning changes nothing.' },
+  { icon: 'history', title: 'History and clean-up', text: 'Look back at recent compressions and review originals that are ready to delete.' },
   { icon: 'bell', title: 'Reminders and alerts', text: 'Turn on optional reminders or a low-storage alert. Both are local notifications.' },
 ];
 
 const steps = [
-  { title: 'Set a maximum size', text: 'Choose a photo, then accept the recommended maximum or enter your own. Adjust quality, dimensions or format if you need to.', shot: editorShot, alt: 'Edit Image screen with the maximum file size set to the recommended 1.00 MB and a new size of 932 KB' },
-  { title: 'Choose how to save', text: 'For a library photo, pick Compressed copy or Replace original before compression starts.', shot: reviewShot, alt: 'Review screen offering Compressed copy or Replace original above the Start compression button' },
-  { title: 'Compare the result', text: 'Check the compressed photo against the original on the result screen.', shot: compareShot, alt: 'Result screen with a slider comparing the original and compressed photo of pink flowers' },
+  { title: 'Choose a file', text: 'Pick a photo or video, open a file from Files, or combine pictures into a PDF.', shot: homeShot, alt: 'Home screen with Select Photo, Select Video, Select from Files and Images to PDF' },
+  { title: 'Set a size limit', text: 'Accept the recommended size or enter your own. Adjust quality, dimensions or format if you need to.', shot: editorShot, alt: 'Make Smaller screen with a 200 KB size limit and a new size of 197 KB, 53% smaller than the original' },
+  { title: 'Check and save', text: 'Compare the result with the original, then save it to Photos or Files, or share it.', shot: compareShot, alt: 'Result screen showing 230 KB saved with a slider comparing the original and compressed photo' },
 ];
 
 // Shown around one screenshot: the first three sit on its left, the rest on its right.
 const callouts: { icon: IconName; title: string; text: string }[] = [
-  { icon: 'grid', title: 'Pick what to scan', text: 'Your full gallery, or only the photos you choose.' },
+  { icon: 'grid', title: 'Pick what to scan', text: 'Your full gallery, or only the photos and videos you choose.' },
   { icon: 'shield', title: 'Scanning changes nothing', text: 'Your library stays as it is while Litenly looks.' },
-  { icon: 'gauge', title: 'See the possible saving', text: 'Eligible photos, total size and an estimate.' },
-  { icon: 'target', title: 'Set your plan', text: 'Choose a saving goal, quality and method.' },
-  { icon: 'check', title: 'Review every photo', text: 'Include or skip any of them before you start.' },
-  { icon: 'compare', title: 'Compress them together', text: 'Follow saved, skipped and failed counts.' },
+  { icon: 'gauge', title: 'See the possible saving', text: 'How many photos, their size, and an estimate.' },
+  { icon: 'check', title: 'Review before you start', text: 'Look through the photos and leave any out.' },
+  { icon: 'target', title: 'Choose the quality', text: 'Gentle, Balanced or Aggressive.' },
+  { icon: 'compare', title: 'Keep or replace', text: 'Make smaller copies, or replace the original photos.' },
+];
+
+const plans: [string, string, string][] = [
+  ['Photos', 'Unlimited compression, JPEG and PNG conversion, keeping the photo’s own format, metadata and location removal, original size, ready-made crops and resize to fit', 'Conversion to HEIC from another format, kept metadata, custom size and crop'],
+  ['PDF', '3 successful jobs in any 7 days, with JPEG and PNG pages, original page size, quality and size limit. Images to PDF page, margin and size options are included.', 'Unlimited jobs, HEIC pages, page ranges, other page or picture sizes, transparency'],
+  ['Video', '3 successful videos in total, each up to 60 seconds and 1080p, with HEVC, automatic or removed sound, and size and quality controls', 'No limit on count, length or resolution, H.264, sound bitrate and resolution choices'],
+  ['Smart Gallery', 'Unlimited scanning, 20 photos in total, and 3 videos in total of up to 60 seconds and 1080p', 'Your whole library, with no limit on photos or videos'],
 ];
 
 const benefits = [
@@ -67,7 +75,7 @@ const jsonLd = {
       <div class="section-head">
         <span class="eyebrow">Features</span>
         <h2>Everything you need to slim a file</h2>
-        <p>For a single photo, a PDF or a crowded library.</p>
+        <p>For a single photo or video, a PDF or a crowded library.</p>
       </div>
       <div class="features">
         {features.map((f) => <FeatureCard icon={f.icon} title={f.title}>{f.text}</FeatureCard>)}
@@ -80,7 +88,7 @@ const jsonLd = {
       <div class="section-head">
         <span class="eyebrow">How it works</span>
         <h2>Three steps to a smaller file</h2>
-        <p>From a photo to a smaller file. No sign-up.</p>
+        <p>From a big file to a smaller one. No sign-up.</p>
       </div>
       <ol class="steps">
         {steps.map((s, i) => (
@@ -95,31 +103,49 @@ const jsonLd = {
     </Container>
   </section>
 
-  <section class="section" id="pdf">
+  <section class="section" id="video">
+    <Container class="showcase">
+      <div>
+        <span class="eyebrow">Video</span>
+        <h2>Make a video smaller</h2>
+        <ul class="checks">
+          <li><Icon name="check" /><span><strong>Choose the size.</strong> The result is an MP4 (HEVC, or H.264 with Pro) no larger than your limit. A video already within it is copied.</span></li>
+          <li><Icon name="check" /><span><strong>Location removed.</strong> Location metadata does not go into the smaller video.</span></li>
+          <li><Icon name="check" /><span><strong>Know what changes.</strong> HDR becomes standard range, 3D becomes 2D and only the first audio track is kept. Litenly never deletes the original of a copy that lost any of these.</span></li>
+        </ul>
+        <p><a href={withBase('/support#video-guide')}>Read the video guide</a></p>
+      </div>
+      <div class="shot">
+        <PhoneFrame src={videoShot} alt="Video screen showing a 32.30 MB video with a size limit of 16.15 MB" />
+      </div>
+    </Container>
+  </section>
+
+  <section class="section alt" id="pdf">
     <Container class="showcase">
       <div>
         <span class="eyebrow">PDF tools</span>
         <h2>Shrink, convert and build PDFs</h2>
         <ul class="checks">
           <li><Icon name="check" /><span><strong>Compress a PDF.</strong> Documents with selectable text keep it where that makes them smaller. Scanned documents, and those a rewrite cannot shrink, become page pictures without selectable text.</span></li>
-          <li><Icon name="check" /><span><strong>PDF to images.</strong> Export all pages or a range as JPEG, PNG or HEIC, one file per page.</span></li>
+          <li><Icon name="check" /><span><strong>PDF to images.</strong> Export pages as JPEG, PNG or HEIC, one file per page.</span></li>
           <li><Icon name="check" /><span><strong>Images to PDF.</strong> Reorder up to 30 pictures and choose Fit image, A4 or US Letter pages.</span></li>
         </ul>
         <p><a href={withBase('/support#pdf-guide')}>Read the PDF guide</a></p>
       </div>
       <div class="shot pair">
-        <PhoneFrame src={pdfShot} alt="PDF result screen showing a document reduced from 8.3 MB to 4.1 MB with its text kept" />
-        <PhoneFrame src={imagesPdfShot} alt="Images to PDF screen with four pictures that can be reordered" />
+        <PhoneFrame src={pdfShot} alt="Edit PDF screen showing a 5-page, 182 KB document with an estimated new size of 139 KB" />
+        <PhoneFrame src={imagesPdfShot} alt="Images to PDF screen with three pictures that can be reordered" />
       </div>
     </Container>
   </section>
 
-  <section class="section alt" id="smart-gallery">
+  <section class="section" id="smart-gallery">
     <Container>
       <div class="section-head">
         <span class="eyebrow">Smart Gallery</span>
         <h2>Compress your whole gallery in one run</h2>
-        <p>Scan, choose a plan, review, and compress many photos together. Scanning changes nothing.</p>
+        <p>Scan, choose a plan, review, and compress many photos and videos together. Scanning changes nothing.</p>
       </div>
       <div class="scan">
         {[callouts.slice(0, 3), callouts.slice(3)].map((side, s) => (
@@ -132,19 +158,41 @@ const jsonLd = {
             ))}
           </ol>
         ))}
-        <PhoneFrame src={galleryShot} alt="Smart Gallery Scan Summary showing 8 eligible photos and an estimated saving of about 12.2 MB" />
+        <PhoneFrame src={galleryShot} alt="Smart Gallery Compression Plan showing 6 photos and an estimated saving of about 1.8 MB" />
       </div>
       <div class="after">
         <h3>Your originals, your decision</h3>
         <ul class="checks">
-          <li><Icon name="check" /><span><strong>Create Compressed Copies.</strong> Smaller copies are added to your library and your originals are not changed.</span></li>
-          <li><Icon name="check" /><span><strong>Compress in Place.</strong> Smaller replacements are saved, and you decide whether the originals go.</span></li>
-          <li><Icon name="check" /><span><strong>Three quality levels.</strong> Gentle, Balanced or Aggressive.</span></li>
+          <li><Icon name="check" /><span><strong>Smaller copy.</strong> Smaller copies are added to your library and your originals are not changed.</span></li>
+          <li><Icon name="check" /><span><strong>Replace original.</strong> Smaller photo replacements are saved first, and you decide whether the originals go.</span></li>
+          <li><Icon name="check" /><span><strong>Videos stay safe.</strong> Smart Gallery only makes smaller copies of videos.</span></li>
           <li><Icon name="check" /><span><strong>Stay in control.</strong> Originals are removed only after review, confirmation and Apple’s own prompt.</span></li>
         </ul>
-        <p>Live Photos are not processed, and the scan does not download originals that are only in iCloud.</p>
+        <p>A Live Photo can be copied as a still picture, and Litenly does not delete its original. Bursts are left out.</p>
         <p><a href={withBase('/support#smart-gallery-guide')}>Read the Smart Gallery guide</a></p>
       </div>
+    </Container>
+  </section>
+
+  <section class="section alt" id="pro">
+    <Container>
+      <div class="section-head">
+        <span class="eyebrow">Free and Pro</span>
+        <h2>Start free, upgrade when you need more</h2>
+        <p>Litenly Pro is available as a monthly or yearly subscription, or a one-time lifetime purchase. The app shows the current price from the App Store.</p>
+      </div>
+      <div class="plans">
+        {plans.map(([name, free, pro]) => (
+          <div>
+            <h3>{name}</h3>
+            <dl>
+              <dt>Free</dt><dd>{free}</dd>
+              <dt>Pro adds</dt><dd>{pro}</dd>
+            </dl>
+          </div>
+        ))}
+      </div>
+      <p class="terms">A subscription renews automatically unless cancelled at least 24 hours before the end of the period. Manage or cancel it in your Apple Account settings. <a href={site.termsUrl}>Terms of Use</a> · <a href={withBase('/privacy-policy')}>Privacy Policy</a></p>
     </Container>
   </section>
 
@@ -171,6 +219,12 @@ const jsonLd = {
 
 <style>
   .alt { background: var(--surface); border-block: 1px solid var(--line); }
+  .plans { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+  .plans > div { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
+  .plans dl { margin: 0; }
+  .plans dt { font-size: 0.8rem; font-weight: 750; color: var(--accent); margin-top: 0.9rem; }
+  .plans dd { margin: 0.15rem 0 0; color: var(--ink-soft); font-size: 0.95rem; }
+  .terms { max-width: 640px; margin: 2rem auto 0; text-align: center; font-size: 0.9rem; color: var(--ink-soft); }
   .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; list-style: none; margin: 0; padding: 0; }
   .steps li { display: flex; flex-direction: column; align-items: center; text-align: center; }
@@ -189,7 +243,7 @@ const jsonLd = {
   .callouts li::after { content: ''; position: absolute; top: 50%; width: 14px; height: 14px; background: var(--surface); border: solid var(--line); transform: translateY(-50%) rotate(45deg); }
   .left li::after { right: -8px; border-width: 1px 1px 0 0; }
   .right li::after { left: -8px; border-width: 0 0 1px 1px; }
-  .callouts :global(svg) { flex: none; color: var(--green); margin-top: 2px; }
+  .callouts :global(svg) { flex: none; color: var(--accent); margin-top: 2px; }
   .callouts h3 { font-size: 1.05rem; margin-bottom: 0.25rem; }
   .callouts p { color: var(--ink-soft); font-size: 0.925rem; line-height: 1.5; margin: 0; }
   @supports (animation-timeline: view()) {
@@ -200,13 +254,13 @@ const jsonLd = {
   @keyframes pop { from { opacity: 0; scale: 0.7; } to { opacity: 1; scale: 1; } }
   .checks { list-style: none; padding: 0; margin: 1.75rem 0; display: grid; gap: 1rem; }
   .checks li { display: flex; gap: 0.75rem; align-items: flex-start; }
-  .checks :global(svg) { flex: none; color: var(--green); margin-top: 2px; }
+  .checks :global(svg) { flex: none; color: var(--accent); margin-top: 2px; }
   .shot { display: flex; justify-content: center; padding: 3rem 1.5rem; border-radius: var(--radius-l); background: var(--brand); }
   .pair { gap: 1rem; align-items: center; padding-inline: 1rem; }
   .pair :global(.phone) { flex: 1; min-width: 0; }
   .benefits { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem 4rem; }
   .benefits > div { border-top: 2px solid var(--line); padding-top: 1.5rem; }
-  .benefits :global(svg) { color: var(--green); margin-bottom: 0.75rem; }
+  .benefits :global(svg) { color: var(--accent); margin-bottom: 0.75rem; }
   .benefits p { color: var(--ink-soft); margin: 0; }
   @media (max-width: 920px) {
     .scan { grid-template-columns: 1fr; grid-template-areas: 'phone' 'left' 'right'; gap: 1rem; justify-items: center; }
@@ -217,7 +271,7 @@ const jsonLd = {
     section :global(.showcase) { grid-template-columns: 1fr; gap: 2rem; }
   }
   @media (max-width: 620px) {
-    .features, .benefits { grid-template-columns: 1fr; }
+    .features, .benefits, .plans { grid-template-columns: 1fr; }
     .benefits { gap: 1.75rem; }
   }
 </style>

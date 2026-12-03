@@ -10,7 +10,7 @@ import { site, withBase } from '../data/site';
     <div class="cta">
       <Image src={mark} alt="" width={88} height={88} densities={[1, 2, 3]} />
       <h2>Make room without guessing</h2>
-      <p>See the new file size and compare it with the original.</p>
+      <p>See the new size before you decide what to keep.</p>
       <div class="actions">
         {site.appStoreUrl
           ? <Button href={site.appStoreUrl} variant="light">Download on the App Store</Button>
@@ -21,8 +21,8 @@ import { site, withBase } from '../data/site';
   </Container>
 </section>
 <style>
-  .cta { display: flex; flex-direction: column; align-items: center; text-align: center; color: #fff; background: radial-gradient(70% 100% at 100% 0%, rgb(110 90 255 / 0.4), transparent 65%), var(--brand); border-radius: var(--radius-l); padding: clamp(2.5rem, 6vw, 4.5rem) 1.5rem; }
+  .cta { display: flex; flex-direction: column; align-items: center; text-align: center; color: #fff; background: radial-gradient(70% 100% at 100% 0%, rgb(128 146 214 / 0.35), transparent 65%), var(--brand); border-radius: var(--radius-l); padding: clamp(2.5rem, 6vw, 4.5rem) 1.5rem; }
   .cta :global(img) { margin-bottom: 1.5rem; filter: drop-shadow(0 12px 20px rgb(0 0 0 / 0.3)); }
-  p { color: #dcebf0; max-width: 34rem; }
+  p { color: #dfe2ee; max-width: 34rem; }
   .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 1rem; }
 </style>

@@ -3,18 +3,22 @@ import MainLayout from '../layouts/MainLayout.astro';
 import Container from '../components/Container.astro';
 import PageHeader from '../components/PageHeader.astro';
 import FAQ, { type Question } from '../components/FAQ.astro';
-import { withBase } from '../data/site';
+import { site, withBase } from '../data/site';
 
 const topics = [
   { href: '#getting-started', label: 'Getting started' },
+  { href: '#video-guide', label: 'Video' },
   { href: '#pdf-guide', label: 'PDF' },
   { href: '#smart-gallery-guide', label: 'Smart Gallery' },
+  { href: '#litenly-pro', label: 'Litenly Pro' },
   { href: '#troubleshooting', label: 'Troubleshooting' },
   { href: '#faq', label: 'FAQ' },
 ];
 
 const troubleshooting: Question[] = [
-  { q: 'The size limit could not be met', a: 'A size limit does not lower resolution on its own. Raise the maximum, or choose smaller dimensions or another format.' },
+  { q: 'The size limit could not be met', a: 'For a photo, a size limit does not lower resolution on its own. Raise the limit, or choose smaller dimensions or another format.' },
+  { q: 'I bought Litenly Pro but it is not active', a: 'Open Settings in the app and choose Restore Purchases, using the Apple Account that made the purchase. A purchase waiting for approval turns Pro on once approved.' },
+  { q: 'A plan shows “Price unavailable”', a: 'The App Store has not returned that plan. Check your connection and tap Try again.' },
   { q: 'My PDF could not be made smaller', a: 'Some files cannot be made smaller. Quality and maximum size options appear only when they change the result.' },
   { q: 'My PDF will not open', a: 'Password-protected and damaged files are not supported, and a document can have at most 300 pages.' },
   { q: 'I cannot select text in my compressed PDF', a: 'Scanned documents, and documents a rewrite cannot shrink, are turned into page pictures. Their text is not selectable. Keep the original if you need it.' },
@@ -25,20 +29,21 @@ const troubleshooting: Question[] = [
 ];
 
 const faqs: Question[] = [
-  { q: 'Are my photos uploaded anywhere?', a: 'No. Litenly has no uploads. If you save or share a result to another app or cloud service, that service handles the copy you send.' },
-  { q: 'Which files can I open?', a: 'JPEG, PNG and HEIC photos from Photos or Files, and PDF documents from Files.' },
-  { q: 'Which formats can I export?', a: 'A photo can be exported as JPEG, PNG or HEIC. PDF pages can be exported in the same three formats. To make a PDF from pictures, use Images to PDF.' },
-  { q: 'Does compressing change my original photo?', a: 'The original is removed only if you choose it, for example with Replace original, and approve Apple’s prompt. Photos opened from Files have no delete options.' },
+  { q: 'Are my files uploaded anywhere?', a: 'No. Litenly has no uploads. If you save or share a result to another app or cloud service, that service handles the copy you send.' },
+  { q: 'Which files can I open?', a: 'JPEG, PNG and HEIC photos and videos from Photos or Files, and PDF documents from Files.' },
+  { q: 'Which formats can I export?', a: 'A photo can be exported as JPEG, PNG or HEIC, and a video as MP4. PDF pages can be exported as JPEG, PNG or HEIC. To make a PDF from photos, use Images to PDF.' },
+  { q: 'Does compressing change my original?', a: 'The original is removed only if you choose it, for example with Replace original, and approve Apple’s prompt. Photos opened from Files have no delete options.' },
   { q: 'Can the result be bigger than the original photo?', a: 'No. The output is never bigger than the original.' },
-  { q: 'What happens to location data and other metadata?', a: 'For single photos saved to Files or shared, metadata and location are removed by default, and you can keep supported metadata. A file already within your limit may be used as it is, with its metadata. A copy saved back to your photo library from a library photo keeps the original’s date, location, favourite status and regular albums.' },
+  { q: 'What happens to location data and other metadata?', a: 'For a single photo, Strip metadata is the default and removes location with the rest. Keeping supported metadata is a Pro option, with a switch to remove location. A file already within your limit is used as it is, with its metadata. A copy saved back to your photo library from a library photo keeps the original’s date, location, favourite status and regular albums. Smaller videos have location metadata removed.' },
   { q: 'Do compressed PDFs keep everything?', a: 'Rewritten PDFs lose screen reader (accessibility) tags and document metadata. Keep the original if you need them.' },
-  { q: 'Does Smart Gallery process videos or Live Photos?', a: 'No.' },
+  { q: 'Does Smart Gallery process videos and Live Photos?', a: 'Yes. Videos are made into smaller copies only. A Live Photo can be copied as a still picture, and Litenly does not delete its original. Bursts are left out.' },
+  { q: 'Is Litenly free?', a: 'Litenly can be used for free, with limits on PDF jobs, videos and Smart Gallery. Litenly Pro removes them and adds advanced options.' },
   { q: 'Where do deleted photos go?', a: 'To Recently Deleted in the Photos app. Nothing is deleted without your confirmation.' },
-  { q: 'How do I remove the data Litenly keeps?', a: 'Open Settings in the app and choose Clear All Data. It removes history, scan results, settings, reminders and temporary files. Your photos and saved copies stay.' },
+  { q: 'How do I remove the data Litenly keeps?', a: 'Open Settings in the app and choose Clear All Data. It removes history, scan results, settings, reminders and temporary files. Your photos and saved copies stay. The record used for free plan limits stays in your device’s Keychain.' },
   { q: 'Which devices are supported?', a: 'iPhone with iOS 17 or later.' },
 ];
 ---
-<MainLayout title="Support and FAQ | Litenly" description="Usage guides, troubleshooting and answers to common questions about compressing photos and PDFs with Litenly on iPhone.">
+<MainLayout title="Support and FAQ | Litenly" description="Usage guides, troubleshooting and answers to common questions about compressing photos, videos and PDFs with Litenly on iPhone.">
   <PageHeader title="How can we help?">
     <p>Guides, fixes and answers for using Litenly on your iPhone.</p>
   </PageHeader>
@@ -59,19 +64,31 @@ const faqs: Question[] = [
         <h2>Compress a photo</h2>
         <ol>
           <li>Tap <strong>Select Photo</strong>, or <strong>Select from Files</strong> for a JPEG, PNG or HEIC file.</li>
-          <li>Set the maximum file size. A recommended value is already suggested.</li>
-          <li>Optionally choose Gentle, Balanced or Smallest quality or use the slider, resize with Original, Fit within or Exact, or change the format.</li>
+          <li>Set the <strong>Size limit</strong>. A recommended value is already suggested.</li>
+          <li>Optionally choose Gentle, Balanced or Smallest quality, change the dimensions or format, or choose how metadata is handled.</li>
+          <li>For a library photo, choose <strong>Smaller copy</strong> or <strong>Replace original</strong>.</li>
           <li>Tap <strong>Compress image</strong>.</li>
-          <li>For a library photo, choose <strong>Compressed copy</strong> or <strong>Replace original</strong>, then start compression.</li>
-          <li>Compare the result with the original.</li>
+          <li>Compare the result with the original, then save or share it.</li>
         </ol>
         <h3>Saving the result</h3>
         <ul>
-          <li><strong>Compressed copy</strong> saves a copy to Photos next to your original.</li>
+          <li><strong>Smaller copy</strong> saves a copy to Photos next to your original.</li>
           <li><strong>Replace original</strong> saves the copy, then Photos asks to delete the original.</li>
-          <li>Afterwards you can delete either one. Nothing is deleted without confirmation, and deleted items go to Recently Deleted.</li>
+          <li>Nothing is deleted without confirmation, and deleted photos go to Recently Deleted.</li>
           <li>A photo opened from Files can be saved to Photos or Files, or shared.</li>
         </ul>
+      </section>
+
+      <section id="video-guide">
+        <h2>Compress a video</h2>
+        <ol>
+          <li>Tap <strong>Select Video</strong>, or <strong>Select from Files</strong>.</li>
+          <li>Set the <strong>Size limit</strong>. A recommended value is already suggested.</li>
+          <li>Adjust quality, sound or other settings if you need to.</li>
+          <li>Tap <strong>Compress video</strong> and keep the app open while it works.</li>
+          <li>Check the result, then save or share it.</li>
+        </ol>
+        <p>The result is an MP4 no larger than your limit. A video already within the limit is copied. Location metadata is removed. HDR becomes standard range, 3D becomes 2D and only the first audio track is kept; Litenly never deletes the original of a copy that lost any of these.</p>
       </section>
 
       <section id="pdf-guide">
@@ -86,8 +103,8 @@ const faqs: Question[] = [
         <h3>Turn PDF pages into images</h3>
         <ol>
           <li>Open the PDF and choose JPEG, PNG or HEIC as the output.</li>
-          <li>Choose all pages or a range such as 1-3, 5.</li>
-          <li>Pick the picture size: Original page, A4 or US Letter. Maximum total size and quality are linked.</li>
+          <li>Choose all pages, or with Pro a range such as 1-3, 5.</li>
+          <li>Keep the original page size, or with Pro choose another size such as A4 or US Letter. Set quality and an optional size limit.</li>
           <li>Convert the pages. Each page becomes its own file.</li>
         </ol>
         <h3>Make a PDF from images</h3>
@@ -102,13 +119,34 @@ const faqs: Question[] = [
       <section id="smart-gallery-guide">
         <h2>Using Smart Gallery</h2>
         <ol>
-          <li>Open <strong>Smart Gallery</strong> and tap <strong>Choose photos</strong> or <strong>Scan Full Gallery</strong>.</li>
+          <li>Open <strong>Smart Gallery</strong> and tap <strong>Choose Photos &amp; Videos</strong> or <strong>Scan Full Gallery</strong>. A full scan needs full Photos access.</li>
           <li>Wait for the scan. It changes nothing.</li>
-          <li>Choose <strong>Create Compressed Copies</strong> or <strong>Compress in Place</strong>, and Gentle, Balanced or Aggressive quality.</li>
-          <li>Review your selection and confirm.</li>
+          <li>Review the photos and videos, and leave out any you do not want.</li>
+          <li>Choose the quality, then <strong>Smaller copy</strong> or <strong>Replace original</strong> for photos.</li>
+          <li>Tap <strong>Compress Selected</strong> and confirm.</li>
           <li>Originals are removed only after you review them, confirm, and approve Apple’s own prompt.</li>
         </ol>
-        <p>Videos and Live Photos are not processed, and the scan does not download originals that are only in iCloud.</p>
+        <p>Videos are made into smaller copies only. A Live Photo can be copied as a still picture, and Litenly does not delete its original. Bursts are left out, and the scan does not download originals that are only in iCloud.</p>
+      </section>
+
+      <section id="litenly-pro">
+        <h2>Litenly Pro</h2>
+        <h3>Free plan limits</h3>
+        <ul>
+          <li><strong>PDF:</strong> 3 successful jobs in any 7 days, including Images to PDF.</li>
+          <li><strong>Video:</strong> 3 successful videos in total, each up to 60 seconds and 1080p.</li>
+          <li><strong>Smart Gallery:</strong> 20 photos and 3 videos in total. Scanning is unlimited.</li>
+        </ul>
+        <p>Only successful jobs count. Some advanced options also need Pro; see <a href={withBase('/#pro')}>Free and Pro</a>.</p>
+        <h3>Buying, restoring and cancelling</h3>
+        <ul>
+          <li>Pro is a monthly or yearly subscription, or a one-time lifetime purchase, bought through Apple.</li>
+          <li>Use <strong>Restore Purchases</strong> in the app if you reinstall or change iPhone.</li>
+          <li>A subscription renews automatically unless cancelled at least 24 hours before the end of the period. Manage or cancel it in your Apple Account settings.</li>
+          <li>Buying lifetime does not cancel a running subscription. Cancel that separately.</li>
+          <li>Deleting the app does not cancel a subscription.</li>
+        </ul>
+        <p><a href={site.termsUrl}>Terms of Use (Apple’s standard licence agreement)</a></p>
       </section>
 
       <section id="troubleshooting">
@@ -128,8 +166,8 @@ const faqs: Question[] = [
 <style>
   .topics { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin-bottom: 2.5rem; }
   .topics a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 1.1rem; border-radius: 99px; background: var(--surface); border: 1px solid var(--line); font-weight: 650; font-size: 0.925rem; text-decoration: none; color: var(--ink); }
-  .topics a:hover { border-color: var(--green); color: var(--green); }
-  .note { background: var(--green-tint); border-radius: var(--radius); padding: 1.5rem; }
+  .topics a:hover { border-color: var(--accent); color: var(--accent); }
+  .note { background: var(--accent-tint); border-radius: var(--radius); padding: 1.5rem; }
   .note h2 { font-size: 1.25rem; }
   .note p:last-child { margin: 0; }
   section { margin-top: 3.5rem; }
@@ -137,6 +175,6 @@ const faqs: Question[] = [
   section h3 { margin-top: 1.75rem; }
   ol, ul { padding-left: 1.35rem; }
   li { margin-bottom: 0.5rem; }
-  li::marker { color: var(--green); font-weight: 700; }
+  li::marker { color: var(--accent); font-weight: 700; }
   .more { margin-top: 1.5rem; }
 </style>

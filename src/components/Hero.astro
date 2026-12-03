@@ -10,9 +10,9 @@ import { site } from '../data/site';
 <section class="hero">
   <Container class="grid">
     <div class="copy">
-      <p class="pill">Photo and PDF compressor for iPhone</p>
+      <p class="pill">Photo, video and PDF compressor for iPhone</p>
       <h1>Lighter files.<br /><span>Simpler life.</span></h1>
-      <p class="lead">Litenly shrinks photos and PDFs right on your iPhone. Set a maximum file size, compare the result with the original, then save it.</p>
+      <p class="lead">Litenly makes photos, videos and PDFs smaller right on your iPhone. Set a size limit, check the result, then save it.</p>
       <div class="actions">
         {site.appStoreUrl
           ? <Button href={site.appStoreUrl} variant="light">Download on the App Store</Button>
@@ -21,25 +21,25 @@ import { site } from '../data/site';
       </div>
       <ul class="facts">
         <li><Icon name="check" size={18} /> Compresses on your device</li>
-        <li><Icon name="check" size={18} /> JPEG, PNG, HEIC and PDF</li>
+        <li><Icon name="check" size={18} /> Photos, videos and PDFs</li>
         <li><Icon name="check" size={18} /> iOS 17 or later</li>
       </ul>
     </div>
     <div class="visual">
-      <PhoneFrame src={home} alt="Litenly home screen with Select Photo, Select from Files, Images to PDF and Smart Gallery" eager class="back" />
-      <PhoneFrame src={compare} alt="Litenly result screen comparing an original and a compressed photo of pink flowers with a sliding divider" eager class="front" />
+      <PhoneFrame src={home} alt="Litenly home screen with Select Photo, Select Video, Select from Files, Images to PDF and Smart Gallery" eager class="back" />
+      <PhoneFrame src={compare} alt="Litenly result screen showing 54% saved, comparing an original and a compressed photo of a coastal flower with a sliding divider" eager class="front" />
     </div>
   </Container>
 </section>
 <style>
-  .hero { position: relative; overflow: hidden; color: #fff; background: radial-gradient(90% 70% at 0% 0%, rgb(54 190 170 / 0.45), transparent 60%), var(--brand); padding-block: clamp(3.5rem, 7vw, 6rem) 0; }
+  .hero { position: relative; overflow: hidden; color: #fff; background: radial-gradient(90% 70% at 0% 0%, rgb(128 146 214 / 0.4), transparent 60%), var(--brand); padding-block: clamp(3.5rem, 7vw, 6rem) 0; }
   .hero :global(.grid) { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: center; }
   .copy { padding-bottom: clamp(3.5rem, 7vw, 6rem); }
   .pill { display: inline-block; padding: 0.35rem 0.9rem; border-radius: 99px; background: rgb(255 255 255 / 0.12); border: 1px solid rgb(255 255 255 / 0.22); font-size: 0.875rem; font-weight: 600; margin-bottom: 1.5rem; }
   h1 span { color: var(--leaf); }
-  .lead { font-size: clamp(1.05rem, 1rem + 0.4vw, 1.25rem); color: #dcebf0; max-width: 34rem; }
+  .lead { font-size: clamp(1.05rem, 1rem + 0.4vw, 1.25rem); color: #dfe2ee; max-width: 34rem; }
   .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
-  .facts { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; list-style: none; padding: 0; margin: 2rem 0 0; font-size: 0.925rem; color: #dcebf0; }
+  .facts { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; list-style: none; padding: 0; margin: 2rem 0 0; font-size: 0.925rem; color: #dfe2ee; }
   .facts li { display: flex; align-items: center; gap: 0.4rem; }
   .facts :global(svg) { color: var(--leaf); }
   .visual { align-self: end; position: relative; height: 560px; }
