@@ -27,7 +27,7 @@ The static output is written to `dist/`. Deploy that folder to any static host.
 ## Before publishing
 
 - The domain defaults to `https://litenly.lixul.com`. On another domain, set it when building: `SITE_URL=https://your-domain npm run build`.
-- Add the App Store URL in `src/data/site.ts` once the listing exists.
+- The App Store link and app ID are set in `src/data/site.ts`.
 - Have the owner and legal counsel review `src/pages/privacy-policy.astro`. Add the company's legal name and a contact method, then update the date.
 - Re-check feature and privacy statements against the release build of the app.
 - Retake the screenshots in `src/assets/screens/` from the release build.
