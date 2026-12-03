@@ -12,10 +12,10 @@ const { href, variant = 'primary', size = 'md' } = Astro.props;
   }
   .btn:hover { transform: translateY(-1px); }
   .sm { min-height: 44px; padding: 0.5rem 1rem; font-size: 0.9rem; }
-  .primary { background: var(--accent); color: #fff; box-shadow: 0 8px 20px -10px rgb(44 58 102 / 0.8); }
-  .primary:hover { background: var(--accent-dark); color: #fff; }
+  .primary { background: var(--primary); color: #fff; box-shadow: 0 8px 20px -10px rgb(44 58 102 / 0.8); }
+  .primary:hover { background: var(--primary-pressed); color: #fff; }
   .secondary { background: var(--surface); color: var(--ink); border-color: var(--line); }
-  .secondary:hover { color: var(--ink); border-color: #c9c1b2; }
+  .secondary:hover { color: var(--ink); border-color: var(--accent); }
   .light { background: #fff; color: #232f58; box-shadow: 0 10px 30px -12px rgb(0 0 0 / 0.5); }
   .light:hover { background: #f1efe9; color: #232f58; }
   .ghost-light { color: #fff; border-color: rgb(255 255 255 / 0.4); }

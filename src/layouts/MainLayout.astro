@@ -19,6 +19,27 @@ const ogImage = Astro.site ? new URL(withBase('/og-image.jpg'), Astro.site).href
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#2c3a66" />
+    <script is:inline>
+      // Follows the device setting unless the visitor chose light or dark with the header button.
+      (() => {
+        const media = matchMedia('(prefers-color-scheme: dark)');
+        const read = () => { try { return localStorage.getItem('theme'); } catch { return null; } };
+        let chosen = read();
+        const apply = () => {
+          const theme = chosen || (media.matches ? 'dark' : 'light');
+          document.documentElement.dataset.theme = theme;
+          document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#14161c' : '#2c3a66';
+          document.dispatchEvent(new Event('themechange'));
+        };
+        window.setTheme = (theme) => {
+          chosen = theme === (media.matches ? 'dark' : 'light') ? null : theme;
+          try { chosen ? localStorage.setItem('theme', chosen) : localStorage.removeItem('theme'); } catch {}
+          apply();
+        };
+        media.addEventListener('change', apply);
+        apply();
+      })();
+    </script>
     {noindex && <meta name="robots" content="noindex" />}
     {canonical && <link rel="canonical" href={canonical} />}
     <link rel="icon" type="image/png" href={withBase('/favicon.png')} />

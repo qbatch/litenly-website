@@ -1,14 +1,18 @@
 :root {
-  --ink: #1b1d29;
-  --ink-soft: #565b6b;
+  --ink: #1b1e27;
+  --ink-soft: #585d6b;
   --paper: #f5f3ee;
   --surface: #ffffff;
-  --line: #e2ddd4;
-  --accent: #2c3a66;
-  --accent-dark: #1e294c;
-  --accent-tint: #e5e7f1;
+  --line: #e2ded5;
+  --primary: #2c3a66;
+  --primary-pressed: #1e2949;
+  --accent: #34457a;
+  --accent-dark: #1e2949;
+  --accent-tint: #e4e6f1;
   --leaf: #f2b391;
   --brand: linear-gradient(135deg, #202a4c 0%, #2c3a66 55%, #3d4c80 100%);
+  --header-bg: rgb(245 243 238 / 0.88);
+  color-scheme: light;
   --radius-s: 10px;
   --radius: 16px;
   --radius-l: 28px;
@@ -17,6 +21,25 @@
   --font: 'Plus Jakarta Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --header-h: 68px;
 }
+
+/* The app's dark appearance. The attribute is set before first paint in MainLayout. */
+:root[data-theme='dark'] {
+  --ink: #eceae4;
+  --ink-soft: #b3b7c4;
+  --paper: #14161c;
+  --surface: #1d2029;
+  --line: #30343f;
+  --primary: #5a6cb3;
+  --primary-pressed: #485893;
+  --accent: #aebbe8;
+  --accent-dark: #cdd6f5;
+  --accent-tint: #262b40;
+  --leaf: #e8946a;
+  --brand: linear-gradient(135deg, #171c30 0%, #222a49 55%, #303c68 100%);
+  --header-bg: rgb(20 22 28 / 0.88);
+  color-scheme: dark;
+}
+:root[data-theme='dark'] .only-light, :root:not([data-theme='dark']) .only-dark { display: none !important; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }

@@ -2,6 +2,7 @@
 import Container from './Container.astro';
 import Button from './Button.astro';
 import Logo from './Logo.astro';
+import Icon from './Icon.astro';
 import { navLinks, site, withBase } from '../data/site';
 const path = Astro.url.pathname.replace(/\/$/, '');
 const cta = site.appStoreUrl
@@ -11,10 +12,15 @@ const cta = site.appStoreUrl
 <header class="header">
   <Container class="bar">
     <Logo />
+    <div class="end">
     <nav class="desktop" aria-label="Main">
       {navLinks.map((l) => <a href={l.href} aria-current={path === l.href.replace(/\/$/, '') ? 'page' : undefined}>{l.label}</a>)}
       <Button href={cta.href} size="sm">{cta.label}</Button>
     </nav>
+    <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false">
+      <span class="only-light"><Icon name="moon" size={20} /></span>
+      <span class="only-dark"><Icon name="sun" size={20} /></span>
+    </button>
     <details class="mobile">
       <summary aria-label="Menu"><span></span><span></span><span></span></summary>
       <nav aria-label="Main">
@@ -22,10 +28,18 @@ const cta = site.appStoreUrl
         <Button href={cta.href}>{cta.label}</Button>
       </nav>
     </details>
+    </div>
   </Container>
 </header>
 
 <script>
+  const toggle = document.querySelector<HTMLButtonElement>('.theme');
+  const root = document.documentElement;
+  const sync = () => toggle?.setAttribute('aria-pressed', String(root.dataset.theme === 'dark'));
+  sync();
+  document.addEventListener('themechange', sync);
+  toggle?.addEventListener('click', () => window.setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+
   // Progressive enhancement only: the menu opens and closes without JavaScript.
   const menu = document.querySelector<HTMLDetailsElement>('.mobile');
   if (menu) {
@@ -38,8 +52,12 @@ const cta = site.appStoreUrl
 </script>
 
 <style>
-  .header { position: sticky; top: 0; z-index: 50; background: rgb(245 243 238 / 0.88); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--line); }
+  .header { position: sticky; top: 0; z-index: 50; background: var(--header-bg); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--line); }
   .header :global(.bar) { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); }
+  .end { display: flex; align-items: center; gap: 1rem; }
+  .desktop { order: -1; }
+  .theme { width: 44px; height: 44px; display: grid; place-items: center; padding: 0; cursor: pointer; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); }
+  .theme span { display: grid; }
   .desktop { display: flex; align-items: center; gap: 2rem; }
   .desktop > a:not(.btn) { color: var(--ink-soft); font-weight: 600; font-size: 0.95rem; text-decoration: none; padding: 0.5rem 0; border-bottom: 2px solid transparent; }
   .desktop > a:not(.btn):hover { color: var(--ink); }
