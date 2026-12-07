@@ -1,6 +1,6 @@
 :root {
   --ink: #1b1e27;
-  --ink-soft: #585d6b;
+  --ink-soft: #434857;
   --paper: #f5f3ee;
   --surface: #ffffff;
   --line: #e2ded5;
@@ -25,18 +25,18 @@
 /* The app's dark appearance. The attribute is set before first paint in MainLayout. */
 :root[data-theme='dark'] {
   --ink: #eceae4;
-  --ink-soft: #b3b7c4;
-  --paper: #14161c;
-  --surface: #1d2029;
-  --line: #30343f;
-  --primary: #5a6cb3;
-  --primary-pressed: #485893;
+  --ink-soft: #d8dbe8;
+  --paper: #0f1120;
+  --surface: #1a1d31;
+  --line: #3a3f63;
+  --primary: #5d6ec2;
+  --primary-pressed: #4a59a0;
   --accent: #aebbe8;
   --accent-dark: #cdd6f5;
-  --accent-tint: #262b40;
+  --accent-tint: #2b3155;
   --leaf: #e8946a;
-  --brand: linear-gradient(135deg, #171c30 0%, #222a49 55%, #303c68 100%);
-  --header-bg: rgb(20 22 28 / 0.88);
+  --brand: linear-gradient(135deg, #151a30 0%, #222a4e 55%, #333f73 100%);
+  --header-bg: rgb(15 17 32 / 0.88);
   color-scheme: dark;
 }
 :root[data-theme='dark'] .only-light, :root:not([data-theme='dark']) .only-dark { display: none !important; }

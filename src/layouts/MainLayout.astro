@@ -29,7 +29,7 @@ const ogImage = Astro.site ? new URL(withBase('/og-image.jpg'), Astro.site).href
         const apply = () => {
           const theme = chosen || (media.matches ? 'dark' : 'light');
           document.documentElement.dataset.theme = theme;
-          document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#14161c' : '#2c3a66';
+          document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#0f1120' : '#2c3a66';
           document.dispatchEvent(new Event('themechange'));
         };
         window.setTheme = (theme) => {
