@@ -31,7 +31,7 @@ const troubleshooting: Question[] = [
 const faqs: Question[] = [
   { q: 'Are my files uploaded anywhere?', a: 'No. Litenly has no uploads. If you save or share a result to another app or cloud service, that service handles the copy you send.' },
   { q: 'Which files can I open?', a: 'JPEG, PNG and HEIC photos and videos from Photos or Files, and PDF documents from Files.' },
-  { q: 'Which formats can I export?', a: 'A photo can be exported as JPEG, PNG or HEIC, and a video as MP4. PDF pages can be exported as JPEG, PNG or HEIC. To make a PDF from photos, use Images to PDF.' },
+  { q: 'Which formats can I export?', a: 'A photo can be exported as JPEG, PNG or HEIC, and a video as MP4. PDF pages can be exported as JPEG, PNG or HEIC. To make a PDF from several photos, use Images to PDF. Pro can also save a single photo as a PDF.' },
   { q: 'Does compressing change my original?', a: 'The original is removed only if you choose it, for example with Replace original, and approve Apple’s prompt. Photos opened from Files have no delete options.' },
   { q: 'Can the result be bigger than the original photo?', a: 'No. The output is never bigger than the original.' },
   { q: 'What happens to location data and other metadata?', a: 'For a single photo, Strip metadata is the default and removes location with the rest. Keeping supported metadata is a Pro option, with a switch to remove location. A file already within your limit is used as it is, with its metadata. A copy saved back to your photo library from a library photo keeps the original’s date, location, favourite status and regular albums. Smaller videos have location metadata removed.' },
@@ -134,10 +134,10 @@ const faqs: Question[] = [
         <h3>Free plan limits</h3>
         <ul>
           <li><strong>PDF:</strong> 3 successful jobs in any 7 days, including Images to PDF.</li>
-          <li><strong>Video:</strong> 3 successful videos in total, each up to 60 seconds and 1080p.</li>
-          <li><strong>Smart Gallery:</strong> 20 photos and 3 videos in total. Scanning is unlimited.</li>
+          <li><strong>Video:</strong> any number of single videos, each up to 2 minutes and 1080p.</li>
+          <li><strong>Smart Gallery:</strong> 20 photos and 3 videos in total, each video up to 60 seconds and 1080p. Scanning is unlimited.</li>
         </ul>
-        <p>Only successful jobs count. Some advanced options also need Pro; see <a href={withBase('/#pro')}>Free and Pro</a>.</p>
+        <p>Only successful jobs count. Some advanced options also need Pro; see <a href={withBase('/#pro')}>plans and prices</a>.</p>
         <h3>Buying, restoring and cancelling</h3>
         <ul>
           <li>Pro is a monthly or yearly subscription, or a one-time lifetime purchase, bought through Apple.</li>

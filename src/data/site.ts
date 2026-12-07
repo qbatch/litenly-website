@@ -18,6 +18,7 @@ export const withBase = (path: string) => `${import.meta.env.BASE_URL.replace(/\
 
 export const navLinks = [
   { href: withBase('/'), label: 'Home' },
+  { href: withBase('/#pro'), label: 'Pricing' },
   { href: withBase('/support'), label: 'Support' },
   { href: withBase('/privacy-policy'), label: 'Privacy Policy' },
 ];

@@ -6,6 +6,7 @@ import FeatureCard from '../components/FeatureCard.astro';
 import PhoneFrame from '../components/PhoneFrame.astro';
 import Icon, { type IconName } from '../components/Icon.astro';
 import CTA from '../components/CTA.astro';
+import Pricing from '../components/Pricing.astro';
 import editorShot from '../assets/screens/editor.png';
 import homeShot from '../assets/screens/home.png';
 import videoShot from '../assets/screens/video.png';
@@ -41,13 +42,6 @@ const callouts: { icon: IconName; title: string; text: string }[] = [
   { icon: 'check', title: 'Review before you start', text: 'Look through the photos and leave any out.' },
   { icon: 'target', title: 'Choose the quality', text: 'Gentle, Balanced or Aggressive.' },
   { icon: 'compare', title: 'Keep or replace', text: 'Make smaller copies, or replace the original photos.' },
-];
-
-const plans: [string, string, string][] = [
-  ['Photos', 'Unlimited compression, JPEG and PNG conversion, keeping the photo’s own format, metadata and location removal, original size, ready-made crops and resize to fit', 'Conversion to HEIC from another format, kept metadata, custom size and crop'],
-  ['PDF', '3 successful jobs in any 7 days, with JPEG and PNG pages, original page size, quality and size limit. Images to PDF page, margin and size options are included.', 'Unlimited jobs, HEIC pages, page ranges, other page or picture sizes, transparency'],
-  ['Video', '3 successful videos in total, each up to 60 seconds and 1080p, with HEVC, automatic or removed sound, and size and quality controls', 'No limit on count, length or resolution, H.264, sound bitrate and resolution choices'],
-  ['Smart Gallery', 'Unlimited scanning, 20 photos in total, and 3 videos in total of up to 60 seconds and 1080p', 'Your whole library, with no limit on photos or videos'],
 ];
 
 const benefits = [
@@ -175,27 +169,7 @@ const jsonLd = {
     </Container>
   </section>
 
-  <section class="section alt" id="pro">
-    <Container>
-      <div class="section-head">
-        <span class="eyebrow">Free and Pro</span>
-        <h2>Start free, upgrade when you need more</h2>
-        <p>Litenly Pro is available as a monthly or yearly subscription, or a one-time lifetime purchase. The app shows the current price from the App Store.</p>
-      </div>
-      <div class="plans">
-        {plans.map(([name, free, pro]) => (
-          <div>
-            <h3>{name}</h3>
-            <dl>
-              <dt>Free</dt><dd>{free}</dd>
-              <dt>Pro adds</dt><dd>{pro}</dd>
-            </dl>
-          </div>
-        ))}
-      </div>
-      <p class="terms">A subscription renews automatically unless cancelled at least 24 hours before the end of the period. Manage or cancel it in your Apple Account settings. <a href={site.termsUrl}>Terms of Use</a> · <a href={withBase('/privacy-policy')}>Privacy Policy</a></p>
-    </Container>
-  </section>
+  <Pricing />
 
   <section class="section" id="why">
     <Container>
@@ -220,12 +194,6 @@ const jsonLd = {
 
 <style>
   .alt { background: var(--surface); border-block: 1px solid var(--line); }
-  .plans { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
-  .plans > div { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
-  .plans dl { margin: 0; }
-  .plans dt { font-size: 0.8rem; font-weight: 750; color: var(--accent); margin-top: 0.9rem; }
-  .plans dd { margin: 0.15rem 0 0; color: var(--ink-soft); font-size: 0.95rem; }
-  .terms { max-width: 640px; margin: 2rem auto 0; text-align: center; font-size: 0.9rem; color: var(--ink-soft); }
   .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; list-style: none; margin: 0; padding: 0; }
   .steps li { display: flex; flex-direction: column; align-items: center; text-align: center; }
@@ -272,7 +240,7 @@ const jsonLd = {
     section :global(.showcase) { grid-template-columns: 1fr; gap: 2rem; }
   }
   @media (max-width: 620px) {
-    .features, .benefits, .plans { grid-template-columns: 1fr; }
+    .features, .benefits { grid-template-columns: 1fr; }
     .benefits { gap: 1.75rem; }
   }
 </style>
