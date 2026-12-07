@@ -38,9 +38,9 @@ const steps = [
 const callouts: { icon: IconName; title: string; text: string }[] = [
   { icon: 'grid', title: 'Pick what to scan', text: 'Your full gallery, or only the photos and videos you choose.' },
   { icon: 'shield', title: 'Scanning changes nothing', text: 'Your library stays as it is while Litenly looks.' },
-  { icon: 'gauge', title: 'See the possible saving', text: 'How many photos, their size, and an estimate.' },
+  { icon: 'gauge', title: 'See the possible saving', text: 'The size now, an estimated size after, and what you could save.' },
   { icon: 'check', title: 'Review before you start', text: 'Look through the photos and leave any out.' },
-  { icon: 'target', title: 'Choose the quality', text: 'Gentle, Balanced or Aggressive.' },
+  { icon: 'target', title: 'Set your goal', text: 'Keep the recommended plan or set a saving goal, and adjust photo quality.' },
   { icon: 'compare', title: 'Keep or replace', text: 'Make smaller copies, or replace the original photos.' },
 ];
 
@@ -153,7 +153,7 @@ const jsonLd = {
             ))}
           </ol>
         ))}
-        <PhoneFrame src={galleryShot} alt="Smart Gallery Compression Plan showing 6 photos and an estimated saving of about 1.8 MB" />
+        <PhoneFrame src={galleryShot} alt="Smart Gallery Compression Plan after a scan, showing 6 photos and an estimated saving of about 1.8 MB" />
       </div>
       <div class="after">
         <h3>Your originals, your decision</h3>
