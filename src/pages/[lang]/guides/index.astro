@@ -1,0 +1,9 @@
+---
+import Directory from '../../../components/guides/Directory.astro';
+import { otherLangs, type Lang } from '../../../guides/i18n';
+export function getStaticPaths() {
+  return otherLangs.map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as Lang;
+---
+<Directory lang={lang} />

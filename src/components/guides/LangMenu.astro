@@ -1,0 +1,17 @@
+---
+import { withBase } from '../../data/site';
+import { langNames, langs, type Lang } from '../../guides/i18n';
+interface Props { lang: Lang; pathFor: (lang: Lang) => string; label: string }
+const { lang, pathFor, label } = Astro.props;
+---
+<nav class="lang-menu" aria-label={label}>
+  {langs.map((other) => other === lang
+    ? <span aria-current="true">{langNames[other]}</span>
+    : <a href={withBase(pathFor(other))} hreflang={other} lang={other}>{langNames[other]}</a>)}
+</nav>
+<style>
+  .lang-menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 1rem; margin-top: 1.5rem; font-size: 0.9rem; }
+  .lang-menu a { color: #dfe2ee; padding: 0.4rem 0; }
+  .lang-menu a:hover { color: #fff; }
+  .lang-menu span { color: #fff; font-weight: 700; padding: 0.4rem 0; }
+</style>

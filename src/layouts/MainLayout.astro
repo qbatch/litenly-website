@@ -4,15 +4,28 @@ import '../styles/global.css';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 import { site, withBase } from '../data/site';
+import { ogLocale, type Lang } from '../guides/i18n';
+import { ui } from '../guides/guides';
 
-interface Props { title: string; description: string; noindex?: boolean }
-const { title, description, noindex = false } = Astro.props;
+interface Props {
+  title: string;
+  description: string;
+  noindex?: boolean;
+  /** Page language. Defaults to English. */
+  lang?: Lang;
+  /** The same page in every language, as absolute URLs (hreflang). */
+  alternates?: { hreflang: string; href: string }[];
+  /** Structured data, one or more schema.org objects. */
+  jsonLd?: Record<string, unknown>[];
+}
+const { title, description, noindex = false, lang = 'en', alternates = [], jsonLd = [] } = Astro.props;
+const skip = ui(lang).skip;
 const canonical = Astro.site && !noindex ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 // Social crawlers need absolute image URLs, so these tags are emitted only when the domain is known.
-const ogImage = Astro.site ? new URL(withBase('/og-image.jpg'), Astro.site).href : undefined;
+const ogImage = Astro.site ? new URL(withBase('/og.png'), Astro.site).href : undefined;
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -43,9 +56,11 @@ const ogImage = Astro.site ? new URL(withBase('/og-image.jpg'), Astro.site).href
     </script>
     {noindex && <meta name="robots" content="noindex" />}
     {canonical && <link rel="canonical" href={canonical} />}
+    {!noindex && alternates.map((item) => <link rel="alternate" hreflang={item.hreflang} href={item.href} />)}
     <link rel="icon" type="image/png" href={withBase('/favicon.png')} />
     <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content={ogLocale[lang]} />
     <meta property="og:site_name" content={site.fullName} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -53,11 +68,12 @@ const ogImage = Astro.site ? new URL(withBase('/og-image.jpg'), Astro.site).href
     {ogImage && <meta property="og:image" content={ogImage} />}
     {ogImage && <meta property="og:image:alt" content="Litenly app logo: Lighter files. Simpler life." />}
     <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    {jsonLd.map((data) => <script type="application/ld+json" set:html={JSON.stringify(data)} />)}
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <Navbar />
+    <a class="skip-link" href="#main">{skip}</a>
+    <Navbar lang={lang} />
     <main id="main"><slot /></main>
-    <Footer />
+    <Footer lang={lang} />
   </body>
 </html>

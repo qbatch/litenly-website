@@ -76,3 +76,6 @@ a:hover { color: var(--accent-dark); }
   background: var(--surface); padding: 0.6rem 1rem; border-radius: var(--radius-s); box-shadow: var(--shadow-s);
 }
 .skip-link:focus { top: 12px; }
+
+/* Korean breaks lines between words, not inside them. */
+:lang(ko) { word-break: keep-all; }

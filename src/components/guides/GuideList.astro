@@ -1,0 +1,19 @@
+---
+import { withBase } from '../../data/site';
+import type { Lang } from '../../guides/i18n';
+import { guide, guidePath } from '../../guides/guides';
+interface Props { ids: readonly string[]; lang: Lang }
+const { ids, lang } = Astro.props;
+---
+<ul class="guide-list">
+  {ids.map((id) => (
+    <li><a href={withBase(guidePath(id, lang))}><strong>{guide(id, lang).name}</strong><span>{guide(id, lang).description}</span></a></li>
+  ))}
+</ul>
+<style>
+  .guide-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0.75rem; }
+  .guide-list a { display: flex; flex-direction: column; gap: 0.35rem; height: 100%; padding: 1rem 1.15rem; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .guide-list a:hover { border-color: var(--accent); box-shadow: var(--shadow-s); color: var(--ink); }
+  .guide-list strong { color: var(--accent); font-size: 1rem; line-height: 1.35; }
+  .guide-list span { color: var(--ink-soft); font-size: 0.9rem; line-height: 1.5; }
+</style>

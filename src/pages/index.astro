@@ -15,6 +15,7 @@ import galleryShot from '../assets/screens/gallery.png';
 import pdfShot from '../assets/screens/pdf.png';
 import imagesPdfShot from '../assets/screens/images-pdf.png';
 import { site, withBase } from '../data/site';
+import { alternates, landingPath } from '../guides/guides';
 
 const features: { icon: IconName; title: string; text: string }[] = [
   { icon: 'target', title: 'Set a size limit', text: 'Start from a recommended size for a photo or video, or enter your own. Quality controls are there when you want them.' },
@@ -61,7 +62,7 @@ const jsonLd = {
   downloadUrl: site.appStoreUrl,
 };
 ---
-<MainLayout title="Litenly: Photo Compressor for iPhone" description={site.description}>
+<MainLayout title="Litenly: Photo Compressor for iPhone" description={site.description} alternates={alternates((l) => withBase(landingPath(l)), Astro.site!)}>
   <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
   <Hero />
 
@@ -108,7 +109,7 @@ const jsonLd = {
           <li><Icon name="check" /><span><strong>Location removed.</strong> Location metadata does not go into the smaller video.</span></li>
           <li><Icon name="check" /><span><strong>Know what changes.</strong> HDR becomes standard range, 3D becomes 2D and only the first audio track is kept. Litenly never deletes the original of a copy that lost any of these.</span></li>
         </ul>
-        <p><a href={withBase('/support#video-guide')}>Read the video guide</a></p>
+        <p><a href={withBase('/support/#video-guide')}>Read the video guide</a></p>
       </div>
       <div class="shot">
         <PhoneFrame src={videoShot} alt="Video screen showing a 32.30 MB video with a size limit of 16.15 MB" />
@@ -126,7 +127,7 @@ const jsonLd = {
           <li><Icon name="check" /><span><strong>PDF to images.</strong> Export pages as JPEG, PNG or HEIC, one file per page.</span></li>
           <li><Icon name="check" /><span><strong>Images to PDF.</strong> Reorder up to 30 pictures and choose Fit image, A4 or US Letter pages.</span></li>
         </ul>
-        <p><a href={withBase('/support#pdf-guide')}>Read the PDF guide</a></p>
+        <p><a href={withBase('/support/#pdf-guide')}>Read the PDF guide</a></p>
       </div>
       <div class="shot pair">
         <PhoneFrame src={pdfShot} alt="Edit PDF screen showing a 5-page, 182 KB document with an estimated new size of 139 KB" />
@@ -164,7 +165,7 @@ const jsonLd = {
           <li><Icon name="check" /><span><strong>Stay in control.</strong> Originals are removed only after review, confirmation and Apple’s own prompt.</span></li>
         </ul>
         <p>A Live Photo can be copied as a still picture, and Litenly does not delete its original. Bursts are left out.</p>
-        <p><a href={withBase('/support#smart-gallery-guide')}>Read the Smart Gallery guide</a></p>
+        <p><a href={withBase('/support/#smart-gallery-guide')}>Read the Smart Gallery guide</a></p>
       </div>
     </Container>
   </section>

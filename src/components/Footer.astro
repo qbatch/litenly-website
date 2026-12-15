@@ -1,22 +1,36 @@
 ---
 import Container from './Container.astro';
 import Logo from './Logo.astro';
-import { navLinks, site } from '../data/site';
+import { site, withBase } from '../data/site';
+import { ui, directoryPath, landingPath } from '../guides/guides';
+import { langNames, langs, type Lang } from '../guides/i18n';
+interface Props { lang?: Lang }
+const { lang = 'en' } = Astro.props;
+const t = ui(lang);
 const year = new Date().getFullYear();
+const navLinks = [
+  { href: withBase(landingPath(lang)), label: t.nav.home },
+  { href: withBase(directoryPath(lang)), label: t.nav.guides },
+  { href: withBase('/support/'), label: t.nav.support },
+  { href: withBase('/privacy-policy/'), label: t.nav.privacy },
+];
 ---
 <footer class="footer">
   <Container>
     <div class="top">
       <div class="about">
         <Logo />
-        <p>{site.tagline} Make photos, videos and PDFs smaller on your iPhone.</p>
+        <p>{t.footer.about}</p>
       </div>
       <nav aria-label="Footer">
         {navLinks.map((l) => <a href={l.href}>{l.label}</a>)}
-        <a href={site.termsUrl}>Terms of Use</a>
+        <a href={site.termsUrl}>{t.nav.terms}</a>
         <a href={site.appStoreUrl}>App Store</a>
       </nav>
     </div>
+    <nav class="langs" aria-label={t.footer.languages}>
+      {langs.map((other) => <a href={withBase(directoryPath(other))} lang={other} aria-current={other === lang ? 'true' : undefined}>{langNames[other]}</a>)}
+    </nav>
     <p class="legal">© {year} {site.name}. Apple, iPhone and App Store are trademarks of Apple Inc.</p>
   </Container>
 </footer>
@@ -27,5 +41,8 @@ const year = new Date().getFullYear();
   nav { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0.5rem 2rem; }
   nav a { color: #eceef5; text-decoration: none; font-weight: 600; padding: 0.6rem 0; }
   nav a:hover { color: var(--leaf); }
+  .langs { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; padding-block: 1rem; border-bottom: 1px solid rgb(255 255 255 / 0.12); }
+  .langs a { font-size: 0.9rem; font-weight: 500; padding: 0.35rem 0; }
+  .langs a[aria-current] { color: var(--leaf); }
   .legal { margin: 1.5rem 0 0; font-size: 0.85rem; color: #949bb3; }
 </style>
