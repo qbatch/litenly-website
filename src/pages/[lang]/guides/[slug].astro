@@ -1,0 +1,11 @@
+---
+import GuidePage from '../../../components/guides/GuidePage.astro';
+import { otherLangs, type Lang } from '../../../guides/i18n';
+import { guide, guideIds } from '../../../guides/guides';
+export function getStaticPaths() {
+  return otherLangs.flatMap((lang) => guideIds.map((id) => ({ params: { lang, slug: guide(id, lang).slug }, props: { id } })));
+}
+const { id } = Astro.props;
+const lang = Astro.params.lang as Lang;
+---
+<GuidePage id={id} lang={lang} />

@@ -1,0 +1,81 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Container from '../Container.astro';
+import PageHeader from '../PageHeader.astro';
+import FAQ from '../FAQ.astro';
+import LangMenu from './LangMenu.astro';
+import GuideList from './GuideList.astro';
+import AppCta from './AppCta.astro';
+import { withBase } from '../../data/site';
+import type { Lang } from '../../guides/i18n';
+import { alternates, directoryPath, guide, guidePath, landingPath, related, ui } from '../../guides/guides';
+import { appJsonLd, breadcrumbJsonLd, faqJsonLd } from '../../guides/schema';
+interface Props { id: string; lang: Lang }
+const { id, lang } = Astro.props;
+const g = guide(id, lang);
+const t = ui(lang);
+const site = Astro.site!;
+const path = guidePath(id, lang);
+const jsonLd = [
+  breadcrumbJsonLd([
+    { name: t.nav.home, path: landingPath(lang) },
+    { name: t.nav.guides, path: directoryPath(lang) },
+    { name: g.name, path },
+  ], site),
+  faqJsonLd(g.faq),
+  appJsonLd(lang, t.llms.summary),
+];
+---
+<MainLayout title={g.title} description={g.description} lang={lang} alternates={alternates((l) => withBase(guidePath(id, l)), site)} jsonLd={jsonLd}>
+  <PageHeader title={g.h1}>
+    <p>{g.intro}</p>
+    <LangMenu lang={lang} pathFor={(l) => guidePath(id, l)} label={t.footer.languages} />
+  </PageHeader>
+  <div class="section guide">
+    <Container narrow>
+      <nav class="crumbs" aria-label={t.guide.breadcrumb}>
+        <a href={withBase(landingPath(lang))}>{t.nav.home}</a> › <a href={withBase(directoryPath(lang))}>{t.nav.guides}</a> › <span aria-current="page">{g.name}</span>
+      </nav>
+
+      <h2>{t.guide.glance}</h2>
+      <table class="facts">
+        <tbody>{g.facts.map(([label, value]) => <tr><th scope="row">{label}</th><td>{value}</td></tr>)}</tbody>
+      </table>
+
+      <h2>{t.guide.how}</h2>
+      <ol class="steps">{g.steps.map((step) => <li>{step}</li>)}</ol>
+
+      <AppCta title={t.guide.ctaTitle} text={t.guide.ctaText} button={t.nav.download} />
+
+      <h2>{t.guide.tips}</h2>
+      <ul class="points">{g.tips.map((tip) => <li>{tip}</li>)}</ul>
+
+      <h2>{t.guide.limits}</h2>
+      <ul class="points">{g.limits.map((limit) => <li>{limit}</li>)}</ul>
+
+      <h2>{t.guide.faq}</h2>
+      <FAQ items={g.faq} />
+
+      <h2 class="related-title">{t.guide.related}</h2>
+      <GuideList ids={related(id)} lang={lang} />
+      <p class="all"><a href={withBase(directoryPath(lang))}>{t.guide.all}</a></p>
+    </Container>
+  </div>
+</MainLayout>
+<style>
+  .guide h2 { font-size: clamp(1.35rem, 1.1rem + 1vw, 1.75rem); margin-top: 2.5rem; }
+  .crumbs { font-size: 0.9rem; color: var(--ink-soft); margin-bottom: 1rem; }
+  .facts { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .facts th, .facts td { text-align: start; vertical-align: top; padding: 0.75rem 1rem; border-bottom: 1px solid var(--line); }
+  .facts tr:last-child th, .facts tr:last-child td { border-bottom: 0; }
+  .facts th { width: 38%; font-weight: 650; color: var(--ink); }
+  .facts td { color: var(--ink-soft); }
+  .steps { counter-reset: step; list-style: none; padding: 0; margin: 0; display: grid; gap: 0.75rem; }
+  .steps li { counter-increment: step; position: relative; padding: 0.9rem 1rem 0.9rem 3.4rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .steps li::before { content: counter(step); position: absolute; left: 1rem; top: 0.85rem; width: 1.7rem; height: 1.7rem; display: grid; place-items: center; border-radius: 50%; background: var(--accent-tint); color: var(--accent); font-weight: 800; font-size: 0.9rem; }
+  .points { padding-inline-start: 1.25rem; color: var(--ink-soft); }
+  .points li { margin-bottom: 0.5rem; }
+  .related-title { margin-bottom: 1rem; }
+  .all { margin-top: 1.25rem; font-weight: 650; }
+  @media (max-width: 560px) { .facts th { width: 45%; } }
+</style>

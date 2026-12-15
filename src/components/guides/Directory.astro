@@ -1,0 +1,51 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Container from '../Container.astro';
+import PageHeader from '../PageHeader.astro';
+import LangMenu from './LangMenu.astro';
+import GuideList from './GuideList.astro';
+import AppCta from './AppCta.astro';
+import { withBase } from '../../data/site';
+import type { Lang } from '../../guides/i18n';
+import { alternates, directoryPath, groups, guide, guidePath, guideIds, landingPath, ui } from '../../guides/guides';
+import { breadcrumbJsonLd, listJsonLd } from '../../guides/schema';
+interface Props { lang: Lang; landing?: boolean }
+const { lang, landing = false } = Astro.props;
+const t = ui(lang);
+const page = landing ? t.landing : t.directory;
+const site = Astro.site!;
+const pathFor = landing ? landingPath : directoryPath;
+const jsonLd = [
+  breadcrumbJsonLd(landing ? [{ name: t.nav.home, path: landingPath(lang) }] : [
+    { name: t.nav.home, path: landingPath(lang) },
+    { name: t.nav.guides, path: directoryPath(lang) },
+  ], site),
+  listJsonLd(guideIds.map((id) => ({ name: guide(id, lang).name, path: guidePath(id, lang) })), site),
+];
+---
+<MainLayout title={page.title} description={page.description} lang={lang} alternates={alternates((l) => withBase(pathFor(l)), site)} jsonLd={jsonLd}>
+  <PageHeader title={page.h1}>
+    <p>{page.intro}</p>
+    <LangMenu lang={lang} pathFor={pathFor} label={t.footer.languages} />
+  </PageHeader>
+  <div class="section">
+    <Container>
+      {landing && (
+        <ul class="points">{t.landing.points.map((point: string) => <li>{point}</li>)}</ul>
+      )}
+      {groups.map((group) => (
+        <section class="group">
+          <h2>{t.groups[group.id]}</h2>
+          <GuideList ids={group.guides} lang={lang} />
+        </section>
+      ))}
+      <AppCta title={t.guide.ctaTitle} text={t.guide.ctaText} button={t.nav.download} />
+    </Container>
+  </div>
+</MainLayout>
+<style>
+  .group h2 { font-size: clamp(1.35rem, 1.1rem + 1vw, 1.75rem); margin: 2.5rem 0 1rem; }
+  .group:first-of-type h2 { margin-top: 0; }
+  .points { list-style: none; padding: 0; margin: 0 0 3rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.75rem; }
+  .points li { padding: 1rem 1.15rem; background: var(--accent-tint); border-radius: var(--radius); color: var(--ink); font-weight: 600; }
+</style>

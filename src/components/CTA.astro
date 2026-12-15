@@ -14,8 +14,8 @@ import { site, withBase } from '../data/site';
       <div class="actions">
         {site.appStoreUrl
           ? <Button href={site.appStoreUrl} variant="light">Download on the App Store</Button>
-          : <Button href={withBase('/support')} variant="light">Read the usage guide</Button>}
-        <Button href={withBase('/privacy-policy')} variant="ghost-light">How your data is handled</Button>
+          : <Button href={withBase('/support/')} variant="light">Read the usage guide</Button>}
+        <Button href={withBase('/privacy-policy/')} variant="ghost-light">How your data is handled</Button>
       </div>
     </div>
   </Container>

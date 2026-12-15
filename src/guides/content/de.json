@@ -1,0 +1,1270 @@
+{
+ "ui": {
+  "skip": "Zum Inhalt springen",
+  "nav": {
+   "home": "Startseite",
+   "guides": "Anleitungen",
+   "pricing": "Preise",
+   "support": "Support",
+   "privacy": "Datenschutzerklärung",
+   "terms": "Nutzungsbedingungen",
+   "download": "Laden im App Store",
+   "menu": "Menü",
+   "dark": "Dunkelmodus"
+  },
+  "footer": {
+   "about": "Leichtere Dateien. Einfacheres Leben. Mach Fotos, Videos und PDFs auf deinem iPhone kleiner.",
+   "languages": "Sprachen"
+  },
+  "guide": {
+   "glance": "Auf einen Blick",
+   "how": "So geht’s in Litenly",
+   "tips": "Tipps",
+   "limits": "Was Litenly hier nicht kann",
+   "faq": "Fragen",
+   "related": "Ähnliche Anleitungen",
+   "all": "Alle Anleitungen",
+   "breadcrumb": "Brotkrümelnavigation",
+   "ctaTitle": "Litenly fürs iPhone",
+   "ctaText": "Fotos gratis komprimieren, mit Größenlimit in KB oder MB. Nichts wird hochgeladen."
+  },
+  "directory": {
+   "title": "Anleitungen: Fotos, Videos und PDFs am iPhone verkleinern",
+   "description": "Schritt für Schritt Fotos, Videos und PDFs am iPhone verkleinern: exakte KB- und MB-Größen, Pixelgröße ändern, HEIC in JPG, PDFs, Speicher freigeben.",
+   "h1": "Anleitungen",
+   "intro": "So machst du ein Foto, ein Video oder ein PDF auf deinem iPhone kleiner, eine Aufgabe nach der anderen."
+  },
+  "landing": {
+   "title": "Litenly: Fotos, Videos und PDFs am iPhone komprimieren",
+   "description": "Litenly macht Fotos, Videos und PDFs auf deinem iPhone kleiner, auf die Größe, die du in KB oder MB wählst. Fotos gratis komprimieren, ohne Upload.",
+   "h1": "Fotos, Videos und PDFs am iPhone verkleinern",
+   "intro": "Anleitungen für jedes Größenlimit und jeden Dateityp, mit den echten Schritten in der App.",
+   "points": [
+    "Größe in KB oder MB festlegen",
+    "Fotos gratis und unbegrenzt komprimieren",
+    "Nichts verlässt dein iPhone"
+   ]
+  },
+  "groups": {
+   "size": "Foto auf eine exakte Größe komprimieren",
+   "photo": "Fotos",
+   "video": "Videos",
+   "pdf": "PDFs",
+   "storage": "Speicher"
+  },
+  "llms": {
+   "summary": "Litenly ist eine iPhone-App (iOS 17 oder neuer), die Fotos, Videos und PDFs direkt auf dem Gerät kleiner macht. Du legst ein Größenlimit in KB oder MB fest, und die App findet die beste Qualität, die hineinpasst; die Pixelgröße ändert sie nur, wenn du das willst. Einzelne Fotos zu komprimieren ist gratis und unbegrenzt. Es gibt kein Konto, keinen Upload und keine Analyse-Tools.",
+   "guides": "Jede Anleitung unten erklärt eine Aufgabe Schritt für Schritt, mit den echten Tastennamen der App, den Kosten und dem, was die App nicht kann."
+  }
+ },
+ "guides": {
+  "photo-20kb": {
+   "slug": "foto-auf-20kb-verkleinern",
+   "name": "Foto auf 20 KB verkleinern",
+   "title": "Foto auf 20 KB verkleinern am iPhone (gratis) | Litenly",
+   "description": "Foto oder Unterschrift am iPhone unter 20 KB bringen. Litenly findet die beste Qualität, die passt, und verkleinert nur bei Bedarf. Gratis.",
+   "h1": "So verkleinerst du ein Foto am iPhone auf 20 KB",
+   "intro": "Foto auf 20 KB verkleinern: Das ist eines der kleinsten Limits in Formularen, oft für eine Unterschrift oder ein Miniaturfoto. Ein iPhone-Foto in voller Größe wird ohne weniger Pixel nicht so klein, deshalb bietet Litenly an, es für dich zu verkleinern.",
+   "facts": [
+    [
+     "Größenlimit",
+     "20 KB (eine Vorgabe in Litenly)"
+    ],
+    [
+     "Pixelgröße, die meist passt",
+     "Etwa 240–320 px an der langen Seite, in unserem Test mit fünf Kamerafotos"
+    ],
+    [
+     "Ausgabe",
+     "JPEG oder HEIC; PNG kann keine Zielgröße erreichen"
+    ],
+    [
+     "Kosten",
+     "Gratis, ohne Limit für einzelne Fotos"
+    ],
+    [
+     "Wo es läuft",
+     "Auf deinem iPhone; nichts wird hochgeladen"
+    ]
+   ],
+   "steps": [
+    "Öffne Litenly und tippe auf „Foto wählen“. Wähle das Foto aus deiner Mediathek oder tippe auf „Aus Dateien wählen“, wenn das Foto in der Dateien-App liegt.",
+    "Wähle unter „Größenlimit“ KB und tippe auf 20 KB.",
+    "Wähle unter „Format“ JPEG, wenn die Website ein JPG verlangt. Sonst bleibt ein iPhone-Foto im HEIC-Format HEIC.",
+    "Prüfe „Neue Größe“. Zeigt Litenly „Größe zu klein“, tippe auf „Auf 20 KB verkleinern“: Die Pixelgröße wird bei gleichem Seitenverhältnis gesenkt, bis die Datei passt.",
+    "Tippe auf „Bild komprimieren →“. Ändere auf „Ergebnis“ bei Bedarf das Feld „Dateiname“ und tippe dann auf „In Fotos sichern“, sichere in Dateien oder tippe auf „Teilen“."
+   ],
+   "tips": [
+    "Schneide eine Unterschrift vorher in der Fotos-App eng zu, damit die Pixel auf die Tinte entfallen und nicht auf das Papier.",
+    "Unterschreib mit dunkler Tinte auf weißem Papier und fotografiere bei gutem Licht: Gleichmäßige Flächen lassen sich gut komprimieren.",
+    "Litenly rechnet 1 KB als 1.000 Bytes. Eine Datei unter 20 KB in Litenly ist also auch auf einer Website unter 20 KB, die mit 1.024 Bytes rechnet."
+   ],
+   "limits": [
+    "Litenly fügt nie Bytes hinzu, um eine Mindestgröße zu erreichen. Verlangt ein Formular auch eine Mindestgröße, wähle ein größeres Limit.",
+    "Exakte Pixelgrößen (zum Beispiel 200 × 230 px) brauchen „Eigene Größe und Zuschnitt“, das gehört zu Litenly Pro. Die Größen „Max. 2048“ und „1080 Quadrat“ sind gratis.",
+    "Auf diesem Bildschirm geht immer nur ein Foto. Mehrere Fotos auf einmal laufen über Smart Gallery; dort behält jedes Foto seine Pixelgröße und sein Format, und es gibt kein KB-Ziel."
+   ],
+   "faq": [
+    {
+     "q": "Warum zeigt Litenly bei 20 KB „Größe zu klein“?",
+     "a": "In voller Pixelgröße liegt selbst die niedrigste sinnvolle Qualität über 20 KB. Tippe auf „Auf 20 KB verkleinern“: Litenly macht das Bild bei gleichem Seitenverhältnis kleiner, bis die Datei passt."
+    },
+    {
+     "q": "Ist ein 20-KB-Foto noch scharf?",
+     "a": "Für eine Unterschrift oder ein kleines Ausweis-Miniaturbild meistens ja. In unserem Test passten 240–320 px an der langen Seite unter 20 KB; das reicht für eine kleine Vorschau, aber nicht für einen Ausdruck."
+    },
+    {
+     "q": "Kostet das etwas?",
+     "a": "Nein. Einzelne Fotos auf ein beliebiges Größenlimit zu komprimieren ist in Litenly gratis und unbegrenzt."
+    }
+   ]
+  },
+  "photo-50kb": {
+   "slug": "foto-auf-50kb-verkleinern",
+   "name": "Foto auf 50 KB verkleinern",
+   "title": "Foto auf 50 KB verkleinern am iPhone (gratis) | Litenly",
+   "description": "Foto am iPhone unter 50 KB bringen, für Online-Formular oder Bewerbung: Vorgabe 50 KB wählen, neue Größe prüfen und als JPG sichern.",
+   "h1": "So verkleinerst du ein Foto am iPhone auf 50 KB",
+   "intro": "Foto auf 50 KB verkleinern verlangen viele Online-Bewerbungen. Litenly hat dafür eine Vorgabe: Die Qualität sinkt, bis die Datei passt, und reicht das nicht, bietet Litenly an, das Foto zu verkleinern.",
+   "facts": [
+    [
+     "Größenlimit",
+     "50 KB (eine Vorgabe in Litenly)"
+    ],
+    [
+     "Pixelgröße, die meist passt",
+     "Etwa 400 px an der langen Seite bei guter Qualität, bis etwa 640 px bei niedrigerer Qualität, in unserem Test"
+    ],
+    [
+     "Ausgabe",
+     "JPEG oder HEIC; PNG kann keine Zielgröße erreichen"
+    ],
+    [
+     "Kosten",
+     "Gratis, ohne Limit für einzelne Fotos"
+    ],
+    [
+     "Wo es läuft",
+     "Auf deinem iPhone; nichts wird hochgeladen"
+    ]
+   ],
+   "steps": [
+    "Öffne Litenly und tippe auf „Foto wählen“. Wähle das Foto aus deiner Mediathek oder tippe auf „Aus Dateien wählen“, wenn das Foto in der Dateien-App liegt.",
+    "Wähle unter „Größenlimit“ KB und tippe auf 50 KB.",
+    "Wähle unter „Format“ JPEG, wenn die Website ein JPG verlangt. Sonst bleibt ein iPhone-Foto im HEIC-Format HEIC.",
+    "Prüfe „Neue Größe“. Zeigt Litenly „Größe zu klein“, tippe auf „Auf 50 KB verkleinern“: Die Pixelgröße wird bei gleichem Seitenverhältnis gesenkt, bis die Datei passt.",
+    "Tippe auf „Bild komprimieren →“. Ändere auf „Ergebnis“ bei Bedarf das Feld „Dateiname“ und tippe dann auf „In Fotos sichern“, sichere in Dateien oder tippe auf „Teilen“."
+   ],
+   "tips": [
+    "Schneide das Foto vorher in der Fotos-App auf das Gesicht oder das Dokument zu; weniger Hintergrund lässt mehr von den 50 KB für das Wichtige.",
+    "Nennt das Formular neben der Dateigröße auch Pixelmaße, prüfe sie vor dem Hochladen auf dem Bildschirm „Ergebnis“.",
+    "Benenne die Datei auf dem Bildschirm „Ergebnis“ um, wenn das Formular einen bestimmten Namen verlangt."
+   ],
+   "limits": [
+    "Litenly fügt nie Bytes hinzu, um eine Mindestgröße zu erreichen. Verlangt ein Formular auch eine Mindestgröße, wähle ein größeres Limit.",
+    "Exakte Pixelgrößen (zum Beispiel 200 × 230 px) brauchen „Eigene Größe und Zuschnitt“, das gehört zu Litenly Pro. Die Größen „Max. 2048“ und „1080 Quadrat“ sind gratis.",
+    "Auf diesem Bildschirm geht immer nur ein Foto. Mehrere Fotos auf einmal laufen über Smart Gallery; dort behält jedes Foto seine Pixelgröße und sein Format, und es gibt kein KB-Ziel."
+   ],
+   "faq": [
+    {
+     "q": "Wird mein Foto bei 50 KB unscharf?",
+     "a": "Das hängt von der Pixelgröße ab. In unserem Test blieben Fotos mit etwa 400 px an der langen Seite bei guter Qualität unter 50 KB. Ein Formular, das 50 KB verlangt, erwartet meist so ein kleines Foto."
+    },
+    {
+     "q": "Kann ich es mit dem Original vergleichen?",
+     "a": "Ja. Der Bildschirm „Ergebnis“ zeigt das Original und das komprimierte Foto nebeneinander, mit beiden Größen."
+    },
+    {
+     "q": "Behält Litenly mein Originalfoto?",
+     "a": "Ja, außer du wählst „Original ersetzen“ und bestätigst die Abfrage von Apple. Standardmäßig wird das kleinere Foto als eigene Kopie gesichert."
+    }
+   ]
+  },
+  "photo-100kb": {
+   "slug": "foto-auf-100kb-verkleinern",
+   "name": "Foto auf 100 KB verkleinern",
+   "title": "Foto auf 100 KB verkleinern am iPhone (gratis) | Litenly",
+   "description": "Foto am iPhone mit wenigen Tippern unter 100 KB bringen: Vorgabe 100 KB antippen, als JPG sichern. Gratis, auf dem Gerät, ohne Upload.",
+   "h1": "So verkleinerst du ein Foto am iPhone auf 100 KB",
+   "intro": "Foto auf 100 KB verkleinern: 100 KB ist ein übliches Upload-Limit für Bewerbungsfotos und gescannte Dokumente. In Litenly ist es eine Vorgabe: Tippe sie an, und Litenly findet die beste Qualität, die unter 100 KB bleibt.",
+   "facts": [
+    [
+     "Größenlimit",
+     "100 KB (eine Vorgabe in Litenly)"
+    ],
+    [
+     "Pixelgröße, die meist passt",
+     "Etwa 640 px an der langen Seite bei guter Qualität, bis etwa 1.000 px bei niedrigerer Qualität, in unserem Test"
+    ],
+    [
+     "Ausgabe",
+     "JPEG oder HEIC; PNG kann keine Zielgröße erreichen"
+    ],
+    [
+     "Kosten",
+     "Gratis, ohne Limit für einzelne Fotos"
+    ],
+    [
+     "Wo es läuft",
+     "Auf deinem iPhone; nichts wird hochgeladen"
+    ]
+   ],
+   "steps": [
+    "Öffne Litenly und tippe auf „Foto wählen“. Wähle das Foto aus deiner Mediathek oder tippe auf „Aus Dateien wählen“, wenn das Foto in der Dateien-App liegt.",
+    "Wähle unter „Größenlimit“ KB und tippe auf 100 KB.",
+    "Wähle unter „Format“ JPEG, wenn die Website ein JPG verlangt. Sonst bleibt ein iPhone-Foto im HEIC-Format HEIC.",
+    "Prüfe „Neue Größe“. Zeigt Litenly „Größe zu klein“, tippe auf „Auf 100 KB verkleinern“: Die Pixelgröße wird bei gleichem Seitenverhältnis gesenkt, bis die Datei passt.",
+    "Tippe auf „Bild komprimieren →“. Ändere auf „Ergebnis“ bei Bedarf das Feld „Dateiname“ und tippe dann auf „In Fotos sichern“, sichere in Dateien oder tippe auf „Teilen“."
+   ],
+   "tips": [
+    "Fotografiere ein Dokument flach und bei gleichmäßigem Licht; Schatten und Struktur kosten Bytes.",
+    "Ist das Foto sehr groß, probier unter „Abmessungen“ die Option „Max. 2048“: Weniger Pixel bei höherer Qualität sehen oft besser aus als volle Größe bei niedriger Qualität.",
+    "Dein Foto wird zum Komprimieren nicht an eine Website geschickt; das zählt bei Ausweisen und Zeugnissen."
+   ],
+   "limits": [
+    "Litenly fügt nie Bytes hinzu, um eine Mindestgröße zu erreichen. Verlangt ein Formular auch eine Mindestgröße, wähle ein größeres Limit.",
+    "Exakte Pixelgrößen (zum Beispiel 200 × 230 px) brauchen „Eigene Größe und Zuschnitt“, das gehört zu Litenly Pro. Die Größen „Max. 2048“ und „1080 Quadrat“ sind gratis.",
+    "Auf diesem Bildschirm geht immer nur ein Foto. Mehrere Fotos auf einmal laufen über Smart Gallery; dort behält jedes Foto seine Pixelgröße und sein Format, und es gibt kein KB-Ziel."
+   ],
+   "faq": [
+    {
+     "q": "Wie verkleinere ich ein Foto ohne Online-Tool auf 100 KB?",
+     "a": "Mit einer App, die auf dem Handy arbeitet. Litenly komprimiert das Foto auf deinem iPhone, mit einer Vorgabe für 100 KB, und lädt es nirgendwohin hoch."
+    },
+    {
+     "q": "Warum ist mein Ergebnis 97 KB und nicht genau 100 KB?",
+     "a": "Ein Größenlimit ist ein Höchstwert. Litenly findet die beste Qualität, die darunter bleibt, daher landet die Datei meist etwas darunter."
+    },
+    {
+     "q": "Kann ich aus einem HEIC-Foto ein JPG machen?",
+     "a": "Ja. Wähle vor dem Komprimieren unter „Format“ JPEG. HEIC in JPEG umzuwandeln ist gratis."
+    }
+   ]
+  },
+  "photo-200kb": {
+   "slug": "foto-auf-200kb-verkleinern",
+   "name": "Foto auf 200 KB verkleinern",
+   "title": "Foto auf 200 KB verkleinern am iPhone (gratis) | Litenly",
+   "description": "Foto am iPhone unter 200 KB bringen, für Formulare, Portale und E-Mail. Mit der Vorgabe 200 KB wählt Litenly die beste Qualität, die passt.",
+   "h1": "So verkleinerst du ein Foto am iPhone auf 200 KB",
+   "intro": "Foto auf 200 KB verkleinern lässt Platz für ein scharfes Foto einer Person oder einer Seite. Die Vorgabe 200 KB in Litenly behält die Pixelgröße, wo es geht, und senkt die Qualität nur so weit wie nötig.",
+   "facts": [
+    [
+     "Größenlimit",
+     "200 KB (eine Vorgabe in Litenly)"
+    ],
+    [
+     "Pixelgröße, die meist passt",
+     "Etwa 1.000 px an der langen Seite bei guter Qualität, 1.280–1.600 px bei niedrigerer Qualität, in unserem Test"
+    ],
+    [
+     "Ausgabe",
+     "JPEG oder HEIC; PNG kann keine Zielgröße erreichen"
+    ],
+    [
+     "Kosten",
+     "Gratis, ohne Limit für einzelne Fotos"
+    ],
+    [
+     "Wo es läuft",
+     "Auf deinem iPhone; nichts wird hochgeladen"
+    ]
+   ],
+   "steps": [
+    "Öffne Litenly und tippe auf „Foto wählen“. Wähle das Foto aus deiner Mediathek oder tippe auf „Aus Dateien wählen“, wenn das Foto in der Dateien-App liegt.",
+    "Wähle unter „Größenlimit“ KB und tippe auf 200 KB.",
+    "Wähle unter „Format“ JPEG, wenn die Website ein JPG verlangt. Sonst bleibt ein iPhone-Foto im HEIC-Format HEIC.",
+    "Prüfe „Neue Größe“. Zeigt Litenly „Größe zu klein“, tippe auf „Auf 200 KB verkleinern“: Die Pixelgröße wird bei gleichem Seitenverhältnis gesenkt, bis die Datei passt.",
+    "Tippe auf „Bild komprimieren →“. Ändere auf „Ergebnis“ bei Bedarf das Feld „Dateiname“ und tippe dann auf „In Fotos sichern“, sichere in Dateien oder tippe auf „Teilen“."
+   ],
+   "tips": [
+    "Ein detailreiches Motiv (Blätter, Menschenmengen, Kies) braucht mehr Bytes als ein Gesicht vor einer glatten Wand; rechne damit, dass es weniger Pixel bekommt.",
+    "Prüfe den Vergleichsregler auf dem Bildschirm „Ergebnis“, bevor du das Foto verschickst.",
+    "„Metadaten entfernen“ ist voreingestellt, daher fehlen dem kleineren Foto Standort und Kameradaten."
+   ],
+   "limits": [
+    "Litenly fügt nie Bytes hinzu, um eine Mindestgröße zu erreichen. Verlangt ein Formular auch eine Mindestgröße, wähle ein größeres Limit.",
+    "Exakte Pixelgrößen (zum Beispiel 200 × 230 px) brauchen „Eigene Größe und Zuschnitt“, das gehört zu Litenly Pro. Die Größen „Max. 2048“ und „1080 Quadrat“ sind gratis.",
+    "Auf diesem Bildschirm geht immer nur ein Foto. Mehrere Fotos auf einmal laufen über Smart Gallery; dort behält jedes Foto seine Pixelgröße und sein Format, und es gibt kein KB-Ziel."
+   ],
+   "faq": [
+    {
+     "q": "Reichen 200 KB für den Upload eines Passfotos?",
+     "a": "Für die meisten Online-Uploads ja: In unserem Test passte ein Foto mit etwa 1.000 px an der langen Seite bei guter Qualität. Prüfe aber auch die genaue Pixelgröße, die die Website verlangt."
+    },
+    {
+     "q": "Was, wenn das Foto schon unter 200 KB ist?",
+     "a": "Litenly sagt es dir, und mit „Importierte Datei verwenden“ bleibt es, wie es ist."
+    },
+    {
+     "q": "Kann ich eine Größe zwischen den Vorgaben eingeben, etwa 150 KB?",
+     "a": "Ja. Gib unter „Größenlimit“ einen beliebigen Wert in das eigene Feld ein. Litenly nimmt Größen ab 1 KB bis zur Größe des Fotos selbst an."
+    }
+   ]
+  },
+  "photo-500kb": {
+   "slug": "foto-auf-500kb-verkleinern",
+   "name": "Foto auf 500 KB verkleinern",
+   "title": "Foto auf 500 KB verkleinern am iPhone (gratis) | Litenly",
+   "description": "Foto am iPhone unter 500 KB bringen und scharf halten. Die Vorgabe 500 KB in Litenly senkt die Qualität nur so weit wie nötig. Gratis, auf dem Gerät.",
+   "h1": "So verkleinerst du ein Foto am iPhone auf 500 KB",
+   "intro": "Foto auf 500 KB verkleinern reicht für ein scharfes Foto auf jedem Handydisplay. Das passt für Portale, Inserate und E-Mail, wenn das Limit ein halbes Megabyte ist. In Litenly ist es eine Vorgabe.",
+   "facts": [
+    [
+     "Größenlimit",
+     "500 KB (eine Vorgabe in Litenly)"
+    ],
+    [
+     "Pixelgröße, die meist passt",
+     "Etwa 1.600–2.000 px an der langen Seite bei guter Qualität, in unserem Test"
+    ],
+    [
+     "Ausgabe",
+     "JPEG oder HEIC; PNG kann keine Zielgröße erreichen"
+    ],
+    [
+     "Kosten",
+     "Gratis, ohne Limit für einzelne Fotos"
+    ],
+    [
+     "Wo es läuft",
+     "Auf deinem iPhone; nichts wird hochgeladen"
+    ]
+   ],
+   "steps": [
+    "Öffne Litenly und tippe auf „Foto wählen“. Wähle das Foto aus deiner Mediathek oder tippe auf „Aus Dateien wählen“, wenn das Foto in der Dateien-App liegt.",
+    "Wähle unter „Größenlimit“ KB und tippe auf 500 KB.",
+    "Wähle unter „Format“ JPEG, wenn die Website ein JPG verlangt. Sonst bleibt ein iPhone-Foto im HEIC-Format HEIC.",
+    "Prüfe „Neue Größe“. Zeigt Litenly „Größe zu klein“, tippe auf „Auf 500 KB verkleinern“: Die Pixelgröße wird bei gleichem Seitenverhältnis gesenkt, bis die Datei passt.",
+    "Tippe auf „Bild komprimieren →“. Ändere auf „Ergebnis“ bei Bedarf das Feld „Dateiname“ und tippe dann auf „In Fotos sichern“, sichere in Dateien oder tippe auf „Teilen“."
+   ],
+   "tips": [
+    "Wähle unter „Abmessungen“ die Option „Max. 2048“: Ein 12-MP-Foto, verkleinert auf 2.048 px, passt meist bei guter Qualität in 500 KB.",
+    "HEIC ergibt bei gleicher Qualität eine kleinere Datei als JPEG, falls die Website HEIC annimmt.",
+    "Prüfe Gesichter und Text mit dem Vergleichsregler auf dem Bildschirm „Ergebnis“."
+   ],
+   "limits": [
+    "Litenly fügt nie Bytes hinzu, um eine Mindestgröße zu erreichen. Verlangt ein Formular auch eine Mindestgröße, wähle ein größeres Limit.",
+    "Exakte Pixelgrößen (zum Beispiel 200 × 230 px) brauchen „Eigene Größe und Zuschnitt“, das gehört zu Litenly Pro. Die Größen „Max. 2048“ und „1080 Quadrat“ sind gratis.",
+    "Auf diesem Bildschirm geht immer nur ein Foto. Mehrere Fotos auf einmal laufen über Smart Gallery; dort behält jedes Foto seine Pixelgröße und sein Format, und es gibt kein KB-Ziel."
+   ],
+   "faq": [
+    {
+     "q": "Sieht ein 500-KB-Foto gut aus?",
+     "a": "Auf einem Handy- oder Laptop-Bildschirm meistens ja. In unserem Test passten Fotos bis etwa 2.000 px an der langen Seite bei guter Qualität unter 500 KB."
+    },
+    {
+     "q": "Warum nicht einfach das Original schicken?",
+     "a": "Ein iPhone-Foto hat oft 2–5 MB, und das lehnen viele Formulare und Portale ab."
+    },
+    {
+     "q": "Verändert Litenly das Originalfoto?",
+     "a": "Nein. Das kleinere Foto ist eine eigene Kopie, außer du wählst „Original ersetzen“ und bestätigst die Abfrage von Apple."
+    }
+   ]
+  },
+  "photo-1mb": {
+   "slug": "foto-auf-1mb-verkleinern",
+   "name": "Foto auf 1 MB verkleinern",
+   "title": "Foto auf 1 MB verkleinern am iPhone (gratis) | Litenly",
+   "description": "iPhone-Foto unter 1 MB bringen, meist ohne sichtbaren Verlust. Größenlimit auf MB stellen, 1 MB antippen, sichern. Gratis, auf dem Gerät.",
+   "h1": "So verkleinerst du ein Foto am iPhone auf 1 MB",
+   "intro": "Foto auf 1 MB verkleinern: Unter 1 MB sehen die meisten Fotos auf dem Bildschirm noch so scharf aus wie das Original. Stell das Größenlimit in Litenly auf MB und tippe auf die Vorgabe 1 MB.",
+   "facts": [
+    [
+     "Größenlimit",
+     "1 MB (eine Vorgabe in Litenly, unter MB)"
+    ],
+    [
+     "Pixelgröße, die meist passt",
+     "Etwa 2.000–3.000 px an der langen Seite bei guter Qualität, in unserem Test"
+    ],
+    [
+     "Wie Litenly rechnet",
+     "1 MB = 1.000 KB, die Datei ist also auch auf Websites unter 1 MB, die mit 1.024 KB rechnen"
+    ],
+    [
+     "Kosten",
+     "Gratis, ohne Limit für einzelne Fotos"
+    ],
+    [
+     "Wo es läuft",
+     "Auf deinem iPhone; nichts wird hochgeladen"
+    ]
+   ],
+   "steps": [
+    "Öffne Litenly und tippe auf „Foto wählen“. Wähle das Foto aus deiner Mediathek oder tippe auf „Aus Dateien wählen“, wenn das Foto in der Dateien-App liegt.",
+    "Wähle unter „Größenlimit“ MB und tippe auf 1 MB.",
+    "Wähle unter „Format“ JPEG, wenn die Website ein JPG verlangt. Sonst bleibt ein iPhone-Foto im HEIC-Format HEIC.",
+    "Prüfe „Neue Größe“. Zeigt Litenly „Größe zu klein“, tippe auf „Auf 1 MB verkleinern“: Die Pixelgröße wird bei gleichem Seitenverhältnis gesenkt, bis die Datei passt.",
+    "Tippe auf „Bild komprimieren →“. Ändere auf „Ergebnis“ bei Bedarf das Feld „Dateiname“ und tippe dann auf „In Fotos sichern“, sichere in Dateien oder tippe auf „Teilen“."
+   ],
+   "tips": [
+    "Lass „Abmessungen“ zuerst auf „Original“; bei 1 MB bringt Litenly das Foto oft allein durch niedrigere Qualität unter.",
+    "Gibt die Website das Limit in MB mit Nachkommastellen an, tippe es in das eigene Feld, zum Beispiel 1,5.",
+    "Wähle HEIC, wenn das Ziel es annimmt: Das Foto wird bei gleicher Größe schärfer."
+   ],
+   "limits": [
+    "Litenly fügt nie Bytes hinzu, um eine Mindestgröße zu erreichen. Verlangt ein Formular auch eine Mindestgröße, wähle ein größeres Limit.",
+    "Exakte Pixelgrößen (zum Beispiel 200 × 230 px) brauchen „Eigene Größe und Zuschnitt“, das gehört zu Litenly Pro. Die Größen „Max. 2048“ und „1080 Quadrat“ sind gratis.",
+    "Auf diesem Bildschirm geht immer nur ein Foto. Mehrere Fotos auf einmal laufen über Smart Gallery; dort behält jedes Foto seine Pixelgröße und sein Format, und es gibt kein KB-Ziel."
+   ],
+   "faq": [
+    {
+     "q": "Ist 1 MB in Litenly dasselbe wie 1 MB auf der Upload-Seite?",
+     "a": "Litenly rechnet 1 MB als 1.000.000 Bytes. Manche Websites rechnen mit 1.048.576. So oder so kommt eine Datei unter 1 MB in Litenly durch."
+    },
+    {
+     "q": "Sehe ich bei 1 MB einen Unterschied?",
+     "a": "Auf dem Bildschirm meistens nicht. Prüf es mit dem Vergleichsregler auf dem Bildschirm „Ergebnis“."
+    },
+    {
+     "q": "Kann ich Datum und Standort des Fotos behalten?",
+     "a": "Metadaten zu behalten ist eine Option von Litenly Pro. Standardmäßig werden die Metadaten samt Standort entfernt."
+    }
+   ]
+  },
+  "photo-2mb": {
+   "slug": "foto-auf-2mb-verkleinern",
+   "name": "Foto auf 2 MB verkleinern",
+   "title": "Foto auf 2 MB verkleinern am iPhone (gratis) | Litenly",
+   "description": "iPhone-Foto in voller Auflösung unter 2 MB bringen, für Uploads und E-Mail. Wähle 2 MB in Litenly: Die Pixel bleiben, nur die Qualität sinkt.",
+   "h1": "So verkleinerst du ein Foto am iPhone auf 2 MB",
+   "intro": "Foto auf 2 MB verkleinern braucht selten weniger Pixel. Litenly behält die volle Größe und senkt die Qualität nur so weit wie nötig, damit sich das Foto weiterhin gut drucken lässt.",
+   "facts": [
+    [
+     "Größenlimit",
+     "2 MB (eine Vorgabe in Litenly, unter MB)"
+    ],
+    [
+     "Pixelgröße, die meist passt",
+     "Volle Größe bei einem 12-MP-Foto, in unserem Test"
+    ],
+    [
+     "Ausgabe",
+     "JPEG oder HEIC; PNG kann keine Zielgröße erreichen"
+    ],
+    [
+     "Kosten",
+     "Gratis, ohne Limit für einzelne Fotos"
+    ],
+    [
+     "Wo es läuft",
+     "Auf deinem iPhone; nichts wird hochgeladen"
+    ]
+   ],
+   "steps": [
+    "Öffne Litenly und tippe auf „Foto wählen“. Wähle das Foto aus deiner Mediathek oder tippe auf „Aus Dateien wählen“, wenn das Foto in der Dateien-App liegt.",
+    "Wähle unter „Größenlimit“ MB und tippe auf 2 MB.",
+    "Wähle unter „Format“ JPEG, wenn die Website ein JPG verlangt. Sonst bleibt ein iPhone-Foto im HEIC-Format HEIC.",
+    "Prüfe „Neue Größe“. Zeigt Litenly „Größe zu klein“, tippe auf „Auf 2 MB verkleinern“: Die Pixelgröße wird bei gleichem Seitenverhältnis gesenkt, bis die Datei passt.",
+    "Tippe auf „Bild komprimieren →“. Ändere auf „Ergebnis“ bei Bedarf das Feld „Dateiname“ und tippe dann auf „In Fotos sichern“, sichere in Dateien oder tippe auf „Teilen“."
+   ],
+   "tips": [
+    "Ein 48-MP-Foto von einem neueren iPhone braucht eventuell „Max. 2048“ oder ein kleineres Limit; prüfe „Neue Größe“, bevor du komprimierst.",
+    "Der Bildschirm „Ergebnis“ zeigt die Qualität, die Litenly verwendet hat; so siehst du, wie weit sie gesenkt werden musste.",
+    "Um mehrere Fotos mit je unter 2 MB zu schicken, komprimiere sie einzeln und teile sie dann gemeinsam aus der Fotos-App."
+   ],
+   "limits": [
+    "Litenly fügt nie Bytes hinzu, um eine Mindestgröße zu erreichen. Verlangt ein Formular auch eine Mindestgröße, wähle ein größeres Limit.",
+    "Exakte Pixelgrößen (zum Beispiel 200 × 230 px) brauchen „Eigene Größe und Zuschnitt“, das gehört zu Litenly Pro. Die Größen „Max. 2048“ und „1080 Quadrat“ sind gratis.",
+    "Auf diesem Bildschirm geht immer nur ein Foto. Mehrere Fotos auf einmal laufen über Smart Gallery; dort behält jedes Foto seine Pixelgröße und sein Format, und es gibt kein KB-Ziel."
+   ],
+   "faq": [
+    {
+     "q": "Behält das Foto seine Auflösung?",
+     "a": "Meistens ja. In unserem Test passten 12-MP-Kamerafotos in voller Größe unter 2 MB, mit einer niedrigeren Qualitätsstufe. Litenly ändert die Pixelgröße nur, wenn du eine Abmessung oder „Auf … verkleinern“ wählst."
+    },
+    {
+     "q": "Und Fotos von iPhones mit 48 MP?",
+     "a": "Sie haben viermal so viele Pixel, daher brauchen 2 MB eventuell eine niedrigere Qualität oder weniger Pixel. Litenly zeigt dir die „Neue Größe“, bevor du loslegst."
+    },
+    {
+     "q": "Ist das gratis?",
+     "a": "Ja. Einzelne Fotos zu komprimieren ist gratis und unbegrenzt."
+    }
+   ]
+  },
+  "compress-photo": {
+   "slug": "foto-komprimieren-iphone",
+   "name": "Foto am iPhone komprimieren",
+   "title": "Foto am iPhone komprimieren (gratis, ohne Upload) | Litenly",
+   "description": "Jedes iPhone-Foto verkleinern: Größenlimit in KB oder MB festlegen, neue Größe prüfen, Original behalten oder ersetzen. Gratis, auf dem Gerät.",
+   "h1": "So komprimierst du ein Foto am iPhone",
+   "intro": "Foto am iPhone komprimieren geht in der Fotos-App nicht: Dort gibt es keine Einstellung, um ein einzelnes Foto kleiner zu machen. Litenly erledigt das auf einem Bildschirm: Größenlimit wählen, neue Größe sehen, dann eine kleinere Kopie sichern oder das Original ersetzen.",
+   "facts": [
+    [
+     "Fotos, die es öffnet",
+     "JPEG, PNG und HEIC, aus deiner Mediathek oder der Dateien-App"
+    ],
+    [
+     "Formate, die es sichert",
+     "JPEG, PNG oder HEIC"
+    ],
+    [
+     "So legst du die Größe fest",
+     "Vorgaben in KB oder MB, eine empfohlene Größe oder ein eigener Wert"
+    ],
+    [
+     "Kosten",
+     "Gratis, ohne Limit für einzelne Fotos"
+    ],
+    [
+     "Wo es läuft",
+     "Auf deinem iPhone; nichts wird hochgeladen"
+    ]
+   ],
+   "steps": [
+    "Öffne Litenly, tippe auf „Foto wählen“ und wähle ein Foto.",
+    "Behalte auf „Verkleinern“ die Größe „Empfohlen“ oder wähle unter „Größenlimit“ eine andere.",
+    "Ändere bei Bedarf „Qualität“, „Abmessungen“ oder „Format“. „Neue Größe“ aktualisiert sich dabei.",
+    "Wähle „Kleinere Kopie“, um das Original zu behalten, oder „Original ersetzen“, um es auszutauschen.",
+    "Tippe auf „Bild komprimieren →“. Ein Foto aus der Mediathek wird in Fotos gesichert; du kannst es auch in Dateien sichern oder teilen."
+   ],
+   "tips": [
+    "Das Ergebnis ist nie größer als das Original.",
+    "„Original ersetzen“ entfernt das alte Foto erst nach der Abfrage von Apple, und es landet für etwa 30 Tage in „Zuletzt gelöscht“.",
+    "Litenly entfernt Standort und andere Metadaten standardmäßig."
+   ],
+   "limits": [
+    "Hier wird immer nur ein Foto komprimiert; für viele Fotos nimm Smart Gallery.",
+    "GIF-, WebP-, TIFF-, BMP-, AVIF-, RAW-, SVG- und PSD-Dateien öffnet es nicht.",
+    "Ein Live Photo wird zu einem Standbild."
+   ],
+   "faq": [
+    {
+     "q": "Kann ich ein Foto am iPhone ohne App komprimieren?",
+     "a": "Nicht auf eine gewählte Größe. „Einstellungen > Kamera > Formate“ ändert nur, wie neue Fotos aufgenommen werden. Um ein vorhandenes Foto kleiner zu machen, brauchst du eine App wie Litenly."
+    },
+    {
+     "q": "Löscht das Komprimieren das Original?",
+     "a": "Nein. Litenly sichert eine kleinere Kopie, außer du wählst „Original ersetzen“ und bestätigst die Abfrage von Apple."
+    },
+    {
+     "q": "Ist das wirklich gratis?",
+     "a": "Ja. Einzelne Fotos zu komprimieren ist gratis und unbegrenzt. Litenly Pro bringt zusätzliche Optionen wie eigene Pixelgrößen und das Behalten von Metadaten."
+    }
+   ]
+  },
+  "without-quality-loss": {
+   "slug": "foto-komprimieren-ohne-qualitaetsverlust",
+   "name": "Ohne sichtbaren Qualitätsverlust komprimieren",
+   "title": "Foto ohne Qualitätsverlust komprimieren am iPhone | Litenly",
+   "description": "iPhone-Fotos kleiner machen, die gleich aussehen: Pixelgröße behalten, empfohlene Qualität nutzen und im direkten Vergleich prüfen.",
+   "h1": "So komprimierst du ein Foto ohne sichtbaren Qualitätsverlust",
+   "intro": "Foto ohne Qualitätsverlust komprimieren: Jedes kleinere JPEG oder HEIC verliert etwas an Daten, aber bei einer moderaten Einstellung siehst du das nicht. Litenly behält die Pixelgröße, schlägt eine Qualität vor und lässt dich vor dem Sichern vergleichen.",
+   "facts": [
+    [
+     "Empfohlene Qualität",
+     "75 für JPEG und HEIC"
+    ],
+    [
+     "Pixelgröße",
+     "Bleibt, außer du wählst eine Abmessung oder „Auf … verkleinern“"
+    ],
+    [
+     "Verlustfreie Option",
+     "PNG, das keine Zielgröße erreichen kann"
+    ],
+    [
+     "Prüfen",
+     "Ein Vergleichsregler auf dem Bildschirm „Ergebnis“"
+    ],
+    [
+     "Kosten",
+     "Gratis, ohne Limit für einzelne Fotos"
+    ]
+   ],
+   "steps": [
+    "Tippe auf „Foto wählen“ und wähle das Foto.",
+    "Lass unter „Abmessungen“ die Option „Original“.",
+    "Behalte unter „Qualität“ die empfohlene Stufe oder setze ein großzügiges Größenlimit wie 1 MB.",
+    "Tippe auf „Bild komprimieren →“.",
+    "Zieh auf „Ergebnis“ den Vergleichsregler über Gesichter, Text und Kanten, bevor du sicherst."
+   ],
+   "tips": [
+    "Ein JPEG in HEIC umzuwandeln spart bei gleicher sichtbarer Qualität oft am meisten (HEIC aus einem JPEG ist eine Pro-Option).",
+    "Ein knappes Größenlimit erzwingt niedrigere Qualität; erhöhe es, wenn der Vergleich Blöcke oder Säume zeigt.",
+    "PNG behält jedes Pixel, ist aber meist größer als das Originalfoto."
+   ],
+   "limits": [
+    "Ein Foto ganz ohne Datenverlust kleiner zu machen geht nicht, außer durch verlustfreies erneutes Speichern als PNG.",
+    "Es schärft keine Fotos nach und vergrößert sie nicht."
+   ],
+   "faq": [
+    {
+     "q": "Welche Qualitätsstufe ist sicher?",
+     "a": "Litenly empfiehlt 75. Bei den meisten Fotos ist der Unterschied zum Original auf dem Bildschirm kaum zu sehen."
+    },
+    {
+     "q": "Ist HEIC besser als JPEG?",
+     "a": "Bei gleicher sichtbarer Qualität sind HEIC-Dateien meist kleiner. Nimm JPEG, wenn das Ziel kein HEIC annimmt."
+    },
+    {
+     "q": "Kann das Ergebnis größer als mein Original sein?",
+     "a": "Nein. Litenly sichert nie ein Ergebnis, das größer als das Original ist."
+    }
+   ]
+  },
+  "resize-photo": {
+   "slug": "foto-groesse-aendern-iphone",
+   "name": "Fotogröße ändern (Pixelgröße)",
+   "title": "Fotogröße am iPhone ändern: Pixelmaße anpassen | Litenly",
+   "description": "Pixelmaße eines Fotos am iPhone ändern: auf maximal 2048 px bringen, ein Quadrat mit 1080 × 1080 machen oder mit Litenly Pro exakte Maße setzen.",
+   "h1": "So änderst du die Größe eines Fotos am iPhone",
+   "intro": "Fotogröße ändern heißt, die Zahl der Pixel zu ändern, und das macht auch die Datei kleiner. Litenly hat zwei Gratis-Größen und in Pro exakte Breite und Höhe mit Zuschneiden, Rand oder Strecken.",
+   "facts": [
+    [
+     "Gratis-Größen",
+     "„Max. 2048“ (längste Seite 2.048 px) und „1080 Quadrat“ (1.080 × 1.080, zugeschnitten und gefüllt)"
+    ],
+    [
+     "Exakte Größen",
+     "„Eigene Größe und Zuschnitt“, 16–8.192 px pro Seite (Litenly Pro)"
+    ],
+    [
+     "Anpassung (Pro)",
+     "„Zuschneiden und füllen“, „Mit Rand einpassen“ mit einer Farbe oder „Strecken“"
+    ],
+    [
+     "Seitenverhältnis",
+     "Bleibt, außer du wählst ein Quadrat oder eine exakte Größe"
+    ],
+    [
+     "Wo es läuft",
+     "Auf deinem iPhone; nichts wird hochgeladen"
+    ]
+   ],
+   "steps": [
+    "Tippe auf „Foto wählen“ und wähle das Foto.",
+    "Tippe unter „Abmessungen“ auf „Max. 2048“ oder „1080 Quadrat“ oder für exakte Pixel auf „Eigene Größe und Zuschnitt“.",
+    "Für eine exakte Größe gib Breite und Höhe ein und wähle, wie das Bild eingepasst wird.",
+    "Prüfe „Neue Größe“ und die angezeigten Abmessungen.",
+    "Tippe auf „Bild komprimieren →“ und sichere das Ergebnis."
+   ],
+   "tips": [
+    "Willst du eine Dateigröße statt einer Pixelgröße erreichen, setze lieber ein Größenlimit: Litenly kann das Foto dann für dich passend verkleinern.",
+    "„1080 Quadrat“ passt für Profilbilder und viele Social-Media-Posts.",
+    "Der Bildschirm „Ergebnis“ zeigt die endgültigen Abmessungen."
+   ],
+   "limits": [
+    "Freies Zuschneiden gibt es nicht; Zuschnitte sind immer mittig.",
+    "Es gibt keine Vorlagen für Pass- oder Ausweisfotos und keine Druckgrößen in Zoll oder Millimetern.",
+    "Es vergrößert nicht über 8.192 px pro Seite hinaus."
+   ],
+   "faq": [
+    {
+     "q": "Kann ich die Fotogröße am iPhone gratis ändern?",
+     "a": "Ja: „Max. 2048“ und „1080 Quadrat“ sind gratis. Exakte eigene Größen gehören zu Litenly Pro."
+    },
+    {
+     "q": "Wird die Datei durch das Verkleinern kleiner?",
+     "a": "Ja. Weniger Pixel bedeuten bei gleicher Qualität eine kleinere Datei."
+    },
+    {
+     "q": "Kann ich ein Foto auf genau 600 × 600 px bringen?",
+     "a": "Ja, mit „Eigene Größe und Zuschnitt“ in Litenly Pro. Wähle „Zuschneiden und füllen“, damit nichts verzerrt wird."
+    }
+   ]
+  },
+  "heic-to-jpg": {
+   "slug": "heic-in-jpg-umwandeln-iphone",
+   "name": "HEIC in JPG umwandeln",
+   "title": "HEIC in JPG umwandeln am iPhone (gratis) | Litenly",
+   "description": "iPhone-Foto von HEIC in JPG umwandeln, für Websites und Windows-PCs. In Litenly unter „Format“ JPEG wählen, optional mit Größenlimit. Gratis.",
+   "h1": "So wandelst du HEIC am iPhone in JPG um",
+   "intro": "HEIC in JPG umwandeln ist oft nötig: iPhones speichern Fotos als HEIC, und manche Websites und ältere Computer können das nicht öffnen. Litenly sichert eine JPEG-Kopie und kann sie dabei gleich kleiner machen.",
+   "facts": [
+    [
+     "Umwandlung",
+     "HEIC in JPEG, gratis"
+    ],
+    [
+     "Ebenfalls gratis",
+     "PNG in JPEG, JPEG in PNG, HEIC in PNG"
+    ],
+    [
+     "Pro",
+     "JPEG oder PNG in HEIC"
+    ],
+    [
+     "Größe",
+     "Auf Wunsch gleichzeitig ein Limit in KB oder MB"
+    ],
+    [
+     "Wo es läuft",
+     "Auf deinem iPhone; nichts wird hochgeladen"
+    ]
+   ],
+   "steps": [
+    "Tippe auf „Foto wählen“ und wähle das HEIC-Foto.",
+    "Wähle unter „Format“ JPEG.",
+    "Setze bei Bedarf ein Größenlimit oder behalte das empfohlene.",
+    "Tippe auf „Bild komprimieren →“.",
+    "Sichere das JPEG in Fotos oder Dateien oder teile es."
+   ],
+   "tips": [
+    "Damit neue Fotos nicht mehr als HEIC gespeichert werden, stell auf deinem iPhone unter „Einstellungen > Kamera > Formate“ die Option „Maximale Kompatibilität“ ein.",
+    "Ein JPEG ist bei gleicher Qualität meist größer als das HEIC; setze also ein Größenlimit, wenn die Website eins hat.",
+    "Der Dateiname endet standardmäßig auf -Litenly.jpg; du kannst ihn auf dem Bildschirm „Ergebnis“ ändern."
+   ],
+   "limits": [
+    "Es wandelt immer nur ein Foto um.",
+    "Smart Gallery behält das Format jedes Fotos; dort wird HEIC nicht in JPEG umgewandelt."
+   ],
+   "faq": [
+    {
+     "q": "Warum ist mein Foto im HEIC-Format?",
+     "a": "iPhones nutzen standardmäßig HEIC, weil es etwa halb so viel Platz braucht wie JPEG. Die Einstellung findest du unter „Einstellungen > Kamera > Formate“."
+    },
+    {
+     "q": "Ist das Umwandeln von HEIC in JPG gratis?",
+     "a": "Ja, in Litenly ist das Umwandeln von HEIC in JPEG oder PNG gratis."
+    },
+    {
+     "q": "Behält das JPG den Standort?",
+     "a": "Standardmäßig nicht: Litenly entfernt die Metadaten samt Standort. Metadaten zu behalten ist eine Pro-Option."
+    }
+   ]
+  },
+  "online-form": {
+   "slug": "foto-fuer-online-formular-verkleinern",
+   "name": "Foto und Unterschrift für Online-Formulare",
+   "title": "Foto und Unterschrift fürs Online-Formular | Litenly",
+   "description": "Foto oder Unterschrift am iPhone ans KB-Limit eines Online-Formulars anpassen (20, 50, 100 KB): exakte Größe, als JPG sichern, umbenennen.",
+   "h1": "So passen Foto und Unterschrift in ein Online-Formular",
+   "intro": "Foto für ein Online-Formular verkleinern: Bewerbungsportale verlangen oft ein JPG unter einer bestimmten Zahl an KB, manchmal auch exakte Pixelmaße. Litenly erledigt Größenlimit und Format auf deinem Handy.",
+   "facts": [
+    [
+     "Größenlimits",
+     "Jeder Wert ab 1 KB, mit Vorgaben für 20, 50, 100, 200 und 500 KB"
+    ],
+    [
+     "Format",
+     "JPEG für Formulare, die .jpg verlangen"
+    ],
+    [
+     "Exakte Pixelgrößen",
+     "„Eigene Größe und Zuschnitt“ (Litenly Pro)"
+    ],
+    [
+     "Mindestgröße",
+     "Nicht von Litenly festgelegt; vergleiche „Neue Größe“ mit dem Formular"
+    ],
+    [
+     "Kosten",
+     "Gratis für Größenlimit und JPEG"
+    ]
+   ],
+   "steps": [
+    "Lies die Vorgaben des Formulars: maximale KB, minimale KB, Format und Pixelgröße.",
+    "Tippe in Litenly auf „Foto wählen“ und wähle das Foto oder das Bild deiner Unterschrift.",
+    "Setze „Größenlimit“ auf das Maximum des Formulars und „Format“ auf JPEG.",
+    "Sind Pixel vorgegeben, nutze „Eigene Größe und Zuschnitt“ (Pro) mit „Zuschneiden und füllen“.",
+    "Tippe auf „Bild komprimieren →“, benenne die Datei bei Bedarf um und sichere sie für den Upload in Dateien."
+   ],
+   "tips": [
+    "Hat das Formular auch ein Minimum (etwa 10 KB), wähle ein Limit knapp unter dem Maximum, nicht weit darunter.",
+    "Fotografiere Unterschriften mit schwarzer Tinte auf weißem Papier und schneide sie eng zu.",
+    "Lade aus der Dateien-App hoch: Die Dateiauswahl von Safari kann darauf zugreifen."
+   ],
+   "limits": [
+    "Es prüft ein Foto nicht auf amtliche Vorgaben (Hintergrund, Kopfgröße).",
+    "Es fügt keine Bytes hinzu, um eine Mindestgröße zu erreichen."
+   ],
+   "faq": [
+    {
+     "q": "Das Formular lehnt mein Foto ab, obwohl es unter dem Limit ist. Warum?",
+     "a": "Formulare prüfen oft auch Pixelmaße oder Dateityp. Prüfe beides auf dem Bildschirm „Ergebnis“ und sichere als JPEG."
+    },
+    {
+     "q": "Geht das, ohne meinen Ausweis auf eine Website hochzuladen?",
+     "a": "Ja. Litenly arbeitet auf dem Handy und hat keinen Upload-Schritt."
+    },
+    {
+     "q": "Wie bekomme ich meine Unterschrift auf 20 KB?",
+     "a": "Fotografiere sie, öffne sie in Litenly, wähle 20 KB und tippe auf „Auf 20 KB verkleinern“, falls nötig. Mehr dazu in der Anleitung für 20 KB."
+    }
+   ]
+  },
+  "email-photo": {
+   "slug": "foto-fuer-e-mail-verkleinern",
+   "name": "Fotos für E-Mail verkleinern",
+   "title": "Foto für E-Mail verkleinern am iPhone | Litenly",
+   "description": "iPhone-Fotos klein genug für eine E-Mail machen: Größenlimit in Litenly wählen, als JPEG sichern, die kleinere Kopie anhängen. Gratis.",
+   "h1": "So verkleinerst du ein Foto am iPhone für eine E-Mail",
+   "intro": "Foto für E-Mail verkleinern lohnt sich: E-Mail-Dienste begrenzen Anhänge, oft auf etwa 20–25 MB insgesamt, und große Fotos brauchen lange zum Senden. Bring jedes Foto vorher auf ein paar hundert KB, dann geht die Nachricht durch.",
+   "facts": [
+    [
+     "Gute Größe pro Foto",
+     "200 KB bis 1 MB"
+    ],
+    [
+     "Format",
+     "JPEG funktioniert in jeder Mail-App"
+    ],
+    [
+     "Senden",
+     "Direkt vom Bildschirm „Ergebnis“ an Mail teilen"
+    ],
+    [
+     "Kosten",
+     "Gratis, ohne Limit für einzelne Fotos"
+    ],
+    [
+     "Wo es läuft",
+     "Auf deinem iPhone; Litenly lädt nichts hoch"
+    ]
+   ],
+   "steps": [
+    "Tippe auf „Foto wählen“ und wähle das Foto.",
+    "Setze „Größenlimit“ auf 500 KB oder 1 MB und „Format“ auf JPEG.",
+    "Tippe auf „Bild komprimieren →“.",
+    "Tippe auf „Ergebnis“ auf „Teilen“ und wähle Mail, oder sichere das Foto in Fotos und hänge es später an."
+   ],
+   "tips": [
+    "Die Mail-App des iPhone kann beim Senden auch anbieten, Fotos zu verkleinern, aber ohne gewählte Größe.",
+    "Bei vielen Fotos komprimiere jedes einzeln und teile sie dann gemeinsam aus der Fotos-App.",
+    "JPEG ist am sichersten für Empfänger mit Windows."
+   ],
+   "limits": [
+    "Es verschickt selbst keine E-Mails; es übergibt die Datei an Mail oder eine andere App.",
+    "Auf diesem Bildschirm wird immer nur ein Foto komprimiert."
+   ],
+   "faq": [
+    {
+     "q": "Wie groß sollte ein Foto für eine E-Mail sein?",
+     "a": "Ein paar hundert KB bis 1 MB sehen auf dem Bildschirm scharf aus und lassen Platz für mehrere Fotos in einer Nachricht."
+    },
+    {
+     "q": "Lädt Litenly mein Foto hoch?",
+     "a": "Nein. Es übergibt das Ergebnis nur an die App, die du mit „Teilen“ wählst."
+    },
+    {
+     "q": "Kann ich auch ein Video mailen?",
+     "a": "Videos sind für E-Mails meist zu groß. Lies dazu die Anleitung zum Verschicken eines Videos."
+    }
+   ]
+  },
+  "remove-location": {
+   "slug": "standort-aus-foto-entfernen",
+   "name": "Standort aus einem Foto entfernen",
+   "title": "Standortdaten aus iPhone-Foto entfernen | Litenly",
+   "description": "Foto ohne Standort und Kameradaten teilen: Litenly entfernt Metadaten standardmäßig, wenn es eine kleinere Kopie macht. Gratis und auf deinem iPhone.",
+   "h1": "So entfernst du Standortdaten aus einem Foto am iPhone",
+   "intro": "Standort aus Foto entfernen: Fotos speichern den Ort, an dem sie aufgenommen wurden. Wenn Litenly eine kleinere Kopie macht, entfernt es Standort und andere Metadaten standardmäßig, damit du die Kopie bedenkenlos teilen kannst.",
+   "facts": [
+    [
+     "Standard",
+     "„Metadaten entfernen“, samt Standort"
+    ],
+    [
+     "Metadaten behalten",
+     "Eine Option von Litenly Pro, mit dem Schalter „Standortdaten entfernen“"
+    ],
+    [
+     "Original",
+     "Unverändert, außer du ersetzt es"
+    ],
+    [
+     "Videos",
+     "Bei verkleinerten Videos wird der Standort entfernt"
+    ],
+    [
+     "Kosten",
+     "Gratis"
+    ]
+   ],
+   "steps": [
+    "Tippe auf „Foto wählen“ und wähle das Foto.",
+    "Lass unter „Datenschutz & Metadaten“ die Option „Metadaten entfernen“ eingeschaltet.",
+    "Setze ein beliebiges Größenlimit oder behalte das empfohlene.",
+    "Tippe auf „Bild komprimieren →“ und teile oder sichere die Kopie."
+   ],
+   "tips": [
+    "Auch iOS kann den Standort beim Teilen entfernen: Tippe oben im Teilen-Menü auf „Optionen“ und schalte „Standort“ aus.",
+    "Passt das Foto schon ins Limit und du wählst „Importierte Datei verwenden“, behält es seine Metadaten; komprimiere es stattdessen.",
+    "Sicherst du eine kleinere Kopie zurück in deine Mediathek, behält der Eintrag in der Fotos-App Datum und Ort des Originals."
+   ],
+   "limits": [
+    "Metadaten lassen sich nicht Feld für Feld bearbeiten.",
+    "Die Metadaten des Originals bleiben unverändert."
+   ],
+   "faq": [
+    {
+     "q": "Zeigt ein komprimiertes Foto noch, wo es aufgenommen wurde?",
+     "a": "Standardmäßig nicht. Die Kopie von Litenly hat keinen Standort, außer du nutzt die Pro-Option, um Metadaten zu behalten."
+    },
+    {
+     "q": "Warum zeigt Fotos für meine gesicherte Kopie trotzdem einen Ort?",
+     "a": "Wird eine kleinere Kopie zurück in deine Mediathek gesichert, übernimmt Fotos Datum und Standort des Originals in seinen eigenen Eintrag. Dateien, die du über „Teilen“ oder Dateien aus Litenly weitergibst, haben standardmäßig keinen Standort."
+    },
+    {
+     "q": "Funktioniert das auch bei Videos?",
+     "a": "Ja, bei verkleinerten Videos von Litenly wird der Standort entfernt."
+    }
+   ]
+  },
+  "compress-video": {
+   "slug": "video-komprimieren-iphone",
+   "name": "Video am iPhone komprimieren",
+   "title": "Video am iPhone komprimieren auf MB-Limit | Litenly",
+   "description": "iPhone-Video verkleinern: Größenlimit in MB wählen, Ton behalten oder entfernen, als MP4 sichern. Gratis für Videos bis 2 Minuten und 1080p.",
+   "h1": "So komprimierst du ein Video am iPhone",
+   "intro": "Video am iPhone komprimieren schafft schnell Platz, denn Videos füllen den Speicher rasch. Litenly sichert ein kleineres MP4 unter der Größe, die du wählst, und behält das Original, außer du ersetzt es.",
+   "facts": [
+    [
+     "Videos, die es öffnet",
+     "MP4, MOV, M4V und 3GP"
+    ],
+    [
+     "Ausgabe",
+     "MP4 (HEVC; H.264 mit Litenly Pro)"
+    ],
+    [
+     "Größenlimits",
+     "Vorgaben für 10, 25, 50, 100 und 200 MB oder ein eigener Wert"
+    ],
+    [
+     "Gratis",
+     "Jedes Video bis 2 Minuten und 1080p; längere oder 4K-Videos brauchen Pro"
+    ],
+    [
+     "Wo es läuft",
+     "Auf deinem iPhone; nichts wird hochgeladen"
+    ]
+   ],
+   "steps": [
+    "Öffne Litenly, tippe auf „Video wählen“ und wähle ein Video.",
+    "Wähle ein Größenlimit oder behalte das empfohlene.",
+    "Lass „Ton behalten“ eingeschaltet oder schalte es für ein stummes Video aus.",
+    "Wähle „Kleinere Kopie“ oder „Original ersetzen“.",
+    "Tippe auf „Video komprimieren →“ und sichere oder teile das MP4."
+   ],
+   "tips": [
+    "Zeigt Litenly „Größe zu klein“, tippe auf „Auf … verkleinern“, um die Auflösung zu senken.",
+    "HEVC ergibt die kleinsten Dateien; wähle H.264 (Pro) für alte Geräte, die kein HEVC abspielen.",
+    "Beim kleineren Video wird der Standort entfernt."
+   ],
+   "limits": [
+    "Es kürzt oder schneidet keine Videos.",
+    "Es gibt keine Einstellung für die Bildrate; sie wird nur gesenkt, wenn es für eine sehr kleine Größe nötig ist.",
+    "MKV-, WebM-, AVI-, WMV- und FLV-Dateien öffnet es nicht."
+   ],
+   "faq": [
+    {
+     "q": "Ist das Komprimieren von Videos gratis?",
+     "a": "Ja, für Videos bis 2 Minuten und bis 1080p, ohne Begrenzung der Anzahl. Längere Videos oder Videos mit höherer Auflösung brauchen Litenly Pro."
+    },
+    {
+     "q": "Wird das Originalvideo gelöscht?",
+     "a": "Nur wenn du „Original ersetzen“ wählst und die Abfrage von Apple bestätigst. Es landet dann in „Zuletzt gelöscht“."
+    },
+    {
+     "q": "In welchem Format ist das Ergebnis?",
+     "a": "Immer MP4, das auf iPhone, Android, Windows und Mac läuft."
+    }
+   ]
+  },
+  "send-video": {
+   "slug": "video-verkleinern-zum-versenden",
+   "name": "Video zum Versenden verkleinern",
+   "title": "Video verkleinern zum Versenden am iPhone | Litenly",
+   "description": "Video vor dem Versenden per E-Mail oder Chat verkleinern: in Litenly ein Größenlimit wie 25 MB wählen und das MP4 direkt vom Ergebnis aus teilen.",
+   "h1": "So verkleinerst du ein Video zum Versenden",
+   "intro": "Video verkleinern zum Versenden: E-Mail- und Chat-Apps begrenzen die Dateigröße, und manche quetschen Videos selbst schlecht zusammen. Komprimiere das Video vorher auf eine Größe, die du wählst, und teile es dann.",
+   "facts": [
+    [
+     "Übliches E-Mail-Limit",
+     "Etwa 20–25 MB pro Nachricht"
+    ],
+    [
+     "Vorgaben",
+     "10, 25, 50, 100 und 200 MB"
+    ],
+    [
+     "Ausgabe",
+     "MP4, das fast überall läuft"
+    ],
+    [
+     "Gratis",
+     "Jedes Video bis 2 Minuten und 1080p"
+    ],
+    [
+     "Teilen",
+     "Vom Ergebnis-Bildschirm an jede App"
+    ]
+   ],
+   "steps": [
+    "Tippe auf „Video wählen“ und wähle das Video.",
+    "Wähle ein Größenlimit unter dem Limit der App oder des E-Mail-Dienstes, zum Beispiel 25 MB.",
+    "Tippe auf „Video komprimieren →“.",
+    "Tippe auf dem Ergebnis-Bildschirm auf „Teilen“ und wähle Mail, Nachrichten oder deine Chat-App."
+   ],
+   "tips": [
+    "Bei einem langen Video sieht eine zu kleine Größe klötzchenhaft aus; schick dann lieber einen Link aus iCloud Drive.",
+    "Schalte „Ton behalten“ bei Bildschirmaufnahmen aus, die keinen Ton brauchen.",
+    "Lass etwas Puffer: Wähle 20 MB bei einem Limit von 25 MB."
+   ],
+   "limits": [
+    "Es lädt das Video nicht selbst hoch und verschickt es nicht.",
+    "Es teilt ein langes Video nicht in mehrere Teile."
+   ],
+   "faq": [
+    {
+     "q": "Wie verschicke ich ein Video, das für eine E-Mail zu groß ist?",
+     "a": "Komprimiere es in Litenly auf unter etwa 20 MB und hänge das Ergebnis an, oder teile bei langen Videos lieber einen Link."
+    },
+    {
+     "q": "Verliert das Video an Qualität?",
+     "a": "Etwas, je nach Größenlimit. Prüfe das Ergebnis, bevor du es verschickst."
+    },
+    {
+     "q": "Kann ich den Ton behalten?",
+     "a": "Ja, „Ton behalten“ ist standardmäßig eingeschaltet."
+    }
+   ]
+  },
+  "compress-pdf": {
+   "slug": "pdf-komprimieren-iphone",
+   "name": "PDF am iPhone komprimieren",
+   "title": "PDF am iPhone komprimieren: PDF verkleinern | Litenly",
+   "description": "PDF am iPhone verkleinern, auf Wunsch mit Größenlimit. Litenly hält Text markierbar, wo es geht. 3 PDF-Aufträge pro Woche gratis, auf dem Gerät.",
+   "h1": "So komprimierst du ein PDF am iPhone",
+   "intro": "PDF am iPhone komprimieren hilft bei gescannten PDFs und Dokumenten voller Fotos, die schnell groß werden. Litenly macht ein kleineres PDF mit denselben Seiten und hält Text markierbar, wenn es geht.",
+   "facts": [
+    [
+     "Öffnen aus",
+     "Dateien („Aus Dateien wählen“)"
+    ],
+    [
+     "Größenlimit",
+     "Optional, in KB oder MB, mit einer empfohlenen Größe"
+    ],
+    [
+     "Text",
+     "Bleibt markierbar, wenn Neuschreiben reicht; sonst werden Seiten zu Bildern"
+    ],
+    [
+     "Grenzen",
+     "Bis 300 Seiten; keine passwortgeschützten PDFs"
+    ],
+    [
+     "Gratis",
+     "3 PDF-Aufträge in 7 Tagen; unbegrenzt mit Litenly Pro"
+    ]
+   ],
+   "steps": [
+    "Sichere das PDF in der Dateien-App, falls es in Mail oder einer anderen App liegt.",
+    "Tippe in Litenly auf „Aus Dateien wählen“ und wähle das PDF.",
+    "Schalte auf „PDF bearbeiten“ die Option „Dateigröße begrenzen“ ein, wenn du ein Maximum brauchst, oder lass sie aus.",
+    "Tippe auf „PDF komprimieren →“.",
+    "Sichere das kleinere PDF in Dateien oder teile es."
+   ],
+   "tips": [
+    "Der Bildschirm zeigt, ob Text markierbar bleibt; behalte das Original, wenn du durchsuchbaren Text brauchst.",
+    "Gescannte Seiten schrumpfen am stärksten.",
+    "Litenly sagt dir, wenn sich ein PDF nicht verkleinern lässt."
+   ],
+   "limits": [
+    "Es öffnet keine passwortgeschützten PDFs und keine PDFs mit mehr als 300 Seiten.",
+    "Es fügt keine PDFs zusammen und teilt keine auf.",
+    "Komprimierte PDFs verlieren Barrierefreiheits-Tags und Dokument-Metadaten."
+   ],
+   "faq": [
+    {
+     "q": "Wie viele PDFs kann ich gratis komprimieren?",
+     "a": "Drei PDF-Aufträge in beliebigen 7 Tagen. Litenly Pro hebt das Limit auf."
+    },
+    {
+     "q": "Ist mein PDF danach noch durchsuchbar?",
+     "a": "Kann Litenly es durch Neuschreiben verkleinern, bleibt Text markierbar. Müssen Seiten zu Bildern werden, sagt dir der Bildschirm das, und der Text ist nicht mehr markierbar."
+    },
+    {
+     "q": "Wird mein PDF hochgeladen?",
+     "a": "Nein. Litenly arbeitet auf deinem iPhone."
+    }
+   ]
+  },
+  "photos-to-pdf": {
+   "slug": "fotos-zu-pdf-zusammenfuegen",
+   "name": "Fotos zu einem PDF zusammenfügen",
+   "title": "Fotos zu einem PDF zusammenfügen am iPhone | Litenly",
+   "description": "Bis zu 30 Fotos am iPhone zu einem PDF machen (JPG in PDF): Seiten ordnen, A4 oder US Letter, Limit wie 1 MB. In Dateien gesichert, ohne Upload.",
+   "h1": "So fügst du Fotos am iPhone zu einem PDF zusammen",
+   "intro": "Fotos zu einem PDF zusammenfügen: Formulare wollen oft ein PDF statt mehrerer Fotos. „Bilder in PDF“ in Litenly packt bis zu 30 Bilder in ein einziges Dokument, eines pro Seite, auf Wunsch mit Größenlimit.",
+   "facts": [
+    [
+     "Bilder",
+     "Bis zu 30, aus Fotos oder Dateien"
+    ],
+    [
+     "Seitengröße",
+     "Standardmäßig A4 mit Rand; auch US Letter oder an das Bild angepasst"
+    ],
+    [
+     "Größenlimit",
+     "Beste, 500 KB, 1 MB, 2 MB oder 5 MB"
+    ],
+    [
+     "Gesichert in",
+     "Dateien, oder an jede App geteilt"
+    ],
+    [
+     "Gratis",
+     "Zählt als einer von 3 PDF-Aufträgen in 7 Tagen"
+    ]
+   ],
+   "steps": [
+    "Tippe auf dem Startbildschirm von Litenly auf „Bilder in PDF“.",
+    "Füge Fotos aus Fotos oder Dateien hinzu.",
+    "Zieh Seiten in eine neue Reihenfolge oder entferne einzelne.",
+    "Wähle Seitengröße und Größenlimit.",
+    "Tippe auf „PDF erstellen“ und sichere es in Dateien oder teile es."
+   ],
+   "tips": [
+    "Ein Größenlimit senkt die Bildqualität, nicht die Pixelgröße; wähle 1 MB oder mehr für Dokumente mit kleiner Schrift.",
+    "Gib dem PDF einen Namen, bevor du es teilst.",
+    "Fotografiere Dokumente flach und bei gleichmäßigem Licht, dann werden die Seiten klarer."
+   ],
+   "limits": [
+    "Es fügt keine vorhandenen PDFs zusammen.",
+    "Es setzt ein Bild pro Seite.",
+    "PDFs werden nicht in der Fotos-App gesichert, denn die nimmt nur Bilder."
+   ],
+   "faq": [
+    {
+     "q": "Wie wandle ich am iPhone JPG in PDF um?",
+     "a": "Öffne „Bilder in PDF“ in Litenly, füge die JPG-Fotos hinzu und tippe auf „PDF erstellen“."
+    },
+    {
+     "q": "Kann ich das PDF unter 1 MB bringen?",
+     "a": "Ja. Wähle das Größenlimit 1 MB, bevor du das PDF erstellst."
+    },
+    {
+     "q": "Ist das gratis?",
+     "a": "Jedes PDF zählt als einer der 3 kostenlosen PDF-Aufträge in 7 Tagen."
+    }
+   ]
+  },
+  "pdf-to-images": {
+   "slug": "pdf-in-jpg-umwandeln-iphone",
+   "name": "PDF-Seiten in JPG umwandeln",
+   "title": "PDF in JPG oder PNG umwandeln am iPhone | Litenly",
+   "description": "Jede Seite eines PDFs am iPhone als JPG- oder PNG-Bild sichern. Die Seiten werden nummeriert und in Dateien oder Fotos gesichert. Offline in Litenly.",
+   "h1": "So wandelst du PDF-Seiten am iPhone in JPG um",
+   "intro": "PDF in JPG umwandeln ist nötig, wenn ein Upload nur Bilder annimmt. Litenly macht aus jeder Seite eines PDFs ein eigenes JPEG oder PNG, benannt in Seitenreihenfolge.",
+   "facts": [
+    [
+     "Ausgabe",
+     "JPEG oder PNG, eine Datei pro Seite (HEIC mit Pro)"
+    ],
+    [
+     "Namen",
+     "Nummeriert, zum Beispiel _page-001.jpg"
+    ],
+    [
+     "Gesichert in",
+     "Dateien oder Fotos, oder geteilt"
+    ],
+    [
+     "Grenzen",
+     "Bis 300 Seiten; keine passwortgeschützten PDFs"
+    ],
+    [
+     "Gratis",
+     "Zählt als einer von 3 PDF-Aufträgen in 7 Tagen"
+    ]
+   ],
+   "steps": [
+    "Tippe auf „Aus Dateien wählen“ und wähle das PDF.",
+    "Wähle auf „PDF bearbeiten“ das Umwandeln der Seiten und dann JPEG oder PNG.",
+    "Tippe auf „Seiten umwandeln →“.",
+    "Sichere die Bilder in Fotos oder Dateien oder teile sie."
+   ],
+   "tips": [
+    "Nimm PNG für Seiten mit feiner Schrift oder Strichzeichnungen, JPEG für Fotos.",
+    "Seitenbereiche sind eine Pro-Option; sonst wird jede Seite umgewandelt."
+   ],
+   "limits": [
+    "Es bearbeitet nicht den Text eines PDFs.",
+    "Es öffnet keine passwortgeschützten PDFs."
+   ],
+   "faq": [
+    {
+     "q": "Kann ich nur eine Seite umwandeln?",
+     "a": "Einen Seitenbereich zu wählen ist eine Option von Litenly Pro. Ohne sie wird jede Seite umgewandelt, und du behältst die, die du brauchst."
+    },
+    {
+     "q": "Wo landen die Bilder?",
+     "a": "In Fotos oder Dateien, oder über „Teilen“ in jeder App."
+    },
+    {
+     "q": "Wird das PDF hochgeladen?",
+     "a": "Nein, die Umwandlung passiert auf deinem iPhone."
+    }
+   ]
+  },
+  "free-up-storage": {
+   "slug": "iphone-speicher-freigeben",
+   "name": "iPhone-Speicher freigeben",
+   "title": "iPhone-Speicher freigeben durch Fotos komprimieren | Litenly",
+   "description": "Speicher freigeben, ohne Erinnerungen zu löschen: Smart Gallery findet Fotos und Videos, die sich zum Komprimieren lohnen, und zeigt die Ersparnis.",
+   "h1": "So gibst du iPhone-Speicher frei, indem du Fotos und Videos komprimierst",
+   "intro": "iPhone-Speicher freigeben fängt meist bei Fotos und Videos an, denn sie belegen den größten Teil. Smart Gallery durchsucht deine Mediathek, schätzt, wie viel du sparen könntest, und macht kleinere Versionen, nachdem du sie geprüft hast.",
+   "facts": [
+    [
+     "Scan",
+     "Deine ganze Mediathek oder ausgewählte Fotos und Videos; der Scan ändert nichts"
+    ],
+    [
+     "Methoden",
+     "„Komprimierte Kopien erstellen“ oder bei Fotos „Direkt ersetzen“"
+    ],
+    [
+     "Originale",
+     "Werden nur nach deiner Bestätigung in der Abfrage von Apple entfernt; sie landen in „Zuletzt gelöscht“"
+    ],
+    [
+     "Gratis",
+     "20 Fotos und 3 Videos insgesamt; unbegrenzt mit Litenly Pro"
+    ],
+    [
+     "Übersprungen",
+     "Fotos, die nur in iCloud liegen"
+    ]
+   ],
+   "steps": [
+    "Öffne Smart Gallery auf dem Startbildschirm von Litenly.",
+    "Tippe auf „Ganze Mediathek scannen“ oder „Fotos & Videos wählen“.",
+    "Sieh dir „Größe jetzt“, „Danach (ca.)“ und die geschätzte Ersparnis an, und lass Fotos weg, die du nicht willst.",
+    "Wähle „Komprimierte Kopien erstellen“ oder „Direkt ersetzen“ und leg los.",
+    "Prüfe „Originale zum Löschen bereit“, bestätige die Abfrage von Apple und leere dann „Zuletzt gelöscht“, um den Platz zurückzubekommen."
+   ],
+   "tips": [
+    "Kopien brauchen zusätzlichen Platz, bis die Originale entfernt sind; fang also mit einer kleinen Auswahl an.",
+    "Der Speicher wird erst frei, wenn „Zuletzt gelöscht“ geleert ist oder nach etwa 30 Tagen.",
+    "Videos werden immer als Kopien gesichert."
+   ],
+   "limits": [
+    "Es löscht nie etwas endgültig und leert nie „Zuletzt gelöscht“.",
+    "Beim direkten Ersetzen überspringt es Live Photos, Serienbilder, RAW-Fotos und ausgeblendete Fotos.",
+    "Es behält das Format jedes Fotos; HEIC wird hier nicht in JPEG umgewandelt."
+   ],
+   "faq": [
+    {
+     "q": "Verliere ich durch das Komprimieren meine Erinnerungen?",
+     "a": "Kein Foto wird ohne deine Prüfung und die Abfrage von Apple entfernt, und entfernte Originale bleiben etwa 30 Tage in „Zuletzt gelöscht“."
+    },
+    {
+     "q": "Wie viel Platz kann ich sparen?",
+     "a": "Das hängt von deiner Mediathek ab. Smart Gallery zeigt dir vorher eine Schätzung."
+    },
+    {
+     "q": "Ist das gratis?",
+     "a": "Der Gratisplan umfasst 20 Fotos und 3 Videos insgesamt. Litenly Pro hebt das Limit auf."
+    }
+   ]
+  }
+ }
+}

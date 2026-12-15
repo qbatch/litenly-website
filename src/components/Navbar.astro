@@ -3,28 +3,37 @@ import Container from './Container.astro';
 import Button from './Button.astro';
 import Logo from './Logo.astro';
 import Icon from './Icon.astro';
-import { navLinks, site, withBase } from '../data/site';
+import { site, withBase } from '../data/site';
+import { ui, directoryPath, landingPath } from '../guides/guides';
+import type { Lang } from '../guides/i18n';
+interface Props { lang?: Lang }
+const { lang = 'en' } = Astro.props;
+const t = ui(lang).nav;
+const navLinks = [
+  { href: withBase(landingPath(lang)), label: t.home },
+  { href: withBase(directoryPath(lang)), label: t.guides },
+  { href: withBase('/#pro'), label: t.pricing },
+  { href: withBase('/support/'), label: t.support },
+];
 const path = Astro.url.pathname.replace(/\/$/, '');
-const cta = site.appStoreUrl
-  ? { href: site.appStoreUrl, label: 'Download App' }
-  : { href: withBase('/#features'), label: 'Explore App' };
+const cta = { href: site.appStoreUrl, label: t.download };
 ---
 <header class="header">
   <Container class="bar">
     <Logo />
     <div class="end">
     <nav class="desktop" aria-label="Main">
-      {navLinks.map((l) => <a href={l.href} aria-current={path === l.href.replace(/\/$/, '') ? 'page' : undefined}>{l.label}</a>)}
+      {navLinks.map((l) => <a href={l.href} aria-current={(l.href.replace(/\/$/, '') === path || (l.href.endsWith('guides/') && path.startsWith(l.href.replace(/\/$/, '')))) ? 'page' : undefined}>{l.label}</a>)}
       <Button href={cta.href} size="sm">{cta.label}</Button>
     </nav>
-    <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false">
+    <button class="theme" type="button" aria-label={t.dark} aria-pressed="false">
       <span class="only-light"><Icon name="moon" size={20} /></span>
       <span class="only-dark"><Icon name="sun" size={20} /></span>
     </button>
     <details class="mobile">
-      <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+      <summary aria-label={t.menu}><span></span><span></span><span></span></summary>
       <nav aria-label="Main">
-        {navLinks.map((l) => <a href={l.href} aria-current={path === l.href.replace(/\/$/, '') ? 'page' : undefined}>{l.label}</a>)}
+        {navLinks.map((l) => <a href={l.href} aria-current={(l.href.replace(/\/$/, '') === path || (l.href.endsWith('guides/') && path.startsWith(l.href.replace(/\/$/, '')))) ? 'page' : undefined}>{l.label}</a>)}
         <Button href={cta.href}>{cta.label}</Button>
       </nav>
     </details>
