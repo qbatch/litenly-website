@@ -12,7 +12,7 @@ const t = ui(lang).nav;
 const navLinks = [
   { href: withBase(landingPath(lang)), label: t.home },
   { href: withBase(directoryPath(lang)), label: t.guides },
-  { href: withBase('/#pro'), label: t.pricing },
+  ...(site.paywall ? [{ href: withBase('/#pro'), label: t.pricing }] : []),
   { href: withBase('/support/'), label: t.support },
 ];
 const path = Astro.url.pathname.replace(/\/$/, '');

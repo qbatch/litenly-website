@@ -1,42 +1,44 @@
+@font-face { font-family: 'Lexend Deca'; src: url('../assets/fonts/LexendDeca.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
+
 :root {
-  --ink: #1b1e27;
-  --ink-soft: #434857;
-  --paper: #f5f3ee;
+  --ink: #24252c;
+  --ink-soft: #55516a;
+  --paper: #f9fafd;
   --surface: #ffffff;
-  --line: #e2ded5;
-  --primary: #2c3a66;
-  --primary-pressed: #1e2949;
-  --accent: #34457a;
-  --accent-dark: #1e2949;
-  --accent-tint: #e4e6f1;
+  --line: #e6e4f1;
+  --primary: #5f33e1;
+  --primary-pressed: #4a25bd;
+  --accent: #5f33e1;
+  --accent-dark: #4a25bd;
+  --accent-tint: #f2f0ff;
   --leaf: #f2b391;
-  --brand: linear-gradient(135deg, #202a4c 0%, #2c3a66 55%, #3d4c80 100%);
-  --header-bg: rgb(245 243 238 / 0.88);
+  --brand: linear-gradient(135deg, #2c176b 0%, #4a25bd 55%, #5f33e1 100%);
+  --header-bg: rgb(249 250 253 / 0.88);
   color-scheme: light;
   --radius-s: 10px;
   --radius: 16px;
   --radius-l: 28px;
   --shadow-s: 0 1px 2px rgb(27 29 41 / 0.06), 0 2px 8px rgb(27 29 41 / 0.04);
   --shadow-l: 0 30px 60px -20px rgb(8 20 50 / 0.45);
-  --font: 'Plus Jakarta Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font: 'Lexend Deca', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --header-h: 68px;
 }
 
 /* The app's dark appearance. The attribute is set before first paint in MainLayout. */
 :root[data-theme='dark'] {
-  --ink: #eceae4;
-  --ink-soft: #d8dbe8;
-  --paper: #0f1120;
-  --surface: #1a1d31;
-  --line: #3a3f63;
-  --primary: #5d6ec2;
-  --primary-pressed: #4a59a0;
-  --accent: #aebbe8;
-  --accent-dark: #cdd6f5;
-  --accent-tint: #2b3155;
+  --ink: #f4f3fa;
+  --ink-soft: #cbc8da;
+  --paper: #12111a;
+  --surface: #1c1a27;
+  --line: #3a3652;
+  --primary: #7b5af0;
+  --primary-pressed: #6446db;
+  --accent: #b9a8ff;
+  --accent-dark: #d6ccff;
+  --accent-tint: #2a2350;
   --leaf: #e8946a;
-  --brand: linear-gradient(135deg, #151a30 0%, #222a4e 55%, #333f73 100%);
-  --header-bg: rgb(15 17 32 / 0.88);
+  --brand: linear-gradient(135deg, #171230 0%, #2a2350 55%, #3f2f86 100%);
+  --header-bg: rgb(18 17 26 / 0.88);
   color-scheme: dark;
 }
 :root[data-theme='dark'] .only-light, :root:not([data-theme='dark']) .only-dark { display: none !important; }

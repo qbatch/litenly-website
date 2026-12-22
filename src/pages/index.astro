@@ -30,9 +30,9 @@ const features: { icon: IconName; title: string; text: string }[] = [
 ];
 
 const steps = [
-  { title: 'Choose a file', text: 'Pick a photo or video, open a file from Files, or combine pictures into a PDF.', shot: homeShot, alt: 'Home screen with Select Photo, Select Video, Select from Files and Images to PDF' },
-  { title: 'Set a size limit', text: 'Accept the recommended size or enter your own. Adjust quality, dimensions or format if you need to.', shot: editorShot, alt: 'Make Smaller screen with a 200 KB size limit and a new size of 197 KB, 53% smaller than the original' },
-  { title: 'Check and save', text: 'Compare the result with the original, then save it to Photos or Files, or share it.', shot: compareShot, alt: 'Result screen showing 230 KB saved with a slider comparing the original and compressed photo' },
+  { title: 'Choose a file', text: 'Pick a photo or video, open a file from Files, or combine pictures into a PDF.', shot: homeShot, alt: 'Home screen with Compress Image, Compress Video, Compress PDF, Select from Files and Images to PDF' },
+  { title: 'Set a size limit', text: 'Accept the recommended size or enter your own. Adjust quality, dimensions or format if you need to.', shot: editorShot, alt: 'Make Smaller screen with a 100 KB size limit and a new size of 98 KB, 68% smaller than the original' },
+  { title: 'Check and save', text: 'Compare the result with the original, then save it to Photos or Files, or share it.', shot: compareShot, alt: 'Result screen showing 211 KB saved with a slider comparing the original and compressed photo' },
 ];
 
 // Shown around one screenshot: the first three sit on its left, the rest on its right.
@@ -46,7 +46,7 @@ const callouts: { icon: IconName; title: string; text: string }[] = [
 ];
 
 const benefits = [
-  { title: 'Nothing is uploaded', text: 'There is no account, no ads, no analytics and no upload step.' },
+  { title: 'Nothing is uploaded', text: 'There is no account, no ads and no upload step. You can switch off usage data sharing in Settings.' },
   { title: 'Your original is removed only if you choose it', text: 'It goes only when you ask for that and approve Apple’s prompt. Deleted items go to Recently Deleted.' },
   { title: 'Never a bigger photo', text: 'A compressed photo is never bigger than the original, and a size limit does not lower resolution on its own.' },
   { title: 'You approve every removal', text: 'In Smart Gallery, originals are removed only after you review them, confirm, and approve Apple’s prompt.' },
@@ -105,14 +105,14 @@ const jsonLd = {
         <span class="eyebrow">Video</span>
         <h2>Make a video smaller</h2>
         <ul class="checks">
-          <li><Icon name="check" /><span><strong>Choose the size.</strong> The result is an MP4 (HEVC, or H.264 with Pro) no larger than your limit. A video already within it is copied.</span></li>
+          <li><Icon name="check" /><span><strong>Choose the size.</strong> The result is an MP4 (HEVC or H.264) no larger than your limit. A video already within it is copied.</span></li>
           <li><Icon name="check" /><span><strong>Location removed.</strong> Location metadata does not go into the smaller video.</span></li>
           <li><Icon name="check" /><span><strong>Know what changes.</strong> HDR becomes standard range, 3D becomes 2D and only the first audio track is kept. Litenly never deletes the original of a copy that lost any of these.</span></li>
         </ul>
         <p><a href={withBase('/support/#video-guide')}>Read the video guide</a></p>
       </div>
       <div class="shot">
-        <PhoneFrame src={videoShot} alt="Video screen showing a 32.30 MB video with a size limit of 16.15 MB" />
+        <PhoneFrame src={videoShot} alt="Video screen showing a 24.50 MB video with a size limit of 12.25 MB" />
       </div>
     </Container>
   </section>
@@ -130,7 +130,7 @@ const jsonLd = {
         <p><a href={withBase('/support/#pdf-guide')}>Read the PDF guide</a></p>
       </div>
       <div class="shot pair">
-        <PhoneFrame src={pdfShot} alt="Edit PDF screen showing a 5-page, 182 KB document with an estimated new size of 139 KB" />
+        <PhoneFrame src={pdfShot} alt="Edit PDF screen showing a 5-page, 141 KB document with an estimated new size of 138 KB" />
         <PhoneFrame src={imagesPdfShot} alt="Images to PDF screen with three pictures that can be reordered" />
       </div>
     </Container>
@@ -154,7 +154,7 @@ const jsonLd = {
             ))}
           </ol>
         ))}
-        <PhoneFrame src={galleryShot} alt="Smart Gallery Compression Plan after a scan, showing 6 photos and an estimated saving of about 1.8 MB" />
+        <PhoneFrame src={galleryShot} alt="Smart Gallery Compression Plan after a scan, showing 6 photos and an estimated saving of about 1.1 MB" />
       </div>
       <div class="after">
         <h3>Your originals, your decision</h3>
@@ -170,7 +170,7 @@ const jsonLd = {
     </Container>
   </section>
 
-  <Pricing />
+  {site.paywall && <Pricing />}
 
   <section class="section" id="why">
     <Container>

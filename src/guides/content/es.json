@@ -88,7 +88,7 @@
     ]
    ],
    "steps": [
-    "Abre Litenly y toca «Seleccionar foto». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
+    "Abre Litenly y toca «Comprimir imagen». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
     "En «Límite de tamaño», elige KB y toca 20 KB.",
     "En «Formato», elige JPEG si el sitio pide un JPG. Si no, una foto del iPhone en HEIC se queda en HEIC.",
     "Mira «Nuevo tamaño». Si Litenly muestra «Tamaño demasiado pequeño», toca «Redimensionar a 20 KB»: reduce los píxeles, sin cambiar la proporción, hasta que el archivo quepa.",
@@ -101,7 +101,7 @@
    ],
    "limits": [
     "Nunca añade bytes para llegar a un tamaño mínimo. Si un formulario también pide un tamaño mínimo, elige un límite mayor.",
-    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px) necesitas «Tamaño y recorte personalizados», que forma parte de Litenly Pro. Los tamaños «Máx. 2048» y «Cuadrado 1080» son gratis.",
+    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px), usa «Tamaño y recorte personalizados».",
     "En esta pantalla trabaja con una sola foto cada vez. Para varias fotos a la vez está Smart Gallery, que mantiene el tamaño y el formato de cada foto y no permite fijar un objetivo en KB."
    ],
    "faq": [
@@ -149,7 +149,7 @@
     ]
    ],
    "steps": [
-    "Abre Litenly y toca «Seleccionar foto». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
+    "Abre Litenly y toca «Comprimir imagen». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
     "En «Límite de tamaño», elige KB y toca 50 KB.",
     "En «Formato», elige JPEG si el sitio pide un JPG. Si no, una foto del iPhone en HEIC se queda en HEIC.",
     "Mira «Nuevo tamaño». Si Litenly muestra «Tamaño demasiado pequeño», toca «Redimensionar a 50 KB»: reduce los píxeles, sin cambiar la proporción, hasta que el archivo quepa.",
@@ -162,7 +162,7 @@
    ],
    "limits": [
     "Nunca añade bytes para llegar a un tamaño mínimo. Si un formulario también pide un tamaño mínimo, elige un límite mayor.",
-    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px) necesitas «Tamaño y recorte personalizados», que forma parte de Litenly Pro. Los tamaños «Máx. 2048» y «Cuadrado 1080» son gratis.",
+    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px), usa «Tamaño y recorte personalizados».",
     "En esta pantalla trabaja con una sola foto cada vez. Para varias fotos a la vez está Smart Gallery, que mantiene el tamaño y el formato de cada foto y no permite fijar un objetivo en KB."
    ],
    "faq": [
@@ -210,7 +210,7 @@
     ]
    ],
    "steps": [
-    "Abre Litenly y toca «Seleccionar foto». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
+    "Abre Litenly y toca «Comprimir imagen». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
     "En «Límite de tamaño», elige KB y toca 100 KB.",
     "En «Formato», elige JPEG si el sitio pide un JPG. Si no, una foto del iPhone en HEIC se queda en HEIC.",
     "Mira «Nuevo tamaño». Si Litenly muestra «Tamaño demasiado pequeño», toca «Redimensionar a 100 KB»: reduce los píxeles, sin cambiar la proporción, hasta que el archivo quepa.",
@@ -223,7 +223,7 @@
    ],
    "limits": [
     "Nunca añade bytes para llegar a un tamaño mínimo. Si un formulario también pide un tamaño mínimo, elige un límite mayor.",
-    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px) necesitas «Tamaño y recorte personalizados», que forma parte de Litenly Pro. Los tamaños «Máx. 2048» y «Cuadrado 1080» son gratis.",
+    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px), usa «Tamaño y recorte personalizados».",
     "En esta pantalla trabaja con una sola foto cada vez. Para varias fotos a la vez está Smart Gallery, que mantiene el tamaño y el formato de cada foto y no permite fijar un objetivo en KB."
    ],
    "faq": [
@@ -271,7 +271,7 @@
     ]
    ],
    "steps": [
-    "Abre Litenly y toca «Seleccionar foto». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
+    "Abre Litenly y toca «Comprimir imagen». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
     "En «Límite de tamaño», elige KB y toca 200 KB.",
     "En «Formato», elige JPEG si el sitio pide un JPG. Si no, una foto del iPhone en HEIC se queda en HEIC.",
     "Mira «Nuevo tamaño». Si Litenly muestra «Tamaño demasiado pequeño», toca «Redimensionar a 200 KB»: reduce los píxeles, sin cambiar la proporción, hasta que el archivo quepa.",
@@ -284,7 +284,7 @@
    ],
    "limits": [
     "Nunca añade bytes para llegar a un tamaño mínimo. Si un formulario también pide un tamaño mínimo, elige un límite mayor.",
-    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px) necesitas «Tamaño y recorte personalizados», que forma parte de Litenly Pro. Los tamaños «Máx. 2048» y «Cuadrado 1080» son gratis.",
+    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px), usa «Tamaño y recorte personalizados».",
     "En esta pantalla trabaja con una sola foto cada vez. Para varias fotos a la vez está Smart Gallery, que mantiene el tamaño y el formato de cada foto y no permite fijar un objetivo en KB."
    ],
    "faq": [
@@ -332,7 +332,7 @@
     ]
    ],
    "steps": [
-    "Abre Litenly y toca «Seleccionar foto». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
+    "Abre Litenly y toca «Comprimir imagen». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
     "En «Límite de tamaño», elige KB y toca 500 KB.",
     "En «Formato», elige JPEG si el sitio pide un JPG. Si no, una foto del iPhone en HEIC se queda en HEIC.",
     "Mira «Nuevo tamaño». Si Litenly muestra «Tamaño demasiado pequeño», toca «Redimensionar a 500 KB»: reduce los píxeles, sin cambiar la proporción, hasta que el archivo quepa.",
@@ -345,7 +345,7 @@
    ],
    "limits": [
     "Nunca añade bytes para llegar a un tamaño mínimo. Si un formulario también pide un tamaño mínimo, elige un límite mayor.",
-    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px) necesitas «Tamaño y recorte personalizados», que forma parte de Litenly Pro. Los tamaños «Máx. 2048» y «Cuadrado 1080» son gratis.",
+    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px), usa «Tamaño y recorte personalizados».",
     "En esta pantalla trabaja con una sola foto cada vez. Para varias fotos a la vez está Smart Gallery, que mantiene el tamaño y el formato de cada foto y no permite fijar un objetivo en KB."
    ],
    "faq": [
@@ -393,7 +393,7 @@
     ]
    ],
    "steps": [
-    "Abre Litenly y toca «Seleccionar foto». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
+    "Abre Litenly y toca «Comprimir imagen». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
     "En «Límite de tamaño», elige MB y toca 1 MB.",
     "En «Formato», elige JPEG si el sitio pide un JPG. Si no, una foto del iPhone en HEIC se queda en HEIC.",
     "Mira «Nuevo tamaño». Si Litenly muestra «Tamaño demasiado pequeño», toca «Redimensionar a 1 MB»: reduce los píxeles, sin cambiar la proporción, hasta que el archivo quepa.",
@@ -406,7 +406,7 @@
    ],
    "limits": [
     "Nunca añade bytes para llegar a un tamaño mínimo. Si un formulario también pide un tamaño mínimo, elige un límite mayor.",
-    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px) necesitas «Tamaño y recorte personalizados», que forma parte de Litenly Pro. Los tamaños «Máx. 2048» y «Cuadrado 1080» son gratis.",
+    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px), usa «Tamaño y recorte personalizados».",
     "En esta pantalla trabaja con una sola foto cada vez. Para varias fotos a la vez está Smart Gallery, que mantiene el tamaño y el formato de cada foto y no permite fijar un objetivo en KB."
    ],
    "faq": [
@@ -420,7 +420,7 @@
     },
     {
      "q": "¿Puedo conservar la fecha y la ubicación de la foto?",
-     "a": "Conservar los metadatos es una opción de Litenly Pro. Por defecto se eliminan los metadatos, incluida la ubicación."
+     "a": "De forma predeterminada se eliminan los metadatos, incluida la ubicación. Puedes elegir conservarlos."
     }
    ]
   },
@@ -454,7 +454,7 @@
     ]
    ],
    "steps": [
-    "Abre Litenly y toca «Seleccionar foto». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
+    "Abre Litenly y toca «Comprimir imagen». Elige la foto en tu fototeca, o toca «Seleccionar de Archivos» si la tienes guardada en Archivos.",
     "En «Límite de tamaño», elige MB y toca 2 MB.",
     "En «Formato», elige JPEG si el sitio pide un JPG. Si no, una foto del iPhone en HEIC se queda en HEIC.",
     "Mira «Nuevo tamaño». Si Litenly muestra «Tamaño demasiado pequeño», toca «Redimensionar a 2 MB»: reduce los píxeles, sin cambiar la proporción, hasta que el archivo quepa.",
@@ -467,7 +467,7 @@
    ],
    "limits": [
     "Nunca añade bytes para llegar a un tamaño mínimo. Si un formulario también pide un tamaño mínimo, elige un límite mayor.",
-    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px) necesitas «Tamaño y recorte personalizados», que forma parte de Litenly Pro. Los tamaños «Máx. 2048» y «Cuadrado 1080» son gratis.",
+    "Para medidas exactas en píxeles (por ejemplo 200 × 230 px), usa «Tamaño y recorte personalizados».",
     "En esta pantalla trabaja con una sola foto cada vez. Para varias fotos a la vez está Smart Gallery, que mantiene el tamaño y el formato de cada foto y no permite fijar un objetivo en KB."
    ],
    "faq": [
@@ -515,7 +515,7 @@
     ]
    ],
    "steps": [
-    "Abre Litenly, toca «Seleccionar foto» y elige una foto.",
+    "Abre Litenly, toca «Comprimir imagen» y elige una foto.",
     "En «Reducir», deja el tamaño «Recomendado» o elige otro en «Límite de tamaño».",
     "Si quieres, cambia «Calidad», «Dimensiones» o «Formato». «Nuevo tamaño» se actualiza sobre la marcha.",
     "Elige «Copia reducida» para conservar la original, o «Reemplazar original» para sustituirla.",
@@ -542,7 +542,7 @@
     },
     {
      "q": "¿De verdad es gratis?",
-     "a": "Sí. Comprimir fotos de una en una es gratis e ilimitado. Litenly Pro añade opciones como tamaños personalizados en píxeles o conservar los metadatos."
+     "a": "Sí. La compresión de fotos es gratis e ilimitada, incluidas las medidas personalizadas y la conservación de metadatos."
     }
    ]
   },
@@ -576,14 +576,14 @@
     ]
    ],
    "steps": [
-    "Toca «Seleccionar foto» y elige la foto.",
+    "Toca «Comprimir imagen» y elige la foto.",
     "En «Dimensiones», deja «Original».",
     "En «Calidad», deja el nivel recomendado, o fija un «Límite de tamaño» holgado, como 1 MB.",
     "Toca «Comprimir imagen →».",
     "En «Resultado», desliza el control de comparación sobre caras, textos y bordes antes de guardar."
    ],
    "tips": [
-    "Convertir un JPEG a HEIC suele ser el mayor ahorro con la misma calidad visible (guardar en HEIC a partir de un JPEG es una opción Pro).",
+    "Convertir un JPEG a HEIC suele ser el mayor ahorro con la misma calidad visible.",
     "Un límite de tamaño muy ajustado obliga a bajar la calidad; súbelo si la comparación muestra bloques o halos.",
     "PNG conserva cada píxel, pero suele pesar más que la foto original."
    ],
@@ -610,9 +610,9 @@
    "slug": "cambiar-tamano-foto-iphone",
    "name": "Cambiar el tamaño de una foto (píxeles)",
    "title": "Cambiar el tamaño de una foto en iPhone (píxeles) | Litenly",
-   "description": "Cambia las dimensiones en píxeles de una foto en iPhone: ajústala a 2048 px, hazla cuadrada de 1080 × 1080 o fija ancho y alto con Litenly Pro.",
+   "description": "Cambia las dimensiones en píxeles de una foto en el iPhone: ajústala a 2048 px, crea un cuadrado de 1080 × 1080 o indica el ancho y alto exactos.",
    "h1": "Cómo cambiar el tamaño de una foto en iPhone",
-   "intro": "Cambiar el tamaño de una foto modifica su número de píxeles, lo que también reduce el archivo. Litenly tiene dos tamaños gratis y, en Pro, ancho y alto exactos con recorte, márgenes o estiramiento.",
+   "intro": "Redimensionar cambia el número de píxeles y también reduce el archivo. Litenly tiene dos tamaños listos y, además, ancho y alto exactos con recorte, relleno o estirado.",
    "facts": [
     [
      "Tamaños gratis",
@@ -620,10 +620,10 @@
     ],
     [
      "Tamaños exactos",
-     "«Tamaño y recorte personalizados», de 16 a 8192 px por lado (Litenly Pro)"
+     "«Tamaño y recorte personalizados», de 16 a 8192 px por lado"
     ],
     [
-     "Cómo ajustar (Pro)",
+     "Cómo ajustar",
      "«Recortar para llenar», «Añadir márgenes» con un color, o «Estirar»"
     ],
     [
@@ -636,7 +636,7 @@
     ]
    ],
    "steps": [
-    "Toca «Seleccionar foto» y elige la foto.",
+    "Toca «Comprimir imagen» y elige la foto.",
     "En «Dimensiones», toca «Máx. 2048» o «Cuadrado 1080», o «Tamaño y recorte personalizados» para píxeles exactos.",
     "Para un tamaño exacto, escribe el ancho y el alto y elige cómo se ajusta la imagen.",
     "Revisa «Nuevo tamaño» y las dimensiones que se muestran.",
@@ -655,7 +655,7 @@
    "faq": [
     {
      "q": "¿Puedo cambiar el tamaño de una foto en iPhone gratis?",
-     "a": "Sí: «Máx. 2048» y «Cuadrado 1080» son gratis. Los tamaños personalizados exactos forman parte de Litenly Pro."
+     "a": "Sí: «Máx. 2048», «Cuadrado 1080» y las medidas personalizadas son gratis."
     },
     {
      "q": "¿Cambiar el tamaño reduce el peso del archivo?",
@@ -663,7 +663,7 @@
     },
     {
      "q": "¿Puedo hacer una foto de exactamente 600 × 600 px?",
-     "a": "Sí, con «Tamaño y recorte personalizados» en Litenly Pro. Elige «Recortar para llenar» para que no se deforme."
+     "a": "Sí, con «Tamaño y recorte personalizados». Elige recortar para rellenar y así no se deforma."
     }
    ]
   },
@@ -684,7 +684,7 @@
      "PNG a JPEG, JPEG a PNG, HEIC a PNG"
     ],
     [
-     "Pro",
+     "También",
      "JPEG o PNG a HEIC"
     ],
     [
@@ -697,7 +697,7 @@
     ]
    ],
    "steps": [
-    "Toca «Seleccionar foto» y elige la foto HEIC.",
+    "Toca «Comprimir imagen» y elige la foto HEIC.",
     "En «Formato», elige JPEG.",
     "Si quieres, fija un «Límite de tamaño» o deja el recomendado.",
     "Toca «Comprimir imagen →».",
@@ -723,7 +723,7 @@
     },
     {
      "q": "¿El JPG conserva la ubicación?",
-     "a": "Por defecto no: Litenly elimina los metadatos, incluida la ubicación. Conservar los metadatos es una opción Pro."
+     "a": "De forma predeterminada, no: Litenly elimina los metadatos, incluida la ubicación. Puedes elegir conservarlos."
     }
    ]
   },
@@ -745,7 +745,7 @@
     ],
     [
      "Medidas exactas en píxeles",
-     "«Tamaño y recorte personalizados» (Litenly Pro)"
+     "«Tamaño y recorte personalizados»"
     ],
     [
      "Tamaño mínimo",
@@ -758,9 +758,9 @@
    ],
    "steps": [
     "Lee las reglas del formulario: KB máximos, KB mínimos, formato y tamaño en píxeles.",
-    "En Litenly, toca «Seleccionar foto» y elige la foto o la imagen de tu firma.",
+    "En Litenly, toca «Comprimir imagen» y elige la foto o la imagen de tu firma.",
     "Pon el «Límite de tamaño» en el máximo del formulario y el «Formato» en JPEG.",
-    "Si se piden píxeles concretos, usa «Tamaño y recorte personalizados» (Pro) con «Recortar para llenar».",
+    "Si se indican píxeles, usa «Tamaño y recorte personalizados» y recorta para rellenar.",
     "Toca «Comprimir imagen →», cambia el nombre del archivo si hace falta y guárdalo en Archivos para subirlo."
    ],
    "tips": [
@@ -817,7 +817,7 @@
     ]
    ],
    "steps": [
-    "Toca «Seleccionar foto» y elige la foto.",
+    "Toca «Comprimir imagen» y elige la foto.",
     "Pon el «Límite de tamaño» en 500 KB o 1 MB y el «Formato» en JPEG.",
     "Toca «Comprimir imagen →».",
     "En «Resultado», toca «Compartir» y elige Mail, o guárdala en Fotos y adjúntala más tarde."
@@ -860,7 +860,7 @@
     ],
     [
      "Conservar metadatos",
-     "Una opción de Litenly Pro, con un interruptor «Quitar datos de ubicación»"
+     "Opcional, con un interruptor «Quitar datos de ubicación»"
     ],
     [
      "Original",
@@ -876,7 +876,7 @@
     ]
    ],
    "steps": [
-    "Toca «Seleccionar foto» y elige la foto.",
+    "Toca «Comprimir imagen» y elige la foto.",
     "En «Privacidad y metadatos», deja activado «Eliminar metadatos».",
     "Fija cualquier límite de tamaño o deja el recomendado.",
     "Toca «Comprimir imagen →» y comparte o guarda la copia."
@@ -893,7 +893,7 @@
    "faq": [
     {
      "q": "¿Una foto comprimida sigue mostrando dónde se tomó?",
-     "a": "Por defecto no. La copia de Litenly no tiene ubicación, salvo que uses la opción Pro para conservar los metadatos."
+     "a": "De forma predeterminada, no. La copia de Litenly no tiene ubicación salvo que elijas conservar los metadatos."
     },
     {
      "q": "¿Por qué Fotos sigue mostrando un lugar en la copia guardada?",
@@ -909,7 +909,7 @@
    "slug": "comprimir-video-en-iphone",
    "name": "Comprimir un video en iPhone",
    "title": "Comprimir un video en iPhone a un tamaño en MB | Litenly",
-   "description": "Reduce el peso de un video del iPhone: elige un límite en MB, conserva o quita el sonido y guarda un MP4. Gratis hasta 2 minutos y 1080p.",
+   "description": "Reduce un video del iPhone: elige un límite en MB, conserva o quita el sonido y guarda un MP4. Gratis.",
    "h1": "Cómo comprimir un video en iPhone",
    "intro": "Comprimir un video en iPhone libera mucho espacio, porque los videos llenan el teléfono enseguida. Litenly guarda un MP4 más pequeño por debajo del tamaño que elijas y conserva el original salvo que lo reemplaces.",
    "facts": [
@@ -919,7 +919,7 @@
     ],
     [
      "Formato de salida",
-     "MP4 (HEVC; H.264 con Litenly Pro)"
+     "MP4 (HEVC o H.264)"
     ],
     [
      "Límites de tamaño",
@@ -927,7 +927,7 @@
     ],
     [
      "Gratis",
-     "Cada video de hasta 2 minutos y 1080p; los más largos o en 4K necesitan Pro"
+     "Sin límite de cantidad, duración ni resolución"
     ],
     [
      "Dónde se procesa",
@@ -935,7 +935,7 @@
     ]
    ],
    "steps": [
-    "Abre Litenly, toca «Seleccionar vídeo» y elige un video.",
+    "Abre Litenly, toca «Comprimir vídeo» y elige un video.",
     "Elige un «Límite de tamaño» o deja el recomendado.",
     "Deja activado «Conservar sonido», o desactívalo para un video sin sonido.",
     "Elige «Copia reducida» o «Reemplazar original».",
@@ -943,7 +943,7 @@
    ],
    "tips": [
     "Si Litenly muestra «Tamaño demasiado pequeño», toca «Redimensionar a…» para bajar la resolución.",
-    "HEVC da los archivos más pequeños; elige H.264 (Pro) para dispositivos antiguos que no reproducen HEVC.",
+    "HEVC genera los archivos más pequeños; elige H.264 para equipos antiguos que no reproducen HEVC.",
     "Al video reducido se le quita la ubicación."
    ],
    "limits": [
@@ -954,7 +954,7 @@
    "faq": [
     {
      "q": "¿Comprimir videos es gratis?",
-     "a": "Sí, para videos de hasta 2 minutos y hasta 1080p, sin límite de cantidad. Los videos más largos o de mayor resolución necesitan Litenly Pro."
+     "a": "Sí. No hay límite de cantidad, duración ni resolución de los videos."
     },
     {
      "q": "¿Se borrará el video original?",
@@ -988,7 +988,7 @@
     ],
     [
      "Gratis",
-     "Cada video de hasta 2 minutos y 1080p"
+     "Sin límite de cantidad, duración ni resolución"
     ],
     [
      "Compartir",
@@ -996,7 +996,7 @@
     ]
    ],
    "steps": [
-    "Toca «Seleccionar vídeo» y elige el video.",
+    "Toca «Comprimir vídeo» y elige el video.",
     "Elige un «Límite de tamaño» por debajo del límite de la app o del servicio de correo, por ejemplo 25 MB.",
     "Toca «Comprimir vídeo →».",
     "En la pantalla del resultado, toca «Compartir» y elige Mail, Mensajes o tu app de chat."
@@ -1051,7 +1051,7 @@
     ],
     [
      "Gratis",
-     "3 trabajos PDF cada 7 días; ilimitados con Litenly Pro"
+     "Sin límite de tareas PDF"
     ]
    ],
    "steps": [
@@ -1074,7 +1074,7 @@
    "faq": [
     {
      "q": "¿Cuántos PDF puedo comprimir gratis?",
-     "a": "Tres trabajos PDF en cualquier periodo de 7 días. Litenly Pro quita el límite."
+     "a": "Todos los que quieras. No hay límite."
     },
     {
      "q": "¿Podré seguir buscando en mi PDF?",
@@ -1112,7 +1112,7 @@
     ],
     [
      "Gratis",
-     "Cuenta como uno de los 3 trabajos PDF cada 7 días"
+     "Sin límite de tareas PDF"
     ]
    ],
    "steps": [
@@ -1143,7 +1143,7 @@
     },
     {
      "q": "¿Es gratis?",
-     "a": "Cada PDF cuenta como uno de los 3 trabajos PDF gratis cada 7 días."
+     "a": "Sí. No hay límite de tareas PDF."
     }
    ]
   },
@@ -1157,7 +1157,7 @@
    "facts": [
     [
      "Formato de salida",
-     "JPEG o PNG, un archivo por página (HEIC con Pro)"
+     "JPEG, PNG o HEIC, un archivo por página"
     ],
     [
      "Nombres",
@@ -1173,7 +1173,7 @@
     ],
     [
      "Gratis",
-     "Cuenta como uno de los 3 trabajos PDF cada 7 días"
+     "Sin límite de tareas PDF"
     ]
    ],
    "steps": [
@@ -1184,7 +1184,7 @@
    ],
    "tips": [
     "Elige PNG para páginas con texto fino o dibujos de líneas, y JPEG para fotos.",
-    "Elegir un rango de páginas es una opción Pro; si no, se convierten todas las páginas."
+    "Elige un intervalo de páginas si no necesitas todas."
    ],
    "limits": [
     "No edita el texto de un PDF.",
@@ -1193,7 +1193,7 @@
    "faq": [
     {
      "q": "¿Puedo convertir solo una página?",
-     "a": "Elegir un rango de páginas es una opción de Litenly Pro. Sin ella, se convierten todas las páginas y puedes quedarte con la que necesites."
+     "a": "Sí. Elige un intervalo de páginas e indica solo esa."
     },
     {
      "q": "¿Dónde van las imágenes?",
@@ -1227,7 +1227,7 @@
     ],
     [
      "Gratis",
-     "20 fotos y 3 videos en total; ilimitado con Litenly Pro"
+     "Sin límite de fotos ni videos"
     ],
     [
      "Se omiten",
@@ -1262,7 +1262,7 @@
     },
     {
      "q": "¿Es gratis?",
-     "a": "El plan gratis cubre 20 fotos y 3 videos en total. Litenly Pro quita el límite."
+     "a": "Sí. No hay límite de fotos ni de videos."
     }
    ]
   }

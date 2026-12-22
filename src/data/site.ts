@@ -11,6 +11,8 @@ export const site = {
   /** The App Store listing. No country code, so Apple sends each visitor to their own storefront. */
   appStoreUrl: 'https://apps.apple.com/app/litenly-video-photo-compress/id6839120950',
   appStoreId: '6839120950',
+  /** Mirrors `ProRules.paywallEnabled` in the app. `false` hides plans and prices. */
+  paywall: false,
 };
 
 /** Prefixes a root path with the deploy base, for hosts that serve the site from a subfolder. */
