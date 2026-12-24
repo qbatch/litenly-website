@@ -4,16 +4,14 @@
   "nav": {
    "home": "Home",
    "guides": "Guides",
-   "pricing": "Pricing",
    "support": "Support",
    "privacy": "Privacy Policy",
-   "terms": "Terms of Use",
-   "download": "Download on the App Store",
+   "terms": "Terms of Use (iPhone)",
    "menu": "Menu",
    "dark": "Dark mode"
   },
   "footer": {
-   "about": "Lighter files. Simpler life. Make photos, videos and PDFs smaller on your iPhone.",
+   "about": "Lighter files. Simpler life. Make photos, videos and PDFs smaller on iPhone and HarmonyOS.",
    "languages": "Languages"
   },
   "guide": {
@@ -25,24 +23,33 @@
    "related": "Related guides",
    "all": "All guides",
    "breadcrumb": "Breadcrumb",
-   "ctaTitle": "Litenly for iPhone",
-   "ctaText": "Free photo compression with a size limit in KB or MB. Nothing is uploaded."
+   "ctaTitle": "Litenly for iPhone and HarmonyOS",
+   "ctaText": "Photo compression with a size limit in KB or MB. Your files are not uploaded.",
+   "platformTitle": "On HarmonyOS",
+   "platform": {
+    "all": "The steps above show the iPhone app. Most names are the same on HarmonyOS, where originals are never changed or deleted. The HarmonyOS version is not yet published in AppGallery.",
+    "size": "Save the result to your photos or files, or share it.",
+    "photo": "There is no Replace original. HEIC output is offered only if the device can write it. Settings and apps named in the steps that belong to iOS do not apply.",
+    "video": "There is no Replace original: the smaller video is always a new copy.",
+    "pdf": "PDF pages turned into images are JPEG or PNG, saved together in a ZIP package.",
+    "storage": "Smart Gallery only makes smaller copies. It does not replace or delete originals, so space is freed only when you remove them yourself."
+   }
   },
   "directory": {
-   "title": "Guides: compress photos, videos and PDFs on iPhone",
-   "description": "Step-by-step guides for making photos, videos and PDFs smaller on iPhone: exact KB and MB sizes, resizing, HEIC to JPG, PDFs and freeing up storage.",
+   "title": "Guides: compress photos on iPhone and HarmonyOS | Litenly",
+   "description": "Step-by-step guides for making photos, videos and PDFs smaller with Litenly on iPhone and HarmonyOS: KB and MB sizes, resizing, PDFs and storage.",
    "h1": "Guides",
-   "intro": "How to make a photo, video or PDF smaller on your iPhone, one task at a time."
+   "intro": "How to make a photo, video or PDF smaller, one task at a time."
   },
   "landing": {
-   "title": "Litenly: compress photos, videos and PDFs on iPhone",
-   "description": "Litenly makes photos, videos and PDFs smaller on your iPhone, to the size you choose in KB or MB. Free photo compression, nothing uploaded.",
-   "h1": "Make photos, videos and PDFs smaller on iPhone",
-   "intro": "Guides for every size limit and file type, with the app's real steps.",
+   "title": "Litenly: compress files on iPhone and HarmonyOS",
+   "description": "Litenly makes photos, videos and PDFs smaller on iPhone and HarmonyOS, to the size you choose in KB or MB. Your files are not uploaded.",
+   "h1": "Make photos, videos and PDFs smaller on your device",
+   "intro": "Guides for every size limit and file type, with the app’s steps.",
    "points": [
     "Set the size in KB or MB",
     "Free, unlimited photo compression",
-    "Nothing leaves your iPhone"
+    "Your files are not uploaded"
    ]
   },
   "groups": {
@@ -53,7 +60,7 @@
    "storage": "Storage"
   },
   "llms": {
-   "summary": "Litenly is an iPhone app (iOS 17 or later) that makes photos, videos and PDFs smaller on the device. Set a size limit in KB or MB and it finds the best quality that fits, resizing only if you choose. It is free to use. There is no account, and your files are not uploaded to compress them.",
+   "summary": "Litenly makes photos, videos and PDFs smaller on the device, on iPhone (iOS 17 or later) and on HarmonyOS phones and tablets. The HarmonyOS version is not yet published in AppGallery. Set a size limit in KB or MB. There is no account, and your files are not uploaded to compress them.",
    "guides": "Each guide below explains one task step by step, with the app's real button names, what it costs, and what the app does not do."
   }
  },

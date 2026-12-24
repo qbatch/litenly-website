@@ -8,12 +8,13 @@ import GuideList from './GuideList.astro';
 import AppCta from './AppCta.astro';
 import { withBase } from '../../data/site';
 import type { Lang } from '../../guides/i18n';
-import { alternates, directoryPath, guide, guidePath, landingPath, related, ui } from '../../guides/guides';
+import { alternates, directoryPath, groups, guide, guidePath, landingPath, related, ui } from '../../guides/guides';
 import { appJsonLd, breadcrumbJsonLd, faqJsonLd } from '../../guides/schema';
 interface Props { id: string; lang: Lang }
 const { id, lang } = Astro.props;
 const g = guide(id, lang);
 const t = ui(lang);
+const groupId = groups.find((group) => (group.guides as readonly string[]).includes(id))!.id;
 const site = Astro.site!;
 const path = guidePath(id, lang);
 const jsonLd = [
@@ -45,7 +46,10 @@ const jsonLd = [
       <h2>{t.guide.how}</h2>
       <ol class="steps">{g.steps.map((step) => <li>{step}</li>)}</ol>
 
-      <AppCta title={t.guide.ctaTitle} text={t.guide.ctaText} button={t.nav.download} />
+      <h2>{t.guide.platformTitle}</h2>
+      <ul class="points"><li>{t.guide.platform.all}</li><li>{t.guide.platform[groupId]}</li></ul>
+
+      <AppCta title={t.guide.ctaTitle} text={t.guide.ctaText} />
 
       <h2>{t.guide.tips}</h2>
       <ul class="points">{g.tips.map((tip) => <li>{tip}</li>)}</ul>

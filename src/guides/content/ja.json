@@ -4,16 +4,14 @@
   "nav": {
    "home": "ホーム",
    "guides": "ガイド",
-   "pricing": "料金",
    "support": "サポート",
    "privacy": "プライバシーポリシー",
-   "terms": "利用規約",
-   "download": "App Storeからダウンロード",
+   "terms": "利用規約 (iPhone)",
    "menu": "メニュー",
    "dark": "ダークモード"
   },
   "footer": {
-   "about": "ファイルを軽く、暮らしをシンプルに。iPhoneで写真・動画・PDFの容量を小さくできます。",
+   "about": "軽いファイルで、シンプルな毎日。iPhoneとHarmonyOSで写真・動画・PDFを小さく。",
    "languages": "言語"
   },
   "guide": {
@@ -25,24 +23,33 @@
    "related": "関連ガイド",
    "all": "すべてのガイド",
    "breadcrumb": "パンくずリスト",
-   "ctaTitle": "iPhone版Litenly",
-   "ctaText": "KB・MB単位でサイズ上限を指定して、写真を無料で圧縮。アップロードは一切ありません。"
+   "ctaTitle": "iPhoneとHarmonyOS向けLitenly",
+   "ctaText": "KBまたはMBの上限を指定して写真を圧縮。ファイルはアップロードされません。",
+   "platformTitle": "HarmonyOSの場合",
+   "platform": {
+    "all": "上の手順はiPhone版のものです。HarmonyOS版でも名称はほぼ同じです。HarmonyOS版は元のファイルを変更も削除もしません。HarmonyOS版はAppGalleryではまだ公開されていません。",
+    "size": "結果は写真またはファイルに保存するか、共有できます。",
+    "photo": "元の写真の置き換えはできません。HEICは端末が書き出せる場合のみ選べます。手順内のiOSの設定やアプリは該当しません。",
+    "video": "元の動画の置き換えはできません。小さくした動画は常に新しいコピーです。",
+    "pdf": "PDFのページを画像にすると、JPEGまたはPNGをまとめたZIPとして保存されます。",
+    "storage": "Smart Galleryは小さいコピーを作るだけです。元のファイルは置き換えも削除もしないため、容量はご自身で削除したときに空きます。"
+   }
   },
   "directory": {
-   "title": "ガイド：iPhoneで画像・動画・PDFを圧縮する方法",
-   "description": "iPhoneで写真・動画・PDFの容量を小さくする手順を解説。KB・MB単位のサイズ指定、画像サイズ変更、HEICからJPGへの変換、PDF圧縮、ストレージの空け方まで。",
+   "title": "iPhoneとHarmonyOSの使い方ガイド | Litenly",
+   "description": "LitenlyでiPhoneとHarmonyOSの写真・動画・PDFを小さくする手順ガイド。KB・MB指定、サイズ変更、PDF、空き容量。",
    "h1": "ガイド",
-   "intro": "iPhoneで写真・動画・PDFの容量を小さくする方法を、作業ごとにご紹介します。"
+   "intro": "写真・動画・PDFを小さくする方法を、作業ごとに説明します。"
   },
   "landing": {
-   "title": "Litenly：iPhoneで画像・動画・PDFを圧縮",
-   "description": "Litenlyは、iPhoneで写真・動画・PDFの容量を、KB・MB単位で指定したサイズまで小さくするアプリです。写真の圧縮は無料で、アップロードは不要です。",
-   "h1": "iPhoneで写真・動画・PDFの容量を小さく",
-   "intro": "サイズ上限やファイルの種類ごとに、アプリの実際の手順で解説するガイドです。",
+   "title": "Litenly：iPhoneとHarmonyOSで写真・動画・PDFを圧縮",
+   "description": "Litenlyは、iPhoneとHarmonyOSで写真・動画・PDFを指定したKB・MBまで小さくします。ファイルはアップロードされません。",
+   "h1": "写真・動画・PDFを端末内で小さく",
+   "intro": "サイズ上限やファイル形式ごとの、アプリでの手順ガイドです。",
    "points": [
     "KB・MB単位でサイズを指定",
     "写真の圧縮は無料・回数無制限",
-    "データはiPhoneの外に出ません"
+    "ファイルはアップロードされません"
    ]
   },
   "groups": {

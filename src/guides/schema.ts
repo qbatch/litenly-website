@@ -12,8 +12,6 @@ export const appJsonLd = (lang: Lang, description: string) => ({
   applicationCategory: 'UtilitiesApplication',
   inLanguage: lang,
   description,
-  downloadUrl: app.appStoreUrl,
-  installUrl: app.appStoreUrl,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
 });
 

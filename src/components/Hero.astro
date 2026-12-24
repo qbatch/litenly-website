@@ -5,24 +5,21 @@ import Icon from './Icon.astro';
 import PhoneFrame from './PhoneFrame.astro';
 import compare from '../assets/screens/compare.png';
 import home from '../assets/screens/home.png';
-import { site } from '../data/site';
 ---
 <section class="hero">
   <Container class="grid">
     <div class="copy">
-      <p class="pill">Photo, video and PDF compressor for iPhone</p>
+      <p class="pill">Photo, video and PDF compressor for iPhone and HarmonyOS</p>
       <h1>Lighter files.<br /><span>Simpler life.</span></h1>
-      <p class="lead">Litenly makes photos, videos and PDFs smaller right on your iPhone. Set a size limit, check the result, then save it.</p>
+      <p class="lead">Litenly makes photos, videos and PDFs smaller right on your device. Set a size limit, check the result, then save it.</p>
       <div class="actions">
-        {site.appStoreUrl
-          ? <Button href={site.appStoreUrl} variant="light">Download on the App Store</Button>
-          : <Button href="#features" variant="light">Explore features <Icon name="arrow" size={18} /></Button>}
+        <Button href="#features" variant="light">Explore features <Icon name="arrow" size={18} /></Button>
         <Button href="#how-it-works" variant="ghost-light">See how it works</Button>
       </div>
       <ul class="facts">
         <li><Icon name="check" size={18} /> Compresses on your device</li>
         <li><Icon name="check" size={18} /> Photos, videos and PDFs</li>
-        <li><Icon name="check" size={18} /> iOS 17 or later</li>
+        <li><Icon name="check" size={18} /> iOS 17 or later, and HarmonyOS</li>
       </ul>
     </div>
     <div class="visual">

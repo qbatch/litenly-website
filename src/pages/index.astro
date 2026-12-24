@@ -6,7 +6,6 @@ import FeatureCard from '../components/FeatureCard.astro';
 import PhoneFrame from '../components/PhoneFrame.astro';
 import Icon, { type IconName } from '../components/Icon.astro';
 import CTA from '../components/CTA.astro';
-import Pricing from '../components/Pricing.astro';
 import editorShot from '../assets/screens/editor.png';
 import homeShot from '../assets/screens/home.png';
 import videoShot from '../assets/screens/video.png';
@@ -23,16 +22,16 @@ const features: { icon: IconName; title: string; text: string }[] = [
   { icon: 'compare', title: 'Compare the result', text: 'A photo result puts the original and the compressed version side by side.' },
   { icon: 'crop', title: 'Resize and crop', text: 'Keep the original size, resize a photo to fit, or use a ready-made crop.' },
   { icon: 'file', title: 'Smaller PDFs', text: 'Selectable text is kept where rewriting the document makes it smaller.' },
-  { icon: 'file', title: 'Images to PDF and back', text: 'Put up to 30 pictures into one PDF, or turn PDF pages into JPEG, PNG or HEIC files.' },
+  { icon: 'file', title: 'Images to PDF and back', text: 'Put up to 30 pictures into one PDF, or turn PDF pages into images.' },
   { icon: 'grid', title: 'Smart Gallery', text: 'Choose photos and videos or scan your full gallery. Scanning changes nothing.' },
-  { icon: 'history', title: 'History and clean-up', text: 'Look back at recent compressions and review originals that are ready to delete.' },
+  { icon: 'history', title: 'History and clean-up', text: 'Look back at recent compressions. On iPhone, also review originals that are ready to delete.' },
   { icon: 'bell', title: 'Reminders and alerts', text: 'Turn on optional reminders or a low-storage alert. Both are local notifications.' },
 ];
 
 const steps = [
   { title: 'Choose a file', text: 'Pick a photo or video, open a file from Files, or combine pictures into a PDF.', shot: homeShot, alt: 'Home screen with Compress Image, Compress Video, Compress PDF, Select from Files and Images to PDF' },
   { title: 'Set a size limit', text: 'Accept the recommended size or enter your own. Adjust quality, dimensions or format if you need to.', shot: editorShot, alt: 'Make Smaller screen with a 100 KB size limit and a new size of 98 KB, 68% smaller than the original' },
-  { title: 'Check and save', text: 'Compare the result with the original, then save it to Photos or Files, or share it.', shot: compareShot, alt: 'Result screen showing 211 KB saved with a slider comparing the original and compressed photo' },
+  { title: 'Check and save', text: 'Compare the result with the original, then save it to your photos or files, or share it.', shot: compareShot, alt: 'Result screen showing 211 KB saved with a slider comparing the original and compressed photo' },
 ];
 
 // Shown around one screenshot: the first three sit on its left, the rest on its right.
@@ -42,14 +41,14 @@ const callouts: { icon: IconName; title: string; text: string }[] = [
   { icon: 'gauge', title: 'See the possible saving', text: 'The size now, an estimated size after, and what you could save.' },
   { icon: 'check', title: 'Review before you start', text: 'Look through the photos and leave any out.' },
   { icon: 'target', title: 'Set your goal', text: 'Keep the recommended plan or set a saving goal, and adjust photo quality.' },
-  { icon: 'compare', title: 'Keep or replace', text: 'Make smaller copies, or replace the original photos.' },
+  { icon: 'compare', title: 'Keep your originals', text: 'Make smaller copies. On iPhone you can also replace the original photos.' },
 ];
 
 const benefits = [
-  { title: 'Nothing is uploaded', text: 'There is no account, no ads and no upload step. You can switch off usage data sharing in Settings.' },
-  { title: 'Your original is removed only if you choose it', text: 'It goes only when you ask for that and approve Apple’s prompt. Deleted items go to Recently Deleted.' },
+  { title: 'Nothing is uploaded', text: 'There is no account, no ads and no upload of your files. The iPhone app shares limited usage data, which you can switch off; the HarmonyOS app has no analytics.' },
+  { title: 'You decide about your originals', text: 'On iPhone, an original goes only when you ask and approve Apple’s prompt. On HarmonyOS, originals are never changed or deleted.' },
   { title: 'Never a bigger photo', text: 'A compressed photo is never bigger than the original, and a size limit does not lower resolution on its own.' },
-  { title: 'You approve every removal', text: 'In Smart Gallery, originals are removed only after you review them, confirm, and approve Apple’s prompt.' },
+  { title: 'You approve every removal', text: 'In Smart Gallery on iPhone, originals are removed only after you review them, confirm, and approve Apple’s prompt.' },
 ];
 
 const jsonLd = {
@@ -59,10 +58,9 @@ const jsonLd = {
   operatingSystem: 'iOS 17 or later',
   applicationCategory: 'UtilitiesApplication',
   description: site.description,
-  downloadUrl: site.appStoreUrl,
 };
 ---
-<MainLayout title="Litenly: Photo Compressor for iPhone" description={site.description} alternates={alternates((l) => withBase(landingPath(l)), Astro.site!)}>
+<MainLayout title="Litenly: Photo Compressor for iPhone and HarmonyOS" description={site.description} alternates={alternates((l) => withBase(landingPath(l)), Astro.site!)}>
   <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
   <Hero />
 
@@ -107,7 +105,7 @@ const jsonLd = {
         <ul class="checks">
           <li><Icon name="check" /><span><strong>Choose the size.</strong> The result is an MP4 (HEVC or H.264) no larger than your limit. A video already within it is copied.</span></li>
           <li><Icon name="check" /><span><strong>Location removed.</strong> Location metadata does not go into the smaller video.</span></li>
-          <li><Icon name="check" /><span><strong>Know what changes.</strong> HDR becomes standard range, 3D becomes 2D and only the first audio track is kept. Litenly never deletes the original of a copy that lost any of these.</span></li>
+          <li><Icon name="check" /><span><strong>Know what changes.</strong> On iPhone, HDR becomes standard range, 3D becomes 2D and only the first audio track is kept, and the original of such a copy is never deleted.</span></li>
         </ul>
         <p><a href={withBase('/support/#video-guide')}>Read the video guide</a></p>
       </div>
@@ -124,7 +122,7 @@ const jsonLd = {
         <h2>Shrink, convert and build PDFs</h2>
         <ul class="checks">
           <li><Icon name="check" /><span><strong>Compress a PDF.</strong> Documents with selectable text keep it where that makes them smaller. Scanned documents, and those a rewrite cannot shrink, become page pictures without selectable text.</span></li>
-          <li><Icon name="check" /><span><strong>PDF to images.</strong> Export pages as JPEG, PNG or HEIC, one file per page.</span></li>
+          <li><Icon name="check" /><span><strong>PDF to images.</strong> Export pages as images, one file per page: JPEG, PNG or HEIC on iPhone, and JPEG or PNG in a ZIP package on HarmonyOS.</span></li>
           <li><Icon name="check" /><span><strong>Images to PDF.</strong> Reorder up to 30 pictures and choose Fit image, A4 or US Letter pages.</span></li>
         </ul>
         <p><a href={withBase('/support/#pdf-guide')}>Read the PDF guide</a></p>
@@ -159,18 +157,36 @@ const jsonLd = {
       <div class="after">
         <h3>Your originals, your decision</h3>
         <ul class="checks">
-          <li><Icon name="check" /><span><strong>Smaller copy.</strong> Smaller copies are added to your library and your originals are not changed.</span></li>
-          <li><Icon name="check" /><span><strong>Replace original.</strong> Smaller photo replacements are saved first, and you decide whether the originals go.</span></li>
+          <li><Icon name="check" /><span><strong>Smaller copy.</strong> Smaller copies are made and your originals are not changed.</span></li>
+          <li><Icon name="check" /><span><strong>Replace original (iPhone only).</strong> Smaller photo replacements are saved first, and you decide whether the originals go.</span></li>
           <li><Icon name="check" /><span><strong>Videos stay safe.</strong> Smart Gallery only makes smaller copies of videos.</span></li>
-          <li><Icon name="check" /><span><strong>Stay in control.</strong> Originals are removed only after review, confirmation and Apple’s own prompt.</span></li>
+          <li><Icon name="check" /><span><strong>Stay in control.</strong> On iPhone, originals are removed only after review, confirmation and Apple’s own prompt.</span></li>
         </ul>
-        <p>A Live Photo can be copied as a still picture, and Litenly does not delete its original. Bursts are left out.</p>
+        <p>On iPhone, a Live Photo can be copied as a still picture and its original is not deleted. Bursts are left out.</p>
         <p><a href={withBase('/support/#smart-gallery-guide')}>Read the Smart Gallery guide</a></p>
       </div>
     </Container>
   </section>
 
-  {site.paywall && <Pricing />}
+  <section class="section alt" id="platforms">
+    <Container>
+      <div class="section-head">
+        <span class="eyebrow">Platforms</span>
+        <h2>On iPhone and on HarmonyOS</h2>
+        <p>The screenshots on this page show the iPhone app.</p>
+      </div>
+      <div class="benefits">
+        <div>
+          <h3>iPhone</h3>
+          <p>iOS 17 or later. Smaller copies, or replace a library photo or video after you confirm. Limited usage data that you can switch off, and in-app Help &amp; Support.</p>
+        </div>
+        <div>
+          <h3>HarmonyOS</h3>
+          <p>Phones and tablets. Every feature is free, originals are never changed or deleted, and there is no analytics. Not yet published in AppGallery.</p>
+        </div>
+      </div>
+    </Container>
+  </section>
 
   <section class="section" id="why">
     <Container>

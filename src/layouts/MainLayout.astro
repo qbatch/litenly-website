@@ -31,7 +31,6 @@ const ogImage = Astro.site ? new URL(withBase('/og.png'), Astro.site).href : und
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#4a25bd" />
-    <meta name="apple-itunes-app" content={`app-id=${site.appStoreId}`} />
     <script is:inline>
       // Follows the device setting unless the visitor chose light or dark with the header button.
       (() => {
