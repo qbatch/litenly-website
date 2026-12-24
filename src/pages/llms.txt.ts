@@ -12,7 +12,6 @@ export const GET: APIRoute = ({ site }) => {
     '',
     `> ${t.llms.summary}`,
     '',
-    `- App Store: ${app.appStoreUrl}`,
     `- Support and FAQ: ${abs('/support/')}`,
     `- Privacy policy: ${abs('/privacy-policy/')}`,
     `- Guides in other languages: ${langs.filter((l) => l !== 'en').map((l) => `${langNames[l]} (${abs(directoryPath(l))})`).join(', ')}`,

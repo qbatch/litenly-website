@@ -4,16 +4,14 @@
   "nav": {
    "home": "Inicio",
    "guides": "Guías",
-   "pricing": "Precios",
    "support": "Soporte",
    "privacy": "Política de privacidad",
-   "terms": "Condiciones de uso",
-   "download": "Descárgalo en el App Store",
+   "terms": "Condiciones de uso (iPhone)",
    "menu": "Menú",
    "dark": "Modo oscuro"
   },
   "footer": {
-   "about": "Archivos más ligeros. Vida más sencilla. Reduce fotos, videos y PDF en tu iPhone.",
+   "about": "Archivos más ligeros. Vida más simple. Reduce fotos, vídeos y PDF en iPhone y HarmonyOS.",
    "languages": "Idiomas"
   },
   "guide": {
@@ -25,24 +23,33 @@
    "related": "Guías relacionadas",
    "all": "Todas las guías",
    "breadcrumb": "Ruta de navegación",
-   "ctaTitle": "Litenly para iPhone",
-   "ctaText": "Compresión de fotos gratis con un límite de tamaño en KB o MB. No se sube nada."
+   "ctaTitle": "Litenly para iPhone y HarmonyOS",
+   "ctaText": "Compresión de fotos con límite en KB o MB. Tus archivos no se suben.",
+   "platformTitle": "En HarmonyOS",
+   "platform": {
+    "all": "Los pasos anteriores muestran la app para iPhone. La mayoría de los nombres coinciden en HarmonyOS, donde los originales nunca se modifican ni se eliminan. La versión para HarmonyOS aún no está publicada en AppGallery.",
+    "size": "Guarda el resultado en tus fotos o archivos, o compártelo.",
+    "photo": "No se puede sustituir el original. HEIC solo se ofrece si el dispositivo puede crearlo. Los ajustes y apps de iOS citados en los pasos no se aplican.",
+    "video": "No se puede sustituir el original: el vídeo más pequeño es siempre una copia nueva.",
+    "pdf": "Las páginas de PDF convertidas en imágenes son JPEG o PNG y se guardan juntas en un paquete ZIP.",
+    "storage": "Smart Gallery solo crea copias más pequeñas. No sustituye ni elimina originales, así que el espacio se libera cuando tú los borras."
+   }
   },
   "directory": {
-   "title": "Guías: comprimir fotos, videos y PDF en iPhone",
-   "description": "Guías paso a paso para reducir fotos, videos y PDF en iPhone: tamaños exactos en KB y MB, cambiar el tamaño, HEIC a JPG, PDF y liberar espacio.",
+   "title": "Guías para iPhone y HarmonyOS | Litenly",
+   "description": "Guías paso a paso para reducir fotos, vídeos y PDF con Litenly en iPhone y HarmonyOS: tamaños en KB y MB, PDF y almacenamiento.",
    "h1": "Guías",
-   "intro": "Cómo reducir el tamaño de una foto, un video o un PDF en tu iPhone, tarea por tarea."
+   "intro": "Cómo reducir una foto, un vídeo o un PDF, tarea a tarea."
   },
   "landing": {
-   "title": "Litenly: comprimir fotos, videos y PDF en iPhone",
-   "description": "Litenly reduce fotos, videos y PDF en tu iPhone al tamaño que elijas en KB o MB. Compresión de fotos gratis y sin subir nada.",
-   "h1": "Reduce el tamaño de fotos, videos y PDF en iPhone",
-   "intro": "Guías para cada límite de tamaño y tipo de archivo, con los pasos reales de la app.",
+   "title": "Litenly: comprime archivos en iPhone y HarmonyOS",
+   "description": "Litenly reduce fotos, vídeos y PDF en iPhone y HarmonyOS al tamaño que elijas en KB o MB. Tus archivos no se suben.",
+   "h1": "Reduce fotos, vídeos y PDF en tu dispositivo",
+   "intro": "Guías para cada límite de tamaño y tipo de archivo, con los pasos de la app.",
    "points": [
     "Fija el tamaño en KB o MB",
     "Compresión de fotos gratis e ilimitada",
-    "Nada sale de tu iPhone"
+    "Tus archivos no se suben"
    ]
   },
   "groups": {

@@ -1,9 +1,8 @@
 ---
 import Container from './Container.astro';
-import Button from './Button.astro';
 import Logo from './Logo.astro';
 import Icon from './Icon.astro';
-import { site, withBase } from '../data/site';
+import { withBase } from '../data/site';
 import { ui, directoryPath, landingPath } from '../guides/guides';
 import type { Lang } from '../guides/i18n';
 interface Props { lang?: Lang }
@@ -12,11 +11,9 @@ const t = ui(lang).nav;
 const navLinks = [
   { href: withBase(landingPath(lang)), label: t.home },
   { href: withBase(directoryPath(lang)), label: t.guides },
-  ...(site.paywall ? [{ href: withBase('/#pro'), label: t.pricing }] : []),
   { href: withBase('/support/'), label: t.support },
 ];
 const path = Astro.url.pathname.replace(/\/$/, '');
-const cta = { href: site.appStoreUrl, label: t.download };
 ---
 <header class="header">
   <Container class="bar">
@@ -24,7 +21,6 @@ const cta = { href: site.appStoreUrl, label: t.download };
     <div class="end">
     <nav class="desktop" aria-label="Main">
       {navLinks.map((l) => <a href={l.href} aria-current={(l.href.replace(/\/$/, '') === path || (l.href.endsWith('guides/') && path.startsWith(l.href.replace(/\/$/, '')))) ? 'page' : undefined}>{l.label}</a>)}
-      <Button href={cta.href} size="sm">{cta.label}</Button>
     </nav>
     <button class="theme" type="button" aria-label={t.dark} aria-pressed="false">
       <span class="only-light"><Icon name="moon" size={20} /></span>
@@ -34,7 +30,6 @@ const cta = { href: site.appStoreUrl, label: t.download };
       <summary aria-label={t.menu}><span></span><span></span><span></span></summary>
       <nav aria-label="Main">
         {navLinks.map((l) => <a href={l.href} aria-current={(l.href.replace(/\/$/, '') === path || (l.href.endsWith('guides/') && path.startsWith(l.href.replace(/\/$/, '')))) ? 'page' : undefined}>{l.label}</a>)}
-        <Button href={cta.href}>{cta.label}</Button>
       </nav>
     </details>
     </div>
@@ -68,9 +63,9 @@ const cta = { href: site.appStoreUrl, label: t.download };
   .theme { width: 44px; height: 44px; display: grid; place-items: center; padding: 0; cursor: pointer; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); }
   .theme span { display: grid; }
   .desktop { display: flex; align-items: center; gap: 2rem; }
-  .desktop > a:not(.btn) { color: var(--ink-soft); font-weight: 600; font-size: 0.95rem; text-decoration: none; padding: 0.5rem 0; border-bottom: 2px solid transparent; }
-  .desktop > a:not(.btn):hover { color: var(--ink); }
-  .desktop > a[aria-current='page']:not(.btn) { color: var(--ink); border-bottom-color: var(--accent); }
+  .desktop > a { color: var(--ink-soft); font-weight: 600; font-size: 0.95rem; text-decoration: none; padding: 0.5rem 0; border-bottom: 2px solid transparent; }
+  .desktop > a:hover { color: var(--ink); }
+  .desktop > a[aria-current='page'] { color: var(--ink); border-bottom-color: var(--accent); }
   .mobile { display: none; }
   @media (max-width: 760px) {
     .desktop { display: none; }
@@ -82,8 +77,7 @@ const cta = { href: site.appStoreUrl, label: t.download };
     .mobile[open] summary span:nth-child(2) { opacity: 0; }
     .mobile[open] summary span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
     .mobile nav { position: absolute; left: 0; right: 0; top: var(--header-h); display: flex; flex-direction: column; padding: 0.75rem 1.25rem 1.25rem; background: var(--surface); border-bottom: 1px solid var(--line); box-shadow: 0 24px 40px -24px rgb(27 29 41 / 0.35); max-height: calc(100dvh - var(--header-h)); overflow-y: auto; }
-    .mobile nav > a:not(.btn) { padding: 0.85rem 0; color: var(--ink); font-weight: 650; text-decoration: none; border-bottom: 1px solid var(--line); }
-    .mobile nav > a[aria-current='page']:not(.btn) { color: var(--accent); }
-    .mobile nav :global(.btn) { margin-top: 1rem; }
+    .mobile nav > a { padding: 0.85rem 0; color: var(--ink); font-weight: 650; text-decoration: none; border-bottom: 1px solid var(--line); }
+    .mobile nav > a[aria-current='page'] { color: var(--accent); }
   }
 </style>

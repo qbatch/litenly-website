@@ -1,10 +1,8 @@
 ---
 import { Image } from 'astro:assets';
-import Button from '../Button.astro';
 import mark from '../../assets/litenly-mark.png';
-import { site } from '../../data/site';
-interface Props { title: string; text: string; button: string }
-const { title, text, button } = Astro.props;
+interface Props { title: string; text: string }
+const { title, text } = Astro.props;
 ---
 <div class="app-cta">
   <Image src={mark} alt="" width={64} height={64} densities={[1, 2, 3]} />
@@ -12,10 +10,9 @@ const { title, text, button } = Astro.props;
     <p class="title">{title}</p>
     <p>{text}</p>
   </div>
-  <Button href={site.appStoreUrl} variant="light">{button}</Button>
 </div>
 <style>
-  .app-cta { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1.25rem; color: #fff; background: var(--brand); border-radius: var(--radius-l); padding: 1.5rem 1.75rem; margin-block: 2.5rem; }
+  .app-cta { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 1.25rem; color: #fff; background: var(--brand); border-radius: var(--radius-l); padding: 1.5rem 1.75rem; margin-block: 2.5rem; }
   .app-cta p { margin: 0; color: #e6e2f7; }
   .app-cta .title { color: #fff; font-weight: 750; font-size: 1.15rem; margin-bottom: 0.2rem; }
   @media (max-width: 640px) { .app-cta { grid-template-columns: 1fr; text-align: center; justify-items: center; } }
