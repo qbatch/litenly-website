@@ -1,0 +1,15 @@
+---
+import { platforms } from '../data/platforms';
+const options = [...platforms.map((p) => ({ id: p.id as string, label: p.label as string })), { id: 'all', label: 'Both' }];
+---
+<div class="switch" role="group" aria-label="Choose your platform">
+  {options.map((o) => <button type="button" data-set-platform={o.id} aria-pressed="false">{o.label}</button>)}
+</div>
+<style>
+  .switch { display: inline-flex; gap: 4px; padding: 4px; border-radius: 99px; background: rgb(255 255 255 / 0.12); border: 1px solid rgb(255 255 255 / 0.25); margin-top: 1.5rem; }
+  button { min-height: 44px; min-width: 5rem; padding: 0 1.1rem; border: 0; border-radius: 99px; background: transparent; color: #fff; font: inherit; font-weight: 700; font-size: 0.925rem; cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease; }
+  button[aria-pressed='true'] { background: #fff; color: #3a1d9e; }
+  /* Without JavaScript both platforms are shown, so there is nothing to switch. */
+  :global(html:not([data-platform])) .switch { display: none; }
+  @media (prefers-reduced-motion: reduce) { button { transition: none; } }
+</style>

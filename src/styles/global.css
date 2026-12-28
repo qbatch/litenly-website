@@ -69,6 +69,9 @@ a:hover { color: var(--accent-dark); }
 :focus-visible { outline: 3px solid #3b82f6; outline-offset: 3px; border-radius: 4px; }
 [id] { scroll-margin-top: calc(var(--header-h) + 16px); }
 
+/* Platform content. With no choice (data-platform="all" or no JavaScript) both apps are shown. */
+html[data-platform='ios'] [data-os='harmony'], html[data-platform='harmony'] [data-os='ios'] { display: none !important; }
+
 .section { padding-block: clamp(4rem, 8vw, 7rem); }
 .section-head { max-width: 640px; margin: 0 auto clamp(2.5rem, 5vw, 3.5rem); text-align: center; }
 .section-head p { color: var(--ink-soft); font-size: 1.075rem; margin: 0; }
