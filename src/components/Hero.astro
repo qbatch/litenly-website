@@ -2,32 +2,43 @@
 import Container from './Container.astro';
 import Button from './Button.astro';
 import Icon from './Icon.astro';
+import PlatformSwitch from './PlatformSwitch.astro';
+import StoreButtons from './StoreButtons.astro';
 import PhoneFrame from './PhoneFrame.astro';
 import compare from '../assets/screens/compare.png';
 import home from '../assets/screens/home.png';
-import { site } from '../data/site';
+import harmonyHome from '../assets/screens/harmony/home.jpg';
+import harmonyResult from '../assets/screens/harmony/result.jpg';
 ---
 <section class="hero">
   <Container class="grid">
     <div class="copy">
-      <p class="pill">Photo, video and PDF compressor for iPhone</p>
+      <p class="pill">Photo, video and PDF compressor for iPhone and HarmonyOS</p>
       <h1>Lighter files.<br /><span>Simpler life.</span></h1>
-      <p class="lead">Litenly makes photos, videos and PDFs smaller right on your iPhone. Set a size limit, check the result, then save it.</p>
+      <p class="lead">Litenly makes photos, videos and PDFs smaller right on your device. Set a size limit, check the result, then save it.</p>
+      <PlatformSwitch />
       <div class="actions">
-        {site.appStoreUrl
-          ? <Button href={site.appStoreUrl} variant="light">Download on the App Store</Button>
-          : <Button href="#features" variant="light">Explore features <Icon name="arrow" size={18} /></Button>}
-        <Button href="#how-it-works" variant="ghost-light">See how it works</Button>
+        <StoreButtons />
+        <Button href="#features" variant="ghost-light">Explore features <Icon name="arrow" size={18} /></Button>
       </div>
       <ul class="facts">
         <li><Icon name="check" size={18} /> Compresses on your device</li>
         <li><Icon name="check" size={18} /> Photos, videos and PDFs</li>
-        <li><Icon name="check" size={18} /> iOS 17 or later</li>
+        <li data-os="ios"><Icon name="check" size={18} /> iOS 17 or later</li>
+        <li data-os="harmony"><Icon name="check" size={18} /> HarmonyOS phones and tablets</li>
       </ul>
     </div>
-    <div class="visual">
-      <PhoneFrame src={home} alt="Litenly home screen with Compress Image, Compress Video, Compress PDF, Select from Files, Images to PDF and Smart Gallery" eager class="back" />
-      <PhoneFrame src={compare} alt="Litenly result screen showing 68% saved, comparing an original and a compressed photo of a coastal flower with a sliding divider" eager class="front" />
+    <div class="visual" data-os="ios">
+      <PhoneFrame src={home} alt="Litenly on iPhone: home screen with Compress Image, Compress Video, Compress PDF, Select from Files, Images to PDF and Smart Gallery" eager class="back" />
+      <PhoneFrame src={compare} alt="Litenly on iPhone: result screen showing 68% saved, comparing an original and a compressed photo" eager class="front" />
+    </div>
+    <div class="visual" data-os="harmony">
+      <PhoneFrame src={harmonyHome} alt="Litenly on HarmonyOS: home screen with Compress Image, Compress Video, Compress PDF, Select from Files, Images to PDF and Smart Gallery" dark={false} class="back" />
+      <PhoneFrame src={harmonyResult} alt="Litenly on HarmonyOS: result screen showing 51% saved, comparing an original and a compressed picture" dark={false} class="front" />
+    </div>
+    <div class="visual both">
+      <PhoneFrame src={harmonyHome} alt="Litenly on HarmonyOS: home screen" dark={false} class="back" />
+      <PhoneFrame src={home} alt="Litenly on iPhone: home screen" class="front" />
     </div>
   </Container>
 </section>
@@ -46,6 +57,10 @@ import { site } from '../data/site';
   .visual :global(.phone) { position: absolute; width: 270px; }
   .visual :global(.front) { right: 4%; top: 0; z-index: 2; }
   .visual :global(.back) { left: 0; top: 70px; transform: rotate(-6deg); opacity: 0.96; }
+  /* One visual at a time: the chosen platform's, or one phone of each. */
+  .visual:not(.both) { display: none; }
+  :global(html[data-platform='ios']) .visual[data-os='ios'], :global(html[data-platform='harmony']) .visual[data-os='harmony'] { display: block; }
+  :global(html[data-platform='ios']) .both, :global(html[data-platform='harmony']) .both { display: none; }
   @media (max-width: 920px) {
     .hero :global(.grid) { grid-template-columns: 1fr; text-align: center; gap: 0; }
     .copy { padding-bottom: 3rem; }

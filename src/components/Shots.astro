@@ -1,0 +1,20 @@
+---
+import PhoneFrame from './PhoneFrame.astro';
+import { platforms, type Shot } from '../data/platforms';
+interface Props { ios: Shot; harmony: Shot; eager?: boolean; class?: string }
+const { eager = false, class: className, ...shots } = Astro.props;
+---
+<div class:list={['shots', className]}>
+  {platforms.map((p) => (
+    <figure data-os={p.id}>
+      <PhoneFrame src={shots[p.id].src} alt={shots[p.id].alt} eager={eager} dark={p.id === 'ios'} />
+      <figcaption>{p.label}</figcaption>
+    </figure>
+  ))}
+</div>
+<style>
+  .shots { display: flex; justify-content: center; gap: 1rem; width: 100%; }
+  figure { flex: 1; min-width: 0; max-width: 300px; margin: 0; display: flex; flex-direction: column; align-items: center; }
+  figcaption { margin-top: 0.6rem; font-size: 0.85rem; font-weight: 700; opacity: 0.8; }
+  :global(html[data-platform='ios']) figcaption, :global(html[data-platform='harmony']) figcaption { display: none; }
+</style>

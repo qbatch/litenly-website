@@ -1,0 +1,18 @@
+---
+import Button from './Button.astro';
+import { platforms } from '../data/platforms';
+interface Props { variant?: 'primary' | 'light'; label?: string }
+const { variant = 'light', label } = Astro.props;
+---
+{platforms.map((p) => (
+  <span data-os={p.id}>
+    {p.storeUrl
+      ? <Button href={p.storeUrl} variant={variant}>{label ?? p.storeLabel}</Button>
+      : <span class="pending">{p.pending}</span>}
+  </span>
+))}
+<style>
+  span[data-os] { display: inline-flex; justify-content: center; }
+  span[data-os] :global(.btn) { flex: 1; }
+  .pending { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0.7rem 1.4rem; border: 1px dashed rgb(255 255 255 / 0.5); border-radius: 16px 4px; color: #fff; font-weight: 700; font-size: 0.975rem; text-align: center; }
+</style>

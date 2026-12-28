@@ -8,5 +8,7 @@ export default defineConfig({
   // Subfolder the site is served from, for example /litenly-website on GitHub Pages.
   base: process.env.BASE_PATH || undefined,
   output: 'static',
+  // The HarmonyOS app links to /privacy on its earlier domain; keep that path working here.
+  redirects: { '/privacy': '/privacy-policy/' },
   compressHTML: true,
 });

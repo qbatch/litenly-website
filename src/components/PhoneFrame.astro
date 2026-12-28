@@ -2,13 +2,13 @@
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { darkShot } from '../data/screens';
-interface Props { src: ImageMetadata; alt: string; eager?: boolean; class?: string }
-const { src, alt, eager = false, class: className } = Astro.props;
+interface Props { src: ImageMetadata; alt: string; eager?: boolean; class?: string; dark?: boolean }
+const { src, alt, eager = false, class: className, dark = true } = Astro.props;
 // Each screenshot has a dark-mode twin; CSS shows the one that matches the page.
-const shots = [
-  { image: src, mode: 'only-light', eager },
-  { image: darkShot(src), mode: 'only-dark', eager: false },
-];
+// HarmonyOS screenshots exist in light mode only, so those pass dark={false}.
+const shots = dark
+  ? [{ image: src, mode: 'only-light', eager }, { image: darkShot(src), mode: 'only-dark', eager: false }]
+  : [{ image: src, mode: '', eager }];
 ---
 <div class:list={['phone', className]}>
   {shots.map((s) => <Image class={s.mode} src={s.image} alt={alt} width={360} widths={[240, 360, 540, 720]} sizes="(max-width: 600px) 70vw, 300px" loading={s.eager ? 'eager' : 'lazy'} fetchpriority={s.eager ? 'high' : 'auto'} />)}

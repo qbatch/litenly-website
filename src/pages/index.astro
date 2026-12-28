@@ -3,10 +3,10 @@ import MainLayout from '../layouts/MainLayout.astro';
 import Container from '../components/Container.astro';
 import Hero from '../components/Hero.astro';
 import FeatureCard from '../components/FeatureCard.astro';
+import Shots from '../components/Shots.astro';
 import PhoneFrame from '../components/PhoneFrame.astro';
 import Icon, { type IconName } from '../components/Icon.astro';
 import CTA from '../components/CTA.astro';
-import Pricing from '../components/Pricing.astro';
 import editorShot from '../assets/screens/editor.png';
 import homeShot from '../assets/screens/home.png';
 import videoShot from '../assets/screens/video.png';
@@ -14,6 +14,12 @@ import compareShot from '../assets/screens/compare.png';
 import galleryShot from '../assets/screens/gallery.png';
 import pdfShot from '../assets/screens/pdf.png';
 import imagesPdfShot from '../assets/screens/images-pdf.png';
+import harmonyHome from '../assets/screens/harmony/home.jpg';
+import harmonyEditor from '../assets/screens/harmony/editor.jpg';
+import harmonyResult from '../assets/screens/harmony/result.jpg';
+import harmonyVideo from '../assets/screens/harmony/video.jpg';
+import harmonyGallery from '../assets/screens/harmony/gallery.jpg';
+import harmonyPdf from '../assets/screens/harmony/images-pdf.jpg';
 import { site, withBase } from '../data/site';
 import { alternates, landingPath } from '../guides/guides';
 
@@ -23,16 +29,16 @@ const features: { icon: IconName; title: string; text: string }[] = [
   { icon: 'compare', title: 'Compare the result', text: 'A photo result puts the original and the compressed version side by side.' },
   { icon: 'crop', title: 'Resize and crop', text: 'Keep the original size, resize a photo to fit, or use a ready-made crop.' },
   { icon: 'file', title: 'Smaller PDFs', text: 'Selectable text is kept where rewriting the document makes it smaller.' },
-  { icon: 'file', title: 'Images to PDF and back', text: 'Put up to 30 pictures into one PDF, or turn PDF pages into JPEG, PNG or HEIC files.' },
+  { icon: 'file', title: 'Images to PDF and back', text: 'Put up to 30 pictures into one PDF, or turn PDF pages into images.' },
   { icon: 'grid', title: 'Smart Gallery', text: 'Choose photos and videos or scan your full gallery. Scanning changes nothing.' },
-  { icon: 'history', title: 'History and clean-up', text: 'Look back at recent compressions and review originals that are ready to delete.' },
+  { icon: 'history', title: 'History and clean-up', text: 'Look back at recent compressions. On iPhone, also review originals that are ready to delete.' },
   { icon: 'bell', title: 'Reminders and alerts', text: 'Turn on optional reminders or a low-storage alert. Both are local notifications.' },
 ];
 
 const steps = [
-  { title: 'Choose a file', text: 'Pick a photo or video, open a file from Files, or combine pictures into a PDF.', shot: homeShot, alt: 'Home screen with Compress Image, Compress Video, Compress PDF, Select from Files and Images to PDF' },
-  { title: 'Set a size limit', text: 'Accept the recommended size or enter your own. Adjust quality, dimensions or format if you need to.', shot: editorShot, alt: 'Make Smaller screen with a 100 KB size limit and a new size of 98 KB, 68% smaller than the original' },
-  { title: 'Check and save', text: 'Compare the result with the original, then save it to Photos or Files, or share it.', shot: compareShot, alt: 'Result screen showing 211 KB saved with a slider comparing the original and compressed photo' },
+  { title: 'Choose a file', text: 'Pick a photo or video, open a file from Files, or combine pictures into a PDF.', ios: { src: homeShot, alt: 'Litenly on iPhone: Home screen with Compress Image, Compress Video, Compress PDF, Select from Files and Images to PDF' }, harmony: { src: harmonyHome, alt: 'Litenly on HarmonyOS: home screen with Compress Image, Compress Video and Compress PDF' } },
+  { title: 'Set a size limit', text: 'Accept the recommended size or enter your own. Adjust quality, dimensions or format if you need to.', ios: { src: editorShot, alt: 'Litenly on iPhone: Make Smaller screen with a 100 KB size limit and a new size of 98 KB, 68% smaller than the original' }, harmony: { src: harmonyEditor, alt: 'Litenly on HarmonyOS: Make Smaller screen with a size limit and the expected new size' } },
+  { title: 'Check and save', text: 'Compare the result with the original, then save it to your photos or files, or share it.', ios: { src: compareShot, alt: 'Litenly on iPhone: Result screen showing 211 KB saved with a slider comparing the original and compressed photo' }, harmony: { src: harmonyResult, alt: 'Litenly on HarmonyOS: result screen comparing an original and a compressed picture' } },
 ];
 
 // Shown around one screenshot: the first three sit on its left, the rest on its right.
@@ -42,28 +48,25 @@ const callouts: { icon: IconName; title: string; text: string }[] = [
   { icon: 'gauge', title: 'See the possible saving', text: 'The size now, an estimated size after, and what you could save.' },
   { icon: 'check', title: 'Review before you start', text: 'Look through the photos and leave any out.' },
   { icon: 'target', title: 'Set your goal', text: 'Keep the recommended plan or set a saving goal, and adjust photo quality.' },
-  { icon: 'compare', title: 'Keep or replace', text: 'Make smaller copies, or replace the original photos.' },
+  { icon: 'compare', title: 'Keep your originals', text: 'Make smaller copies. On iPhone you can also replace the original photos.' },
 ];
 
 const benefits = [
-  { title: 'Nothing is uploaded', text: 'There is no account, no ads and no upload step. You can switch off usage data sharing in Settings.' },
-  { title: 'Your original is removed only if you choose it', text: 'It goes only when you ask for that and approve Apple’s prompt. Deleted items go to Recently Deleted.' },
+  { title: 'Nothing is uploaded', text: 'There is no account, no ads and no upload of your files. The iPhone app shares limited usage data, which you can switch off; the HarmonyOS app has no analytics.' },
+  { title: 'You decide about your originals', text: 'On iPhone, an original goes only when you ask and approve Apple’s prompt. On HarmonyOS, originals are never changed or deleted.' },
   { title: 'Never a bigger photo', text: 'A compressed photo is never bigger than the original, and a size limit does not lower resolution on its own.' },
-  { title: 'You approve every removal', text: 'In Smart Gallery, originals are removed only after you review them, confirm, and approve Apple’s prompt.' },
+  { title: 'You approve every removal', text: 'In Smart Gallery on iPhone, originals are removed only after you review them, confirm, and approve Apple’s prompt.' },
 ];
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'MobileApplication',
-  name: site.fullName,
-  operatingSystem: 'iOS 17 or later',
-  applicationCategory: 'UtilitiesApplication',
-  description: site.description,
-  downloadUrl: site.appStoreUrl,
-};
+const app = { '@context': 'https://schema.org', '@type': 'MobileApplication', name: site.fullName, applicationCategory: 'UtilitiesApplication', description: site.description };
+// One entry per platform build of the same app.
+const jsonLd = [
+  { ...app, operatingSystem: 'iOS 17 or later', downloadUrl: site.appStoreUrl },
+  { ...app, operatingSystem: 'HarmonyOS' },
+];
 ---
-<MainLayout title="Litenly: Photo Compressor for iPhone" description={site.description} alternates={alternates((l) => withBase(landingPath(l)), Astro.site!)}>
-  <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
+<MainLayout title="Litenly: Photo Compressor for iPhone and HarmonyOS" description={site.description} alternates={alternates((l) => withBase(landingPath(l)), Astro.site!)}>
+  {jsonLd.map((data) => <script type="application/ld+json" is:inline set:html={JSON.stringify(data)} />)}
   <Hero />
 
   <section class="section" id="features">
@@ -92,7 +95,7 @@ const jsonLd = {
             <span class="num" aria-hidden="true">{i + 1}</span>
             <h3>{s.title}</h3>
             <p>{s.text}</p>
-            <PhoneFrame src={s.shot} alt={s.alt} />
+            <Shots ios={s.ios} harmony={s.harmony} />
           </li>
         ))}
       </ol>
@@ -107,12 +110,12 @@ const jsonLd = {
         <ul class="checks">
           <li><Icon name="check" /><span><strong>Choose the size.</strong> The result is an MP4 (HEVC or H.264) no larger than your limit. A video already within it is copied.</span></li>
           <li><Icon name="check" /><span><strong>Location removed.</strong> Location metadata does not go into the smaller video.</span></li>
-          <li><Icon name="check" /><span><strong>Know what changes.</strong> HDR becomes standard range, 3D becomes 2D and only the first audio track is kept. Litenly never deletes the original of a copy that lost any of these.</span></li>
+          <li><Icon name="check" /><span><strong>Know what changes.</strong> On iPhone, HDR becomes standard range, 3D becomes 2D and only the first audio track is kept, and the original of such a copy is never deleted.</span></li>
         </ul>
         <p><a href={withBase('/support/#video-guide')}>Read the video guide</a></p>
       </div>
       <div class="shot">
-        <PhoneFrame src={videoShot} alt="Video screen showing a 24.50 MB video with a size limit of 12.25 MB" />
+        <Shots ios={{ src: videoShot, alt: 'Litenly on iPhone: video screen showing a 24.50 MB video with a size limit of 12.25 MB' }} harmony={{ src: harmonyVideo, alt: 'Litenly on HarmonyOS: Compress Video screen for choosing a video from Photos or Files' }} />
       </div>
     </Container>
   </section>
@@ -124,14 +127,22 @@ const jsonLd = {
         <h2>Shrink, convert and build PDFs</h2>
         <ul class="checks">
           <li><Icon name="check" /><span><strong>Compress a PDF.</strong> Documents with selectable text keep it where that makes them smaller. Scanned documents, and those a rewrite cannot shrink, become page pictures without selectable text.</span></li>
-          <li><Icon name="check" /><span><strong>PDF to images.</strong> Export pages as JPEG, PNG or HEIC, one file per page.</span></li>
+          <li><Icon name="check" /><span><strong>PDF to images.</strong> Export pages as images, one file per page: JPEG, PNG or HEIC on iPhone, and JPEG or PNG in a ZIP package on HarmonyOS.</span></li>
           <li><Icon name="check" /><span><strong>Images to PDF.</strong> Reorder up to 30 pictures and choose Fit image, A4 or US Letter pages.</span></li>
         </ul>
         <p><a href={withBase('/support/#pdf-guide')}>Read the PDF guide</a></p>
       </div>
-      <div class="shot pair">
-        <PhoneFrame src={pdfShot} alt="Edit PDF screen showing a 5-page, 141 KB document with an estimated new size of 138 KB" />
-        <PhoneFrame src={imagesPdfShot} alt="Images to PDF screen with three pictures that can be reordered" />
+      <div class="media">
+      <div class="shot pair" data-os="ios">
+        <PhoneFrame src={pdfShot} alt="Litenly on iPhone: Edit PDF screen showing a 5-page, 141 KB document with an estimated new size of 138 KB" />
+        <PhoneFrame src={imagesPdfShot} alt="Litenly on iPhone: Images to PDF screen with three pictures that can be reordered" />
+      </div>
+      <div class="shot" data-os="harmony">
+        <figure>
+          <PhoneFrame src={harmonyPdf} alt="Litenly on HarmonyOS: Images to PDF screen for adding pictures from Photos or Files" dark={false} />
+          <figcaption>HarmonyOS</figcaption>
+        </figure>
+      </div>
       </div>
     </Container>
   </section>
@@ -154,23 +165,41 @@ const jsonLd = {
             ))}
           </ol>
         ))}
-        <PhoneFrame src={galleryShot} alt="Smart Gallery Compression Plan after a scan, showing 6 photos and an estimated saving of about 1.1 MB" />
+        <Shots class="middle" ios={{ src: galleryShot, alt: 'Litenly on iPhone: Smart Gallery plan after a scan, showing 6 photos and an estimated saving of about 1.1 MB' }} harmony={{ src: harmonyGallery, alt: 'Litenly on HarmonyOS: Smart Gallery plan after a scan, showing 30 photos and an estimated saving of about 9.15 MB' }} />
       </div>
       <div class="after">
         <h3>Your originals, your decision</h3>
         <ul class="checks">
-          <li><Icon name="check" /><span><strong>Smaller copy.</strong> Smaller copies are added to your library and your originals are not changed.</span></li>
-          <li><Icon name="check" /><span><strong>Replace original.</strong> Smaller photo replacements are saved first, and you decide whether the originals go.</span></li>
+          <li><Icon name="check" /><span><strong>Smaller copy.</strong> Smaller copies are made and your originals are not changed.</span></li>
+          <li><Icon name="check" /><span><strong>Replace original (iPhone only).</strong> Smaller photo replacements are saved first, and you decide whether the originals go.</span></li>
           <li><Icon name="check" /><span><strong>Videos stay safe.</strong> Smart Gallery only makes smaller copies of videos.</span></li>
-          <li><Icon name="check" /><span><strong>Stay in control.</strong> Originals are removed only after review, confirmation and Apple’s own prompt.</span></li>
+          <li><Icon name="check" /><span><strong>Stay in control.</strong> On iPhone, originals are removed only after review, confirmation and Apple’s own prompt.</span></li>
         </ul>
-        <p>A Live Photo can be copied as a still picture, and Litenly does not delete its original. Bursts are left out.</p>
+        <p>On iPhone, a Live Photo can be copied as a still picture and its original is not deleted. Bursts are left out.</p>
         <p><a href={withBase('/support/#smart-gallery-guide')}>Read the Smart Gallery guide</a></p>
       </div>
     </Container>
   </section>
 
-  {site.paywall && <Pricing />}
+  <section class="section alt" id="platforms">
+    <Container>
+      <div class="section-head">
+        <span class="eyebrow">Platforms</span>
+        <h2>On iPhone and on HarmonyOS</h2>
+        <p>One app, built natively for each. These are the differences.</p>
+      </div>
+      <div class="benefits">
+        <div data-os="ios">
+          <h3>iPhone</h3>
+          <p>iOS 17 or later. Smaller copies, or replace a library photo or video after you confirm. Limited usage data that you can switch off, and in-app Help &amp; Support.</p>
+        </div>
+        <div data-os="harmony">
+          <h3>HarmonyOS</h3>
+          <p>Phones and tablets. Every feature is free, originals are never changed or deleted, and there is no analytics. Not yet published in AppGallery.</p>
+        </div>
+      </div>
+    </Container>
+  </section>
 
   <section class="section" id="why">
     <Container>
@@ -199,12 +228,13 @@ const jsonLd = {
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; list-style: none; margin: 0; padding: 0; }
   .steps li { display: flex; flex-direction: column; align-items: center; text-align: center; }
   .steps p { color: var(--ink-soft); max-width: 32ch; flex: 1; }
-  .steps li :global(.phone) { max-width: 260px; margin-top: 1rem; }
+  .steps li :global(.shots) { margin-top: 1rem; }
+  .steps li :global(figure) { max-width: 260px; }
   .num { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--brand); color: #fff; font-weight: 800; margin-bottom: 1rem; }
   section :global(.showcase) { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 4rem; align-items: center; }
   .after { max-width: 640px; margin: 3.5rem auto 0; }
   .scan { display: grid; grid-template-columns: 1fr minmax(0, 300px) 1fr; grid-template-areas: 'left phone right'; gap: 2.5rem; align-items: center; }
-  .scan > :global(.phone) { grid-area: phone; }
+  .scan > :global(.middle) { grid-area: phone; }
   .callouts { list-style: none; margin: 0; padding: 0; display: grid; gap: 3.5rem; }
   .callouts.left { grid-area: left; }
   .callouts.right { grid-area: right; }
@@ -228,6 +258,11 @@ const jsonLd = {
   .shot { display: flex; justify-content: center; padding: 3rem 1.5rem; border-radius: var(--radius-l); background: var(--brand); }
   .pair { gap: 1rem; align-items: center; padding-inline: 1rem; }
   .pair :global(.phone) { flex: 1; min-width: 0; }
+  .media { display: grid; gap: 1rem; }
+  figcaption { margin-top: 0.6rem; text-align: center; font-size: 0.85rem; font-weight: 700; color: #fff; }
+  :global(html[data-platform='harmony']) figcaption { display: none; }
+  @media (min-width: 921px) { :global(html:not([data-platform='ios'], [data-platform='harmony'])) .scan { grid-template-columns: 1fr minmax(0, 380px) 1fr; gap: 1.5rem; } }
+  figure { margin: 0; width: 100%; max-width: 260px; }
   .benefits { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem 4rem; }
   .benefits > div { border-top: 2px solid var(--line); padding-top: 1.5rem; }
   .benefits :global(svg) { color: var(--accent); margin-bottom: 0.75rem; }

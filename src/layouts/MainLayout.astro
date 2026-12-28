@@ -33,6 +33,34 @@ const ogImage = Astro.site ? new URL(withBase('/og.png'), Astro.site).href : und
     <meta name="theme-color" content="#4a25bd" />
     <meta name="apple-itunes-app" content={`app-id=${site.appStoreId}`} />
     <script is:inline>
+      // Picks the platform before the first paint: ?platform= link, then the visitor's saved choice, then the device.
+      (() => {
+        const known = (v) => (v === 'ios' || v === 'harmony' || v === 'all' ? v : null);
+        const detect = () => {
+          const ua = navigator.userAgent || '';
+          // Only the native HarmonyOS system can run that app; Android-based Huawei phones are left undecided.
+          if (/OpenHarmony/i.test(ua) && !/Android/i.test(ua)) return 'harmony';
+          if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return 'ios';
+          return 'all';
+        };
+        let saved = null;
+        try { saved = known(localStorage.getItem('platform')); } catch {}
+        const root = document.documentElement;
+        const sync = () => document.querySelectorAll('[data-set-platform]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setPlatform === root.dataset.platform)));
+        root.dataset.platform = known(new URLSearchParams(location.search).get('platform')) || saved || detect();
+        document.addEventListener('DOMContentLoaded', sync);
+        document.addEventListener('click', (e) => {
+          const chosen = known(e.target.closest?.('[data-set-platform]')?.dataset.setPlatform);
+          if (!chosen) return;
+          root.dataset.platform = chosen;
+          try { localStorage.setItem('platform', chosen); } catch {}
+          const url = new URL(location.href);
+          if (url.searchParams.has('platform')) { url.searchParams.set('platform', chosen); history.replaceState(null, '', url); }
+          sync();
+        });
+      })();
+    </script>
+    <script is:inline>
       // Follows the device setting unless the visitor chose light or dark with the header button.
       (() => {
         const media = matchMedia('(prefers-color-scheme: dark)');
