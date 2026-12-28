@@ -10,7 +10,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
   <image href="data:image/png;base64,${mark}" x="96" y="170" width="200" height="200"/>
   <text x="350" y="262" font-family="Helvetica Neue, Arial, sans-serif" font-size="96" font-weight="800" fill="#ffffff">Litenly</text>
   <text x="352" y="330" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" fill="#e6e2f7">Photo, video and PDF compressor</text>
-  <text x="352" y="382" font-family="Helvetica Neue, Arial, sans-serif" font-size="32" fill="#f2b391">Set the size in KB or MB. iPhone and HarmonyOS.</text>
+  <text x="352" y="382" font-family="Helvetica Neue, Arial, sans-serif" font-size="32" fill="#f2b391">Set the size in KB or MB. On your iPhone.</text>
 </svg>`;
 await sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toFile('public/og.png');
 console.log('public/og.png written');
