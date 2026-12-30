@@ -8,6 +8,13 @@ interface Props { lang?: Lang }
 const { lang = 'en' } = Astro.props;
 const t = ui(lang);
 const year = new Date().getFullYear();
+/** Lixul's home page and the sister apps' sites: product names, so not translated. */
+const family = [
+  { name: 'Lixul', url: 'https://lixul.com/' },
+  { name: 'Passport Photo Fit', url: 'https://passportphotofit.lixul.com/' },
+  { name: 'PaperTidy', url: 'https://papertidy.lixul.com/' },
+  { name: 'Witlet', url: 'https://witlet.lixul.com/' },
+];
 const navLinks = [
   { href: withBase(landingPath(lang)), label: t.nav.home },
   { href: withBase(directoryPath(lang)), label: t.nav.guides },
@@ -31,6 +38,10 @@ const navLinks = [
     <nav class="langs" aria-label={t.footer.languages}>
       {langs.map((other) => <a href={withBase(directoryPath(other))} lang={other} aria-current={other === lang ? 'true' : undefined}>{langNames[other]}</a>)}
     </nav>
+    <nav class="langs family" aria-label="More apps from Lixul">
+      <span class="family-label">More from Lixul</span>
+      {family.map((app) => <a href={app.url}>{app.name}</a>)}
+    </nav>
     <p class="legal">© {year} {site.name}. Apple and iPhone are trademarks of Apple Inc. HarmonyOS is a trademark of Huawei.</p>
   </Container>
 </footer>
@@ -44,5 +55,6 @@ const navLinks = [
   .langs { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; padding-block: 1rem; border-bottom: 1px solid rgb(255 255 255 / 0.12); }
   .langs a { font-size: 0.9rem; font-weight: 500; padding: 0.35rem 0; }
   .langs a[aria-current] { color: var(--leaf); }
+  .family-label { font-size: 0.9rem; color: #9c96b8; padding: 0.35rem 0; }
   .legal { margin: 1.5rem 0 0; font-size: 0.85rem; color: #9c96b8; }
 </style>
