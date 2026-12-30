@@ -3,17 +3,23 @@ import { langs, type Lang } from '../guides/i18n';
 import { alternates, directoryPath, guideIds, guidePath, landingPath } from '../guides/guides';
 import { withBase } from '../data/site';
 
+/**
+ * Date the page text last changed, sent as <lastmod>. Search engines ignore lastmod once it proves
+ * wrong, so change it only when guide or landing text changes, not on every build.
+ */
+const lastmod = '2026-12-28';
+
 /** One <url> per language of a page, each listing every language as an alternate. */
 function localized(pathFor: (lang: Lang) => string, site: URL) {
   const links = alternates((lang) => withBase(pathFor(lang)), site)
     .map((item) => `<xhtml:link rel="alternate" hreflang="${item.hreflang}" href="${item.href}"/>`)
     .join('');
-  return langs.map((lang) => `<url><loc>${new URL(withBase(pathFor(lang)), site).href}</loc>${links}</url>`).join('\n');
+  return langs.map((lang) => `<url><loc>${new URL(withBase(pathFor(lang)), site).href}</loc><lastmod>${lastmod}</lastmod>${links}</url>`).join('\n');
 }
 
 export const GET: APIRoute = ({ site }) => {
   const base = site!;
-  const plain = ['/support/', '/privacy-policy/'].map((path) => `<url><loc>${new URL(withBase(path), base).href}</loc></url>`);
+  const plain = ['/support/', '/privacy-policy/'].map((path) => `<url><loc>${new URL(withBase(path), base).href}</loc><lastmod>${lastmod}</lastmod></url>`);
   const pages = [
     localized(landingPath, base),
     localized(directoryPath, base),
