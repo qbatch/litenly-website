@@ -5,6 +5,7 @@ import Footer from '../components/Footer.astro';
 import { site, withBase } from '../data/site';
 import { ogLocale, type Lang } from '../guides/i18n';
 import { ui } from '../guides/guides';
+import type { PlatformId } from '../data/platforms';
 
 interface Props {
   title: string;
@@ -16,22 +17,25 @@ interface Props {
   alternates?: { hreflang: string; href: string }[];
   /** Structured data, one or more schema.org objects. */
   jsonLd?: Record<string, unknown>[];
+  /** Set on a page for one platform: its links stay on that platform and nothing is auto-detected. */
+  os?: PlatformId;
 }
-const { title, description, noindex = false, lang = 'en', alternates = [], jsonLd = [] } = Astro.props;
+const { title, description, noindex = false, lang = 'en', alternates = [], jsonLd = [], os } = Astro.props;
 const skip = ui(lang).skip;
 const canonical = Astro.site && !noindex ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 // Social crawlers need absolute image URLs, so these tags are emitted only when the domain is known.
-const ogImage = Astro.site ? new URL(withBase('/og.png'), Astro.site).href : undefined;
+const ogImage = Astro.site ? new URL(withBase(os === 'ios' ? '/og-ios.png' : os === 'harmony' ? '/og-harmonyos.png' : '/og.png'), Astro.site).href : undefined;
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} data-platform={os}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#4a25bd" />
-    <meta name="apple-itunes-app" content={`app-id=${site.appStoreId}`} />
+    {os !== 'harmony' && <meta name="apple-itunes-app" content={`app-id=${site.appStoreId}`} />}
+    {!os && (
     <script is:inline>
       // Picks the platform before the first paint: ?platform= link, then the visitor's saved choice, then the device.
       (() => {
@@ -60,6 +64,7 @@ const ogImage = Astro.site ? new URL(withBase('/og.png'), Astro.site).href : und
         });
       })();
     </script>
+    )}
     <script is:inline>
       // Follows the device setting unless the visitor chose light or dark with the header button.
       (() => {
@@ -85,7 +90,7 @@ const ogImage = Astro.site ? new URL(withBase('/og.png'), Astro.site).href : und
     {canonical && <link rel="canonical" href={canonical} />}
     {!noindex && alternates.map((item) => <link rel="alternate" hreflang={item.hreflang} href={item.href} />)}
     <link rel="icon" type="image/png" href={withBase('/favicon.png')} />
-    <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />
+    {os !== 'harmony' && <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />}
     <meta property="og:type" content="website" />
     <meta property="og:locale" content={ogLocale[lang]} />
     <meta property="og:site_name" content={site.fullName} />
@@ -99,8 +104,8 @@ const ogImage = Astro.site ? new URL(withBase('/og.png'), Astro.site).href : und
   </head>
   <body>
     <a class="skip-link" href="#main">{skip}</a>
-    <Navbar lang={lang} />
+    <Navbar lang={lang} os={os} />
     <main id="main"><slot /></main>
-    <Footer lang={lang} />
+    <Footer lang={lang} os={os} />
   </body>
 </html>

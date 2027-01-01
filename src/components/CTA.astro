@@ -5,6 +5,9 @@ import Button from './Button.astro';
 import StoreButtons from './StoreButtons.astro';
 import mark from '../assets/litenly-mark.png';
 import { withBase } from '../data/site';
+import { pagePaths, type PlatformId } from '../data/platforms';
+interface Props { os?: PlatformId }
+const { os } = Astro.props;
 ---
 <section class="section">
   <Container>
@@ -13,8 +16,8 @@ import { withBase } from '../data/site';
       <h2>Make room without guessing</h2>
       <p>See the new size before you decide what to keep.</p>
       <div class="actions">
-        <StoreButtons />
-        <Button href={withBase('/privacy-policy/')} variant="ghost-light">How your data is handled</Button>
+        <StoreButtons os={os} />
+        <Button href={withBase(pagePaths(os).privacy)} variant="ghost-light">How your data is handled</Button>
       </div>
     </div>
   </Container>

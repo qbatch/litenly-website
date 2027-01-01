@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { langs, type Lang } from '../guides/i18n';
 import { alternates, directoryPath, guideIds, guidePath, landingPath } from '../guides/guides';
 import { withBase } from '../data/site';
+import { pagePaths, platforms } from '../data/platforms';
 
 /**
  * Date the page text last changed, sent as <lastmod>. Search engines ignore lastmod once it proves
@@ -19,7 +20,8 @@ function localized(pathFor: (lang: Lang) => string, site: URL) {
 
 export const GET: APIRoute = ({ site }) => {
   const base = site!;
-  const plain = ['/support/', '/privacy-policy/'].map((path) => `<url><loc>${new URL(withBase(path), base).href}</loc><lastmod>${lastmod}</lastmod></url>`);
+  const platformPaths = platforms.flatMap((p) => Object.values(pagePaths(p.id)).filter((path) => path !== undefined));
+  const plain = ['/support/', '/privacy-policy/', ...platformPaths].map((path) => `<url><loc>${new URL(withBase(path), base).href}</loc><lastmod>${lastmod}</lastmod></url>`);
   const pages = [
     localized(landingPath, base),
     localized(directoryPath, base),
