@@ -29,12 +29,12 @@
    "ctaText": "Fotos komprimieren mit Größenlimit in KB oder MB. Deine Dateien werden nicht hochgeladen.",
    "platformTitle": "Unter HarmonyOS",
    "platform": {
-    "all": "Die Schritte oben zeigen die iPhone-App. Die meisten Bezeichnungen sind unter HarmonyOS gleich. Dort werden Originale nie geändert oder gelöscht. Die HarmonyOS-Version ist noch nicht in der AppGallery veröffentlicht.",
+    "all": "Die Schritte oben zeigen die iPhone-App. Die meisten Bezeichnungen sind unter HarmonyOS gleich. Auch dort wird ein Original nur gelöscht, wenn du es verlangst und bestätigst. Die HarmonyOS-Version ist noch nicht in der AppGallery veröffentlicht.",
     "size": "Speichere das Ergebnis in deinen Fotos oder Dateien, oder teile es.",
-    "photo": "Das Original kann nicht ersetzt werden. HEIC wird nur angeboten, wenn das Gerät es schreiben kann. In den Schritten genannte iOS-Einstellungen und -Apps gelten nicht.",
-    "video": "Das Original kann nicht ersetzt werden: Das kleinere Video ist immer eine neue Kopie.",
+    "photo": "HEIC wird nur angeboten, wenn das Gerät es schreiben kann. In den Schritten genannte iOS-Einstellungen und -Apps gelten nicht.",
+    "video": "Das kleinere Video ist immer eine neue Kopie.",
     "pdf": "Aus PDF-Seiten erzeugte Bilder sind JPEG oder PNG und werden zusammen in einem ZIP-Paket gespeichert.",
-    "storage": "Smart Gallery erstellt nur kleinere Kopien. Originale werden weder ersetzt noch gelöscht; Speicher wird erst frei, wenn du sie selbst entfernst."
+    "storage": "Smart Gallery erstellt kleinere Kopien. Ein Original wird nur gelöscht, wenn du es auswählst und bestätigst; erst dann wird Speicher frei."
    }
   },
   "directory": {
@@ -185,7 +185,7 @@
     },
     {
      "q": "Behält Litenly mein Originalfoto?",
-     "a": "Ja, außer du wählst „Original ersetzen“ und bestätigst die Abfrage von Apple. Standardmäßig wird das kleinere Foto als eigene Kopie gesichert."
+     "a": "Nein. Das kleinere Foto wird als eigene Kopie gespeichert. Ein Original wird nur gelöscht, wenn du es auswählst und Apples Abfrage bestätigst."
     }
    ]
   },
@@ -289,7 +289,7 @@
    "tips": [
     "Ein detailreiches Motiv (Blätter, Menschenmengen, Kies) braucht mehr Bytes als ein Gesicht vor einer glatten Wand; rechne damit, dass es weniger Pixel bekommt.",
     "Prüfe den Vergleichsregler auf dem Bildschirm „Ergebnis“, bevor du das Foto verschickst.",
-    "„Metadaten entfernen“ ist voreingestellt, daher fehlen dem kleineren Foto Standort und Kameradaten."
+    "„Metadaten behalten“ ist standardmäßig an. Schalte es aus, um Standort und Kameradaten aus dem kleineren Foto zu entfernen."
    ],
    "limits": [
     "Litenly fügt nie Bytes hinzu, um eine Mindestgröße zu erreichen. Verlangt ein Formular auch eine Mindestgröße, wähle ein größeres Limit.",
@@ -368,7 +368,7 @@
     },
     {
      "q": "Verändert Litenly das Originalfoto?",
-     "a": "Nein. Das kleinere Foto ist eine eigene Kopie, außer du wählst „Original ersetzen“ und bestätigst die Abfrage von Apple."
+     "a": "Nein. Das kleinere Foto ist eine eigene Kopie. Ein Original wird nur gelöscht, wenn du es auswählst und Apples Abfrage bestätigst."
     }
    ]
   },
@@ -429,7 +429,7 @@
     },
     {
      "q": "Kann ich Datum und Standort des Fotos behalten?",
-     "a": "Standardmäßig werden Metadaten einschließlich Standort entfernt. Du kannst sie auch behalten."
+     "a": "Ja. Metadaten einschließlich Datum und Standort bleiben standardmäßig erhalten. Du kannst sie vor dem Komprimieren entfernen."
     }
    ]
   },
@@ -498,9 +498,9 @@
    "slug": "foto-komprimieren-iphone",
    "name": "Foto am iPhone komprimieren",
    "title": "Foto am iPhone komprimieren (gratis, ohne Upload) | Litenly",
-   "description": "Jedes iPhone-Foto verkleinern: Größenlimit in KB oder MB festlegen, neue Größe prüfen, Original behalten oder ersetzen. Gratis, auf dem Gerät.",
+   "description": "Verkleinere jedes iPhone-Foto: Größenlimit in KB oder MB setzen, neue Größe prüfen und eine kleinere Kopie speichern. Kostenlos und auf dem Gerät.",
    "h1": "So komprimierst du ein Foto am iPhone",
-   "intro": "Foto am iPhone komprimieren geht in der Fotos-App nicht: Dort gibt es keine Einstellung, um ein einzelnes Foto kleiner zu machen. Litenly erledigt das auf einem Bildschirm: Größenlimit wählen, neue Größe sehen, dann eine kleinere Kopie sichern oder das Original ersetzen.",
+   "intro": "Die Fotos-App hat keine Einstellung, um ein Foto zu verkleinern. Litenly macht das auf einem Bildschirm: Limit wählen, neue Größe sehen, kleinere Kopie speichern.",
    "facts": [
     [
      "Fotos, die es öffnet",
@@ -527,13 +527,13 @@
     "Öffne Litenly, tippe auf „Bild komprimieren“ und wähle ein Foto.",
     "Behalte auf „Verkleinern“ die Größe „Empfohlen“ oder wähle unter „Größenlimit“ eine andere.",
     "Ändere bei Bedarf „Qualität“, „Abmessungen“ oder „Format“. „Neue Größe“ aktualisiert sich dabei.",
-    "Wähle „Kleinere Kopie“, um das Original zu behalten, oder „Original ersetzen“, um es auszutauschen.",
+    "Prüfe „Metadaten behalten“: An behält Standort, Datum und Kameradaten, Aus entfernt sie.",
     "Tippe auf „Bild komprimieren →“. Ein Foto aus der Mediathek wird in Fotos gesichert; du kannst es auch in Dateien sichern oder teilen."
    ],
    "tips": [
     "Das Ergebnis ist nie größer als das Original.",
-    "„Original ersetzen“ entfernt das alte Foto erst nach der Abfrage von Apple, und es landet für etwa 30 Tage in „Zuletzt gelöscht“.",
-    "Litenly entfernt Standort und andere Metadaten standardmäßig."
+    "Dein Original bleibt. Löschst du es später, fragt Apple nach und es liegt etwa 30 Tage unter „Zuletzt gelöscht“.",
+    "Litenly behält Metadaten standardmäßig. Schalte „Metadaten behalten“ aus, um sie zu entfernen."
    ],
    "limits": [
     "Hier wird immer nur ein Foto komprimiert; für viele Fotos nimm Smart Gallery.",
@@ -547,7 +547,7 @@
     },
     {
      "q": "Löscht das Komprimieren das Original?",
-     "a": "Nein. Litenly sichert eine kleinere Kopie, außer du wählst „Original ersetzen“ und bestätigst die Abfrage von Apple."
+     "a": "Nein. Litenly speichert eine kleinere Kopie. Das Original wird nur gelöscht, wenn du das wählst und Apples Abfrage bestätigst."
     },
     {
      "q": "Ist das wirklich gratis?",
@@ -732,7 +732,7 @@
     },
     {
      "q": "Behält das JPG den Standort?",
-     "a": "Standardmäßig nicht: Litenly entfernt Metadaten einschließlich Standort. Du kannst sie auch behalten."
+     "a": "Standardmäßig ja: Litenly behält Metadaten samt Standort. Schalte „Metadaten behalten“ aus, um sie zu entfernen."
     }
    ]
   },
@@ -859,25 +859,25 @@
    "slug": "standort-aus-foto-entfernen",
    "name": "Standort aus einem Foto entfernen",
    "title": "Standortdaten aus iPhone-Foto entfernen | Litenly",
-   "description": "Foto ohne Standort und Kameradaten teilen: Litenly entfernt Metadaten standardmäßig, wenn es eine kleinere Kopie macht. Gratis und auf deinem iPhone.",
+   "description": "Foto ohne Standort teilen: Beim Verkleinern in Litenly „Metadaten behalten“ ausschalten oder nur den Standort entfernen. Kostenlos auf dem iPhone.",
    "h1": "So entfernst du Standortdaten aus einem Foto am iPhone",
-   "intro": "Standort aus Foto entfernen: Fotos speichern den Ort, an dem sie aufgenommen wurden. Wenn Litenly eine kleinere Kopie macht, entfernt es Standort und andere Metadaten standardmäßig, damit du die Kopie bedenkenlos teilen kannst.",
+   "intro": "Fotos enthalten den Aufnahmeort. Wenn Litenly eine kleinere Kopie erstellt, kannst du vor dem Teilen den Standort oder alle Metadaten entfernen.",
    "facts": [
     [
      "Standard",
-     "„Metadaten entfernen“, samt Standort"
+     "„Metadaten behalten“ ausschalten oder nur den Standort entfernen"
     ],
     [
-     "Metadaten behalten",
-     "Optional, mit dem Schalter „Standortdaten entfernen“"
+     "Standard",
+     "Metadaten bleiben erhalten"
     ],
     [
      "Original",
-     "Unverändert, außer du ersetzt es"
+     "Unverändert"
     ],
     [
      "Videos",
-     "Bei verkleinerten Videos wird der Standort entfernt"
+     "In kleineren Videos entfernbar"
     ],
     [
      "Kosten",
@@ -886,31 +886,31 @@
    ],
    "steps": [
     "Tippe auf „Bild komprimieren“ und wähle das Foto.",
-    "Lass unter „Datenschutz & Metadaten“ die Option „Metadaten entfernen“ eingeschaltet.",
+    "Schalte „Metadaten behalten“ aus oder tippe darauf und entferne nur den Standort.",
     "Setze ein beliebiges Größenlimit oder behalte das empfohlene.",
     "Tippe auf „Bild komprimieren →“ und teile oder sichere die Kopie."
    ],
    "tips": [
     "Auch iOS kann den Standort beim Teilen entfernen: Tippe oben im Teilen-Menü auf „Optionen“ und schalte „Standort“ aus.",
-    "Passt das Foto schon ins Limit und du wählst „Importierte Datei verwenden“, behält es seine Metadaten; komprimiere es stattdessen.",
+    "Passt das Foto bereits ins Limit, prüfe die gespeicherte Datei vor dem Teilen auf Standortdaten.",
     "Sicherst du eine kleinere Kopie zurück in deine Mediathek, behält der Eintrag in der Fotos-App Datum und Ort des Originals."
    ],
    "limits": [
-    "Metadaten lassen sich nicht Feld für Feld bearbeiten.",
+    "Metadaten werden nach Art behalten oder entfernt, nicht Feld für Feld.",
     "Die Metadaten des Originals bleiben unverändert."
    ],
    "faq": [
     {
      "q": "Zeigt ein komprimiertes Foto noch, wo es aufgenommen wurde?",
-     "a": "Standardmäßig nicht. Die Kopie von Litenly enthält keinen Standort, außer du behältst die Metadaten."
+     "a": "Standardmäßig nicht. Schalte „Metadaten behalten“ aus oder entferne den Standort, dann hat die Kopie keinen."
     },
     {
      "q": "Warum zeigt Fotos für meine gesicherte Kopie trotzdem einen Ort?",
-     "a": "Wird eine kleinere Kopie zurück in deine Mediathek gesichert, übernimmt Fotos Datum und Standort des Originals in seinen eigenen Eintrag. Dateien, die du über „Teilen“ oder Dateien aus Litenly weitergibst, haben standardmäßig keinen Standort."
+     "a": "Wird eine kleinere Kopie in der Mediathek gespeichert, erhält sie das Aufnahmedatum des Originals. Der Ort wird nur gesetzt, wenn du Metadaten behältst."
     },
     {
      "q": "Funktioniert das auch bei Videos?",
-     "a": "Ja, bei verkleinerten Videos von Litenly wird der Standort entfernt."
+     "a": "Ja, wenn du „Metadaten behalten“ ausschaltest oder beim Video den Standort entfernst."
     }
    ]
   },
@@ -920,7 +920,7 @@
    "title": "Video am iPhone komprimieren auf MB-Limit | Litenly",
    "description": "Verkleinere ein iPhone-Video: Größenlimit in MB wählen, Ton behalten oder entfernen, als MP4 speichern. Gratis.",
    "h1": "So komprimierst du ein Video am iPhone",
-   "intro": "Video am iPhone komprimieren schafft schnell Platz, denn Videos füllen den Speicher rasch. Litenly sichert ein kleineres MP4 unter der Größe, die du wählst, und behält das Original, außer du ersetzt es.",
+   "intro": "Videos füllen ein iPhone schnell. Litenly speichert eine kleinere MP4 unter deiner Wunschgröße und behält dein Original.",
    "facts": [
     [
      "Videos, die es öffnet",
@@ -947,13 +947,13 @@
     "Öffne Litenly, tippe auf „Video komprimieren“ und wähle ein Video.",
     "Wähle ein Größenlimit oder behalte das empfohlene.",
     "Lass „Ton behalten“ eingeschaltet oder schalte es für ein stummes Video aus.",
-    "Wähle „Kleinere Kopie“ oder „Original ersetzen“.",
+    "Prüfe „Metadaten behalten“: Ausschalten entfernt Standort und weitere Angaben.",
     "Tippe auf „Video komprimieren →“ und sichere oder teile das MP4."
    ],
    "tips": [
     "Zeigt Litenly „Größe zu klein“, tippe auf „Auf … verkleinern“, um die Auflösung zu senken.",
     "HEVC ergibt die kleinsten Dateien; wähle H.264 für ältere Geräte, die HEVC nicht abspielen.",
-    "Beim kleineren Video wird der Standort entfernt."
+    "Der Standort bleibt, solange du ihn nicht entfernst."
    ],
    "limits": [
     "Es kürzt oder schneidet keine Videos.",
@@ -967,7 +967,7 @@
     },
     {
      "q": "Wird das Originalvideo gelöscht?",
-     "a": "Nur wenn du „Original ersetzen“ wählst und die Abfrage von Apple bestätigst. Es landet dann in „Zuletzt gelöscht“."
+     "a": "Nein, nicht durch das Komprimieren. Ein Original wird nur gelöscht, wenn du es auswählst und Apples Abfrage bestätigst. Dann liegt es unter „Zuletzt gelöscht“."
     },
     {
      "q": "In welchem Format ist das Ergebnis?",
@@ -1078,7 +1078,7 @@
    "limits": [
     "Es öffnet keine passwortgeschützten PDFs und keine PDFs mit mehr als 300 Seiten.",
     "Es fügt keine PDFs zusammen und teilt keine auf.",
-    "Komprimierte PDFs verlieren Barrierefreiheits-Tags und Dokument-Metadaten."
+    "Eine in Seitenbilder umgewandelte PDF verliert auswählbaren Text und Barrierefreiheits-Tags. Ohne „Metadaten behalten“ werden Dokumentinformationen entfernt."
    ],
    "faq": [
     {

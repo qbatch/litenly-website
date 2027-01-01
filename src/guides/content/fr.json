@@ -29,12 +29,12 @@
    "ctaText": "Compression de photos avec une limite en Ko ou Mo. Vos fichiers ne sont pas envoyés.",
    "platformTitle": "Sur HarmonyOS",
    "platform": {
-    "all": "Les étapes ci-dessus montrent l’app iPhone. La plupart des noms sont identiques sur HarmonyOS, où les originaux ne sont jamais modifiés ni supprimés. La version HarmonyOS n’est pas encore publiée sur AppGallery.",
+    "all": "Les étapes montrent l'app iPhone. La plupart des noms sont identiques sur HarmonyOS. Là aussi, un original n'est supprimé que si vous le demandez et confirmez. La version HarmonyOS n'est pas encore publiée sur AppGallery.",
     "size": "Enregistrez le résultat dans vos photos ou fichiers, ou partagez-le.",
-    "photo": "Le remplacement de l’original n’existe pas. Le HEIC n’est proposé que si l’appareil peut l’écrire. Les réglages et apps iOS cités dans les étapes ne s’appliquent pas.",
-    "video": "Le remplacement de l’original n’existe pas : la vidéo réduite est toujours une nouvelle copie.",
+    "photo": "Le format HEIC n'est proposé que si l'appareil peut le produire. Les réglages et apps iOS cités dans les étapes ne s'appliquent pas.",
+    "video": "La vidéo réduite est toujours une nouvelle copie.",
     "pdf": "Les pages PDF converties en images sont en JPEG ou PNG, réunies dans une archive ZIP.",
-    "storage": "Smart Gallery crée seulement des copies réduites. Aucun original n’est remplacé ni supprimé : l’espace se libère quand vous les supprimez vous-même."
+    "storage": "Smart Gallery crée des copies plus légères. Un original n'est supprimé que si vous le choisissez et confirmez ; l'espace n'est libéré qu'ensuite."
    }
   },
   "directory": {
@@ -185,7 +185,7 @@
     },
     {
      "q": "Litenly garde-t-il ma photo d’origine ?",
-     "a": "Oui, sauf si vous choisissez « Remplacer l’original » et acceptez la demande d’Apple. Par défaut, la photo réduite est enregistrée comme une copie à part."
+     "a": "Non. La photo réduite est enregistrée comme copie séparée. Un original n'est supprimé que si vous le choisissez et validez la demande d'Apple."
     }
    ]
   },
@@ -289,7 +289,7 @@
    "tips": [
     "Une scène détaillée (feuillage, foule, gravier) demande plus d’octets qu’un visage devant un mur uni : attendez-vous à moins de pixels au final.",
     "Regardez le curseur de comparaison de l’écran « Résultat » avant d’envoyer la photo.",
-    "« Supprimer les métadonnées » est activé par défaut : la localisation et les infos de l’appareil photo sont retirées de la photo réduite."
+    "« Conserver les métadonnées » est activé par défaut. Désactivez-le pour retirer le lieu et les données de l'appareil photo."
    ],
    "limits": [
     "Litenly n’ajoute jamais d’octets pour atteindre une taille minimale. Si un formulaire exige aussi un minimum, choisissez une limite plus élevée.",
@@ -368,7 +368,7 @@
     },
     {
      "q": "Litenly modifie-t-il la photo d’origine ?",
-     "a": "Non. La photo réduite est une copie à part, sauf si vous choisissez « Remplacer l’original » et acceptez la demande d’Apple."
+     "a": "Non. La photo réduite est une copie séparée. Un original n'est supprimé que si vous le choisissez et validez la demande d'Apple."
     }
    ]
   },
@@ -429,7 +429,7 @@
     },
     {
      "q": "Puis-je garder la date et le lieu de la photo ?",
-     "a": "Par défaut, les métadonnées, localisation comprise, sont supprimées. Vous pouvez choisir de les conserver."
+     "a": "Oui. Les métadonnées, dont la date et le lieu, sont conservées par défaut. Vous pouvez les retirer avant de compresser."
     }
    ]
   },
@@ -498,9 +498,9 @@
    "slug": "compresser-photo-iphone",
    "name": "Compresser une photo sur iPhone",
    "title": "Compresser une photo sur iPhone gratuitement | Litenly",
-   "description": "Réduisez le poids de n’importe quelle photo d’iPhone : taille maximale en Ko ou Mo, nouvelle taille affichée, original gardé ou remplacé. Gratuit.",
+   "description": "Réduisez toute photo d'iPhone : fixez une limite en Ko ou Mo, vérifiez la nouvelle taille et enregistrez une copie plus légère. Gratuit, sur l'appareil.",
    "h1": "Comment compresser une photo sur iPhone",
-   "intro": "Pour compresser une photo sur iPhone, l’app Photos n’a aucun réglage qui réduit une seule photo. Litenly le fait en un écran : choisissez une taille maximale, voyez la nouvelle taille, puis enregistrez une copie réduite ou remplacez l’original.",
+   "intro": "L'app Photos ne permet pas de réduire une photo. Litenly le fait sur un seul écran : choisissez une limite, voyez la taille, enregistrez une copie plus légère.",
    "facts": [
     [
      "Photos acceptées",
@@ -527,13 +527,13 @@
     "Ouvrez Litenly, touchez « Compresser l’image » et sélectionnez une photo.",
     "Sur l’écran « Réduire », gardez la taille « Recommandé » ou choisissez-en une autre sous « Taille maximale ».",
     "Si vous le souhaitez, modifiez « Qualité », « Dimensions » ou « Format ». « Nouvelle taille » se met à jour au fur et à mesure.",
-    "Choisissez « Copie réduite » pour garder l’original, ou « Remplacer l’original » pour le remplacer.",
+    "Vérifiez « Conserver les métadonnées » : activé, le lieu, la date et l'appareil sont gardés ; désactivé, ils sont retirés.",
     "Touchez « Compresser l’image → ». Une photo de la photothèque est enregistrée dans Photos ; vous pouvez aussi l’enregistrer dans Fichiers ou la partager."
    ],
    "tips": [
     "Le résultat n’est jamais plus lourd que l’original.",
-    "« Remplacer l’original » ne retire l’ancienne photo qu’après la demande d’Apple, et elle reste environ 30 jours dans « Supprimés récemment ».",
-    "Litenly supprime par défaut la localisation et les autres métadonnées."
+    "Votre original reste. Si vous le supprimez ensuite, Apple demande confirmation et il passe environ 30 jours dans Supprimés récemment.",
+    "Litenly conserve les métadonnées par défaut. Désactivez « Conserver les métadonnées » pour les retirer."
    ],
    "limits": [
     "Ici, l’app compresse une photo à la fois ; pour de nombreuses photos, utilisez Smart Gallery.",
@@ -547,7 +547,7 @@
     },
     {
      "q": "Compresser une photo supprime-t-il l’original ?",
-     "a": "Non. Litenly enregistre une copie réduite, sauf si vous choisissez « Remplacer l’original » et acceptez la demande d’Apple."
+     "a": "Non. Litenly enregistre une copie plus légère. L'original n'est supprimé que si vous le choisissez et validez la demande d'Apple."
     },
     {
      "q": "Est-ce vraiment gratuit ?",
@@ -732,7 +732,7 @@
     },
     {
      "q": "Le JPG garde-t-il la localisation ?",
-     "a": "Par défaut, non : Litenly supprime les métadonnées, localisation comprise. Vous pouvez choisir de les conserver."
+     "a": "Par défaut oui : Litenly conserve les métadonnées, lieu compris. Désactivez « Conserver les métadonnées » pour les retirer."
     }
    ]
   },
@@ -859,25 +859,25 @@
    "slug": "supprimer-localisation-photo",
    "name": "Supprimer la localisation d’une photo",
    "title": "Supprimer la localisation d’une photo d’iPhone | Litenly",
-   "description": "Partagez une photo sans son lieu ni les infos de l’appareil : Litenly supprime les métadonnées par défaut en créant une copie réduite. Gratuit.",
+   "description": "Partagez une photo sans son lieu : désactivez « Conserver les métadonnées » ou retirez seulement le lieu quand Litenly crée la copie. Gratuit sur iPhone.",
    "h1": "Comment supprimer la localisation d’une photo sur iPhone",
-   "intro": "Pour supprimer la localisation d’une photo : chaque photo garde le lieu où elle a été prise. Quand Litenly crée une copie réduite, il supprime par défaut la localisation et les autres métadonnées, pour que vous puissiez partager la copie sans risque.",
+   "intro": "Les photos enregistrent le lieu de prise de vue. En créant une copie plus légère, Litenly permet de retirer le lieu, ou toutes les métadonnées, avant le partage.",
    "facts": [
     [
      "Par défaut",
-     "« Supprimer les métadonnées », localisation comprise"
+     "Désactivez « Conserver les métadonnées » ou retirez seulement le lieu"
     ],
     [
-     "Garder les métadonnées",
-     "En option, avec un interrupteur « Supprimer la localisation »"
+     "Par défaut",
+     "Les métadonnées sont conservées"
     ],
     [
      "Original",
-     "Inchangé, sauf si vous le remplacez"
+     "Inchangé"
     ],
     [
      "Vidéos",
-     "La localisation est retirée des vidéos réduites"
+     "Peut être retiré des vidéos réduites"
     ],
     [
      "Coût",
@@ -886,31 +886,31 @@
    ],
    "steps": [
     "Touchez « Compresser l’image » et sélectionnez la photo.",
-    "Sous « Confidentialité et métadonnées », laissez « Supprimer les métadonnées » activé.",
+    "Désactivez « Conserver les métadonnées », ou touchez-le et retirez seulement le lieu.",
     "Fixez une taille maximale, ou gardez celle recommandée.",
     "Touchez « Compresser l’image → » et partagez ou enregistrez la copie."
    ],
    "tips": [
     "iOS peut aussi retirer la localisation au partage : touchez « Options » en haut de la feuille de partage et désactivez « Localisation ».",
-    "Si la photo tient déjà dans la limite et que vous choisissez « Utiliser le fichier importé », elle garde ses métadonnées ; compressez-la plutôt.",
+    "Si la photo respecte déjà la limite, vérifiez le lieu dans le fichier enregistré avant de le partager.",
     "Une copie réduite enregistrée dans votre photothèque garde la date et le lieu de l’original dans la fiche de l’app Photos."
    ],
    "limits": [
-    "L’app ne modifie pas les métadonnées champ par champ.",
+    "Les métadonnées se gardent ou se retirent par type, pas champ par champ.",
     "Elle ne change pas les métadonnées de l’original."
    ],
    "faq": [
     {
      "q": "Une photo compressée montre-t-elle encore où elle a été prise ?",
-     "a": "Pas par défaut. La copie créée par Litenly ne contient pas de localisation, sauf si vous conservez les métadonnées."
+     "a": "Pas par défaut. Désactivez « Conserver les métadonnées » ou retirez le lieu, et la copie n'en aura pas."
     },
     {
      "q": "Pourquoi Photos affiche-t-il encore un lieu pour ma copie enregistrée ?",
-     "a": "Quand une copie réduite est enregistrée dans votre photothèque, Photos garde la date et le lieu de l’original dans sa propre fiche. Les fichiers partagés via « Partager » ou Fichiers depuis Litenly n’ont pas de localisation par défaut."
+     "a": "Une copie enregistrée dans la photothèque reprend la date de prise de vue. Le lieu n'est ajouté que si vous conservez les métadonnées."
     },
     {
      "q": "Cela fonctionne-t-il pour les vidéos ?",
-     "a": "Oui, les vidéos réduites par Litenly n’ont plus de localisation."
+     "a": "Oui, si vous désactivez « Conserver les métadonnées » ou retirez le lieu de la vidéo."
     }
    ]
   },
@@ -920,7 +920,7 @@
    "title": "Compresser une vidéo sur iPhone à une taille en Mo | Litenly",
    "description": "Allégez une vidéo iPhone : choisissez une limite en Mo, gardez ou retirez le son, enregistrez en MP4. Gratuit.",
    "h1": "Comment compresser une vidéo sur iPhone",
-   "intro": "Compresser une vidéo sur iPhone libère vite de la place, car les vidéos remplissent le stockage. Litenly enregistre un MP4 plus léger sous la taille que vous choisissez, et garde l’original sauf si vous le remplacez.",
+   "intro": "Les vidéos remplissent vite un iPhone. Litenly enregistre un MP4 plus léger sous la taille choisie et garde votre original.",
    "facts": [
     [
      "Vidéos acceptées",
@@ -947,13 +947,13 @@
     "Ouvrez Litenly, touchez « Compresser la vidéo » et sélectionnez une vidéo.",
     "Choisissez une « Taille maximale » (l’app affiche « MB », soit Mo), ou gardez celle recommandée.",
     "Laissez « Garder le son » activé, ou désactivez-le pour une vidéo muette.",
-    "Choisissez « Copie réduite » ou « Remplacer l’original ».",
+    "Vérifiez « Conserver les métadonnées » : désactivez-le pour retirer le lieu et d'autres détails.",
     "Touchez « Compresser la vidéo → », puis enregistrez ou partagez le MP4."
    ],
    "tips": [
     "Si Litenly affiche « Taille trop petite », touchez « Redimensionner pour tenir dans » pour baisser la résolution.",
     "Le HEVC donne les fichiers les plus légers ; choisissez le H.264 pour les anciens appareils incapables de lire le HEVC.",
-    "La localisation est retirée de la vidéo réduite."
+    "Le lieu est conservé sauf si vous le retirez."
    ],
    "limits": [
     "L’app ne coupe pas et ne raccourcit pas les vidéos.",
@@ -967,7 +967,7 @@
     },
     {
      "q": "La vidéo d’origine sera-t-elle supprimée ?",
-     "a": "Seulement si vous choisissez « Remplacer l’original » et acceptez la demande d’Apple. Elle va alors dans « Supprimés récemment »."
+     "a": "Pas en compressant. Un original n'est supprimé que si vous le choisissez et validez la demande d'Apple. Il passe alors dans Supprimés récemment."
     },
     {
      "q": "Dans quel format est le résultat ?",
@@ -1078,7 +1078,7 @@
    "limits": [
     "L’app n’ouvre pas les PDF protégés par mot de passe ni ceux de plus de 300 pages.",
     "Elle ne fusionne pas et ne divise pas les PDF.",
-    "Les PDF compressés perdent leurs balises d’accessibilité et les métadonnées du document."
+    "Un PDF transformé en images de pages perd le texte sélectionnable et les balises d'accessibilité. Désactiver « Conserver les métadonnées » retire les informations du document."
    ],
    "faq": [
     {
