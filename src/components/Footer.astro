@@ -54,10 +54,12 @@ const trademarks = pick(
       {langs.map((other) => <a href={withBase(directoryPath(other))} lang={other} aria-current={other === lang ? 'true' : undefined}>{langNames[other]}</a>)}
     </nav>
     )}
+    {!os && (
     <nav class="langs family" aria-label="More apps from Lixul">
       <span class="family-label">More from Lixul</span>
       {family.map((app) => <a href={app.url}>{app.name}</a>)}
     </nav>
+    )}
     <p class="legal">© {year} {site.name}. {trademarks}</p>
   </Container>
 </footer>
