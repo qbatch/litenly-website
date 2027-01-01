@@ -29,12 +29,12 @@
    "ctaText": "Photo compression with a size limit in KB or MB. Your files are not uploaded.",
    "platformTitle": "On HarmonyOS",
    "platform": {
-    "all": "The steps above show the iPhone app. Most names are the same on HarmonyOS, where originals are never changed or deleted. The HarmonyOS version is not yet published in AppGallery.",
+    "all": "The steps above show the iPhone app. Most names are the same on HarmonyOS. There, too, an original is deleted only when you ask and confirm. The HarmonyOS version is not yet published in AppGallery.",
     "size": "Save the result to your photos or files, or share it.",
-    "photo": "There is no Replace original. HEIC output is offered only if the device can write it. Settings and apps named in the steps that belong to iOS do not apply.",
-    "video": "There is no Replace original: the smaller video is always a new copy.",
+    "photo": "HEIC output is offered only if the device can write it. Settings and apps named in the steps that belong to iOS do not apply.",
+    "video": "The smaller video is always a new copy.",
     "pdf": "PDF pages turned into images are JPEG or PNG, saved together in a ZIP package.",
-    "storage": "Smart Gallery only makes smaller copies. It does not replace or delete originals, so space is freed only when you remove them yourself."
+    "storage": "Smart Gallery makes smaller copies. An original is deleted only when you choose it and confirm, so space is freed only after that."
    }
   },
   "directory": {
@@ -185,7 +185,7 @@
     },
     {
      "q": "Does Litenly keep my original photo?",
-     "a": "Yes, unless you choose Replace original and approve Apple's prompt. By default the smaller photo is saved as a separate copy."
+     "a": "No. The smaller photo is saved as a separate copy. An original is deleted only if you choose it and approve Apple's prompt."
     }
    ]
   },
@@ -289,7 +289,7 @@
    "tips": [
     "A detailed scene (leaves, crowds, gravel) needs more bytes than a face on a plain wall; expect it to come out smaller in pixels.",
     "Check the Result screen's comparison slider before you send the photo.",
-    "Strip metadata is the default, so the location and camera details are removed from the smaller photo."
+    "Preserve metadata is on by default. Turn it off to remove location and camera details from the smaller photo."
    ],
    "limits": [
     "It never adds bytes to reach a minimum size. If a form also asks for at least a certain size, choose a larger limit.",
@@ -368,7 +368,7 @@
     },
     {
      "q": "Does Litenly change the original photo?",
-     "a": "No. The smaller photo is a separate copy unless you choose Replace original and approve Apple's prompt."
+     "a": "No. The smaller photo is a separate copy. An original is deleted only if you choose it and approve Apple's prompt."
     }
    ]
   },
@@ -429,7 +429,7 @@
     },
     {
      "q": "Can I keep the photo's date and location?",
-     "a": "By default, metadata including location is removed. You can choose to keep it."
+     "a": "Yes. Metadata, including date and location, is kept by default. You can remove it before compressing."
     }
    ]
   },
@@ -498,9 +498,9 @@
    "slug": "compress-photo-on-iphone",
    "name": "Compress a photo on iPhone",
    "title": "How to Compress a Photo on iPhone (Free, No Upload) | Litenly",
-   "description": "Reduce the file size of any iPhone photo: set a size limit in KB or MB, check the new size, keep or replace the original. Free and on-device.",
+   "description": "Reduce the file size of any iPhone photo: set a size limit in KB or MB, check the new size and save a smaller copy. Free and on-device.",
    "h1": "How to compress a photo on iPhone",
-   "intro": "The Photos app has no setting to make one photo smaller. Litenly does it in one screen: choose a size limit, see the new size, then save a smaller copy or replace the original.",
+   "intro": "The Photos app has no setting to make one photo smaller. Litenly does it in one screen: choose a size limit, see the new size, then save a smaller copy.",
    "facts": [
     [
      "Photos it opens",
@@ -527,13 +527,13 @@
     "Open Litenly and tap Compress Image, then pick a photo.",
     "On Make Smaller, keep the Recommended size or choose another under Size limit.",
     "Optionally change Quality, Dimensions or Format. New size updates as you go.",
-    "Choose Smaller copy to keep the original, or Replace original to swap it.",
+    "Check Preserve metadata: on keeps location, date and camera details; off removes them.",
     "Tap Compress image →. A library photo is saved to Photos; you can also save to Files or Share."
    ],
    "tips": [
     "The result is never bigger than the original.",
-    "Replace original removes the old photo only after Apple's prompt, and it goes to Recently Deleted for about 30 days.",
-    "Litenly removes location and other metadata by default."
+    "Your original stays. If you later delete it, Apple asks you to confirm and it goes to Recently Deleted for about 30 days.",
+    "Litenly keeps metadata by default. Turn off Preserve metadata to remove it."
    ],
    "limits": [
     "It compresses one photo at a time here; for many photos, use Smart Gallery.",
@@ -547,7 +547,7 @@
     },
     {
      "q": "Does compressing a photo delete the original?",
-     "a": "No. Litenly saves a smaller copy unless you choose Replace original and approve Apple's prompt."
+     "a": "No. Litenly saves a smaller copy. The original is deleted only if you choose that and approve Apple's prompt."
     },
     {
      "q": "Is it really free?",
@@ -732,7 +732,7 @@
     },
     {
      "q": "Does the JPG keep the location?",
-     "a": "By default no: Litenly removes metadata including location. You can choose to keep it."
+     "a": "By default yes: Litenly keeps metadata including location. Turn off Preserve metadata to remove it."
     }
    ]
   },
@@ -859,25 +859,25 @@
    "slug": "remove-location-from-photo",
    "name": "Remove location from a photo",
    "title": "Remove Location Data From an iPhone Photo | Litenly",
-   "description": "Share a photo without its location and camera details: Litenly removes metadata by default when it makes a smaller copy. Free and on your iPhone.",
+   "description": "Share a photo without its location: turn off Preserve metadata, or remove only the location, when Litenly makes a smaller copy. Free and on your iPhone.",
    "h1": "How to remove location data from a photo on iPhone",
-   "intro": "Photos carry the place they were taken. When Litenly makes a smaller copy, it removes the location and other metadata by default, so you can share the copy safely.",
+   "intro": "Photos carry the place they were taken. When Litenly makes a smaller copy, you can remove the location, or all metadata, before you share it.",
    "facts": [
     [
      "Default",
-     "Strip metadata, including location"
+     "Turn off Preserve metadata, or remove only Location"
     ],
     [
-     "Keep metadata",
-     "Optional, with a Remove location data switch"
+     "Default",
+     "Metadata is kept"
     ],
     [
      "Original",
-     "Unchanged unless you replace it"
+     "Unchanged"
     ],
     [
      "Videos",
-     "Location is removed from smaller videos"
+     "You can remove it from smaller videos"
     ],
     [
      "Cost",
@@ -886,31 +886,31 @@
    ],
    "steps": [
     "Tap Compress Image and pick the photo.",
-    "Under Privacy & metadata, leave Strip metadata on.",
+    "Turn off Preserve metadata, or tap it and remove only Location.",
     "Set any size limit, or keep the recommended one.",
     "Tap Compress image → and share or save the copy."
    ],
    "tips": [
     "iOS can also remove location when sharing: tap Options at the top of the share sheet and turn off Location.",
-    "If the photo already fits the limit and you choose Use imported file, it keeps its metadata; compress it instead.",
+    "If the photo already fits your limit, check the saved file for location before you share it.",
     "Saving a smaller copy back to your library keeps the original's date and place in the Photos app record."
    ],
    "limits": [
-    "It does not edit metadata field by field.",
+    "You keep or remove metadata by kind, not one field at a time.",
     "It does not change the original's metadata."
    ],
    "faq": [
     {
      "q": "Does a compressed photo still show where it was taken?",
-     "a": "Not by default. Litenly’s copy has no location unless you choose to keep metadata."
+     "a": "Not by default. Turn off Preserve metadata, or remove Location, and the copy has no location."
     },
     {
      "q": "Why does Photos still show a place for my saved copy?",
-     "a": "When a smaller copy is saved back to your library, Photos keeps the original's date and location in its own record. Shared files from Litenly's Share or Files carry no location by default."
+     "a": "When a smaller copy is saved back to your library, it takes the original's capture date. The place is set only if you keep metadata."
     },
     {
      "q": "Does it work for videos?",
-     "a": "Yes, smaller videos made by Litenly have their location removed."
+     "a": "Yes, if you turn off Preserve metadata or remove Location for the video."
     }
    ]
   },
@@ -920,7 +920,7 @@
    "title": "Compress a Video on iPhone to a Size Limit (MB) | Litenly",
    "description": "Make an iPhone video smaller: choose a size limit in MB, keep or remove sound, save an MP4. Free.",
    "h1": "How to compress a video on iPhone",
-   "intro": "Videos fill an iPhone fast. Litenly saves a smaller MP4 under the size you choose, and keeps the original unless you replace it.",
+   "intro": "Videos fill an iPhone fast. Litenly saves a smaller MP4 under the size you choose and keeps your original.",
    "facts": [
     [
      "Videos it opens",
@@ -947,13 +947,13 @@
     "Open Litenly and tap Compress Video, then pick a video.",
     "Choose a Size limit, or keep the recommended one.",
     "Leave Keep sound on, or turn it off for a silent video.",
-    "Choose Smaller copy or Replace original.",
+    "Check Preserve metadata: turn it off to remove location and other details.",
     "Tap Compress video →, then save or share the MP4."
    ],
    "tips": [
     "If Litenly says Size too small, tap Resize to fit to lower the resolution.",
     "HEVC gives the smallest files; choose H.264 for old devices that cannot play HEVC.",
-    "Location is removed from the smaller video."
+    "Location is kept unless you remove it."
    ],
    "limits": [
     "It does not trim or cut videos.",
@@ -967,7 +967,7 @@
     },
     {
      "q": "Will the original video be deleted?",
-     "a": "Only if you choose Replace original and approve Apple's prompt. It then goes to Recently Deleted."
+     "a": "No, not by compressing. An original is deleted only if you choose it and approve Apple's prompt. It then goes to Recently Deleted."
     },
     {
      "q": "What format is the result?",
@@ -1078,7 +1078,7 @@
    "limits": [
     "It does not open password-protected PDFs or PDFs over 300 pages.",
     "It does not merge or split PDFs.",
-    "Compressed PDFs lose accessibility tags and document metadata."
+    "A PDF turned into page pictures loses selectable text and accessibility tags. Turning off Preserve metadata removes document information."
    ],
    "faq": [
     {

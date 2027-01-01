@@ -26,7 +26,7 @@ const troubleshooting: Question[] = [
   { q: 'My PDF could not be made smaller', a: 'Some files cannot be made smaller. Quality and maximum size options appear only when they change the result.' },
   { q: 'My PDF will not open', a: 'Password-protected and damaged files are not supported, and a document can have at most 300 pages.' },
   { q: 'I cannot select text in my compressed PDF', a: 'Scanned documents, and documents a rewrite cannot shrink, are turned into page pictures. Their text is not selectable. Keep the original if you need it.' },
-  { q: 'There is no option to delete my original', a: pick('On iPhone, delete options appear for photos chosen from your photo library; a photo opened from Files has none. On HarmonyOS, Litenly never changes or deletes originals.', 'Delete options appear for photos chosen from your photo library; a photo opened from Files has none.', 'There is none. Litenly never changes or deletes originals.') },
+  { q: 'There is no option to delete my original', a: 'Delete options appear when the original is in your photo library and has a saved smaller copy. A file opened from your files has none.' },
   { q: 'My result was not saved to Photos', a: pick('On iPhone, check Litenly’s Photos access in the iOS Settings app. On HarmonyOS, saving to your photos asks you to confirm in a system dialog; if you decline, nothing is saved.', 'Check Litenly’s Photos access in the iOS Settings app.', 'Saving to your photos asks you to confirm in a system dialog; if you decline, nothing is saved.') },
   ...(show('ios') ? [{ q: pick('A photo stored in iCloud is not processed (iPhone)', 'A photo stored in iCloud is not processed', ''), a: 'The Smart Gallery scan does not download originals that are only in iCloud.' }] : []),
   { q: 'A reminder or storage alert did not arrive', a: `Check that you turned it on in Litenly and that notifications are allowed for the app in your device’s settings.${pick(' On HarmonyOS the system decides when checks run, so a reminder may not arrive at an exact time.', '', ' The system decides when checks run, so a reminder may not arrive at an exact time.')}` },
@@ -36,10 +36,10 @@ const faqs: Question[] = [
   { q: 'Are my files uploaded anywhere?', a: 'No. Litenly does not upload your files. A screenshot is sent only if you attach it to a support report. If you save or share a result to another app or cloud service, that service handles the copy you send.' },
   { q: 'Which files can I open?', a: 'JPEG, PNG and HEIC photos, videos, and PDF documents. Pick them from your photos or your files.' },
   { q: 'Which formats can I export?', a: pick('A photo can be exported as JPEG, PNG or HEIC, and a video as MP4. On HarmonyOS, HEIC is offered only if your device can write it. PDF pages can be exported as JPEG, PNG or HEIC on iPhone, and as a ZIP package of JPEG or PNG pages on HarmonyOS. To make a PDF from several photos, use Images to PDF. On iPhone a single photo can also be saved as a PDF.', 'A photo can be exported as JPEG, PNG or HEIC, and a video as MP4. PDF pages can be exported as JPEG, PNG or HEIC. To make a PDF from several photos, use Images to PDF. A single photo can also be saved as a PDF.', 'A photo can be exported as JPEG, PNG or HEIC, and a video as MP4. HEIC is offered only if your device can write it. PDF pages can be exported as a ZIP package of JPEG or PNG pages. To make a PDF from several photos, use Images to PDF.') },
-  { q: 'Does compressing change my original?', a: pick('On iPhone, the original is removed only if you choose it, for example with Replace original, and approve Apple’s prompt. On HarmonyOS, originals are never changed or deleted.', 'The original is removed only if you choose it, for example with Replace original, and approve Apple’s prompt.', 'No. Originals are never changed or deleted.') },
+  { q: 'Does compressing change my original?', a: 'No. Litenly makes a smaller copy. An original is deleted only if you choose it and confirm, and it then goes to Recently Deleted.' },
   { q: 'Can the result be bigger than the original photo?', a: 'No. The output is never bigger than the original.' },
-  { q: 'What happens to location data and other metadata?', a: pick('On iPhone, Strip metadata is the default for a single photo and removes location with the rest; you can keep supported metadata, and a copy saved back to your photo library keeps the original’s date, location, favourite status and regular albums. On HarmonyOS, smaller photos are made without location and camera details by default. On both, a file you keep as it is retains its metadata, and location metadata is removed from smaller videos.', 'Strip metadata is the default for a single photo and removes location with the rest; you can keep supported metadata, and a copy saved back to your photo library keeps the original’s date, location, favourite status and regular albums. A file you keep as it is retains its metadata, and location metadata is removed from smaller videos.', 'Smaller photos are made without location and camera details by default. A file you keep as it is retains its metadata, and location metadata is removed from smaller videos.') },
-  { q: 'Do compressed PDFs keep everything?', a: 'Rewritten PDFs lose screen reader (accessibility) tags and document metadata. Keep the original if you need them.' },
+  { q: 'What happens to location data and other metadata?', a: 'It is kept by default. Turn off Preserve metadata to remove it, or tap the row to see what was found in your file and keep or remove each kind.' },
+  { q: 'Do compressed PDFs keep everything?', a: 'Not always. A PDF turned into page pictures loses selectable text and accessibility tags. Keep the original if you need them.' },
   { q: pick('Does Smart Gallery process videos and Live Photos?', 'Does Smart Gallery process videos and Live Photos?', 'Does Smart Gallery process videos?'), a: pick('Smart Gallery handles photos and videos on both platforms, and videos become smaller copies only. On iPhone, a Live Photo can be copied as a still picture and bursts are left out.', 'Smart Gallery handles photos and videos, and videos become smaller copies only. A Live Photo can be copied as a still picture and bursts are left out.', 'Smart Gallery handles photos and videos, and videos become smaller copies only.') },
   { q: 'Is Litenly free?', a: 'Yes. Every feature is free to use, with no limits on jobs, photos or videos.' },
   ...(show('ios') ? [{ q: 'Where do deleted photos go?', a: pick('This applies to iPhone only: deleted photos go to Recently Deleted in the Photos app, and nothing is deleted without your confirmation. The HarmonyOS app does not delete photos.', 'Deleted photos go to Recently Deleted in the Photos app, and nothing is deleted without your confirmation.', '') }] : []),
@@ -69,16 +69,14 @@ const faqs: Question[] = [
         <ol>
           <li>Tap <strong>Compress Image</strong>, or <strong>Select from Files</strong> for a JPEG, PNG or HEIC file.</li>
           <li>Set the <strong>Size limit</strong>. A recommended value is already suggested.</li>
-          <li>Optionally choose Gentle, Balanced or Smallest quality, change the dimensions or format, or choose how metadata is handled.</li>
-          {show('ios') && <li>For a library photo, choose <strong>Smaller copy</strong> or <strong>Replace original</strong>.</li>}
+          <li>Optionally choose Gentle, Balanced or Smallest quality, change the dimensions or format, and check <strong>Preserve metadata</strong>.</li>
           <li>Tap <strong>Compress image</strong>.</li>
           <li>Compare the result with the original, then save or share it.</li>
         </ol>
         <h3>Saving the result</h3>
         <ul>
           <li><strong>Smaller copy</strong> saves a copy to Photos next to your original.</li>
-          {show('ios') && <li><strong>Replace original</strong> {!os && '(iPhone only)'} saves the copy, then Photos asks to delete the original.</li>}
-          {show('ios') && <li>Nothing is deleted without confirmation, and deleted photos go to Recently Deleted.</li>}
+          <li>Nothing is deleted without your confirmation. If you later delete an original, it goes to Recently Deleted.</li>
           <li>A photo opened from Files can be saved to Photos or Files, or shared.</li>
           {os === 'harmony' && <li>Saving to your photos asks you to confirm in a system dialog. Your original is not changed.</li>}
         </ul>
@@ -89,7 +87,7 @@ const faqs: Question[] = [
         <h2>Litenly on HarmonyOS</h2>
         <p>The steps on this page use the iPhone app’s names. Most are the same on HarmonyOS. The differences:</p>
         <ul>
-          <li>There is no <strong>Replace original</strong> and nothing is deleted. Litenly saves new copies only.</li>
+          <li>Deleting an original or a smaller copy asks you to confirm.</li>
           <li>Saving to your photos asks you to confirm in a system dialog. You can also save to your files or share.</li>
           <li>A full Smart Gallery scan needs permission to read your photos and videos. Choosing items yourself does not.</li>
           <li>PDF pages turned into images are saved as a ZIP package.</li>
@@ -107,7 +105,7 @@ const faqs: Question[] = [
           <li>Tap <strong>Compress video</strong> and keep the app open while it works.</li>
           <li>Check the result, then save or share it.</li>
         </ol>
-        <p>The result is an MP4 no larger than your limit. Location metadata is removed. {show('ios') && `${pick('On iPhone, a', 'A', '')} video already within the limit is copied; HDR becomes standard range, 3D becomes 2D and only the first audio track is kept, and the original of such a copy is never deleted.`}</p>
+        <p>The result is an MP4 no larger than your limit. Metadata is kept unless you turn off Preserve metadata. {show('ios') && `${pick('On iPhone, a', 'A', '')} video already within the limit is copied; HDR becomes standard range, 3D becomes 2D and only the first audio track is kept.`}</p>
       </section>
 
       <section id="pdf-guide">
@@ -118,7 +116,7 @@ const faqs: Question[] = [
           <li>Keep PDF as the output. Where they change the result, set quality and an optional maximum size.</li>
           <li>Tap <strong>Compress PDF</strong> and check the result before saving.</li>
         </ol>
-        <p>Documents with selectable text are rewritten and keep their text where that makes them smaller. Scanned documents, and those a rewrite cannot shrink, are turned into page pictures, so text is then not selectable. Rewritten PDFs lose screen reader (accessibility) tags and document metadata.</p>
+        <p>Documents with selectable text are rewritten and keep their text where that makes them smaller. Scanned documents, and those a rewrite cannot shrink, are turned into page pictures, so text is then not selectable and accessibility tags are lost.</p>
         <h3>Turn PDF pages into images</h3>
         <ol>
           <li>Open the PDF and choose {pick('JPEG, PNG or HEIC', 'JPEG, PNG or HEIC', 'JPEG or PNG')} as the output.</li>
@@ -141,9 +139,9 @@ const faqs: Question[] = [
           <li>Open <strong>Smart Gallery</strong> and tap <strong>Choose Photos &amp; Videos</strong> or <strong>Scan Full Gallery</strong>. A full scan needs full Photos access.</li>
           <li>Wait for the scan. It changes nothing.</li>
           <li>Review the photos and videos, and leave out any you do not want.</li>
-          <li>Choose the quality{show('harmony') && !show('ios') ? '.' : ','} {show('ios') && <Fragment>and {!os && 'on iPhone '}choose <strong>Smaller copy</strong> or <strong>Replace original</strong> for photos.</Fragment>}</li>
+          <li>Choose the quality and check Preserve metadata.</li>
           <li>Tap <strong>Compress Selected</strong> and confirm.</li>
-          <li>{pick('On iPhone, originals are removed only after you review them, confirm, and approve Apple’s own prompt. HarmonyOS never removes them.', 'Originals are removed only after you review them, confirm, and approve Apple’s own prompt.', 'Your originals are never removed.')}</li>
+          <li>Originals are removed only if you choose to delete them later, review them and confirm.</li>
         </ol>
         <p>Videos are made into smaller copies only. {show('ios') && 'A Live Photo can be copied as a still picture, and Litenly does not delete its original. Bursts are left out, and the scan does not download originals that are only in iCloud.'}</p>
       </section>

@@ -36,14 +36,14 @@ const features: { icon: IconName; title: string; text: string }[] = [
   { icon: 'file', title: 'Smaller PDFs', text: 'Selectable text is kept where rewriting the document makes it smaller.' },
   { icon: 'file', title: 'Images to PDF and back', text: 'Put up to 30 pictures into one PDF, or turn PDF pages into images.' },
   { icon: 'grid', title: 'Smart Gallery', text: 'Choose photos and videos or scan your full gallery. Scanning changes nothing.' },
-  { icon: 'history', title: 'History and clean-up', text: pick('Look back at recent compressions. On iPhone, also review originals that are ready to delete.', 'Look back at recent compressions, and review originals that are ready to delete.', 'Look back at recent compressions and clean up your history.') },
+  { icon: 'history', title: 'History and clean-up', text: 'Look back at recent compressions, and review originals that already have a smaller copy. Nothing is deleted unless you confirm.' },
   { icon: 'bell', title: 'Reminders and alerts', text: 'Turn on optional reminders or a low-storage alert. Both are local notifications.' },
 ];
 
 const steps = [
   { title: 'Choose a file', text: 'Pick a photo or video, open a file from Files, or combine pictures into a PDF.', ios: { src: homeShot, alt: 'Litenly on iPhone: Home screen with Compress Image, Compress Video, Compress PDF, Select from Files and Images to PDF' }, harmony: { src: harmonyHome, alt: 'Litenly on HarmonyOS: home screen with Compress Image, Compress Video and Compress PDF' } },
-  { title: 'Set a size limit', text: 'Accept the recommended size or enter your own. Adjust quality, dimensions or format if you need to.', ios: { src: editorShot, alt: 'Litenly on iPhone: Make Smaller screen with a 100 KB size limit and a new size of 98 KB, 68% smaller than the original' }, harmony: { src: harmonyEditor, alt: 'Litenly on HarmonyOS: Make Smaller screen with a size limit and the expected new size' } },
-  { title: 'Check and save', text: 'Compare the result with the original, then save it to your photos or files, or share it.', ios: { src: compareShot, alt: 'Litenly on iPhone: Result screen showing 211 KB saved with a slider comparing the original and compressed photo' }, harmony: { src: harmonyResult, alt: 'Litenly on HarmonyOS: result screen comparing an original and a compressed picture' } },
+  { title: 'Set a size limit', text: 'Accept the recommended size or enter your own. Adjust quality, dimensions or format if you need to.', ios: { src: editorShot, alt: 'Litenly on iPhone: Make Smaller screen with a 1.00 MB size limit and a new size of 958 KB, 49% smaller than the original' }, harmony: { src: harmonyEditor, alt: 'Litenly on HarmonyOS: Make Smaller screen with a size limit and the expected new size' } },
+  { title: 'Check and save', text: 'Compare the result with the original, then save it to your photos or files, or share it.', ios: { src: compareShot, alt: 'Litenly on iPhone: Result screen showing 938 KB saved with a slider comparing the original and compressed photo' }, harmony: { src: harmonyResult, alt: 'Litenly on HarmonyOS: result screen comparing an original and a compressed picture' } },
 ];
 
 // Shown around one screenshot: the first three sit on its left, the rest on its right.
@@ -53,18 +53,14 @@ const callouts: { icon: IconName; title: string; text: string }[] = [
   { icon: 'gauge', title: 'See the possible saving', text: 'The size now, an estimated size after, and what you could save.' },
   { icon: 'check', title: 'Review before you start', text: 'Look through the photos and leave any out.' },
   { icon: 'target', title: 'Set your goal', text: 'Keep the recommended plan or set a saving goal, and adjust photo quality.' },
-  { icon: 'compare', title: 'Keep your originals', text: pick('Make smaller copies. On iPhone you can also replace the original photos.', 'Make smaller copies, or replace the original photos.', 'Make smaller copies. Your originals are never changed or deleted.') },
+  { icon: 'compare', title: 'Keep your originals', text: 'Litenly makes smaller copies next to your originals.' },
 ];
 
 const benefits = [
   { title: 'Nothing is uploaded', text: pick('There is no account, no ads and no upload of your files. The iPhone app shares limited usage data, which you can switch off; the HarmonyOS app has no analytics.', 'There is no account, no ads and no upload of your files. The app shares limited usage data, which you can switch off.', 'There is no account, no ads and no upload of your files. The app has no analytics.') },
-  { title: 'You decide about your originals', text: pick('On iPhone, an original goes only when you ask and approve Apple’s prompt. On HarmonyOS, originals are never changed or deleted.', 'An original goes only when you ask and approve Apple’s prompt.', 'Your originals are never changed or deleted.') },
+  { title: 'You decide about your originals', text: pick('Litenly makes smaller copies. An original is deleted only when you ask and confirm.', 'Litenly makes smaller copies. An original goes only when you ask and approve Apple’s prompt.', 'Litenly makes smaller copies. An original is deleted only when you ask and confirm.') },
   { title: 'Never a bigger photo', text: 'A compressed photo is never bigger than the original, and a size limit does not lower resolution on its own.' },
-  pick(
-    { title: 'You approve every removal', text: 'In Smart Gallery on iPhone, originals are removed only after you review them, confirm, and approve Apple’s prompt.' },
-    { title: 'You approve every removal', text: 'In Smart Gallery, originals are removed only after you review them, confirm, and approve Apple’s prompt.' },
-    { title: 'Smaller copies only', text: 'Smart Gallery saves smaller copies. It does not replace or delete anything in your library.' },
-  ),
+  { title: 'You approve every removal', text: pick('Originals are removed only after you review them and confirm.', 'Originals are removed only after you review them, confirm, and approve Apple’s prompt.', 'Originals are removed only after you review them and confirm.') },
 ];
 
 const app = { '@context': 'https://schema.org', '@type': 'MobileApplication', name: site.fullName, applicationCategory: 'UtilitiesApplication', description: pick(site.description, 'Litenly makes photos, videos and PDFs smaller on your iPhone. Set a size limit, check the result, then save it.', 'Litenly makes photos, videos and PDFs smaller on your HarmonyOS device. Set a size limit, check the result, then save it.') };
@@ -119,13 +115,13 @@ const title = pick('Litenly: Photo Compressor for iPhone and HarmonyOS', 'Litenl
         <h2>Make a video smaller</h2>
         <ul class="checks">
           <li><Icon name="check" /><span><strong>Choose the size.</strong> The result is an MP4 (HEVC or H.264) no larger than your limit. A video already within it is copied.</span></li>
-          <li><Icon name="check" /><span><strong>Location removed.</strong> Location metadata does not go into the smaller video.</span></li>
-          {show('ios') && <li><Icon name="check" /><span><strong>Know what changes.</strong> {pick('On iPhone, HDR', 'HDR', '')} becomes standard range, 3D becomes 2D and only the first audio track is kept, and the original of such a copy is never deleted.</span></li>}
+          <li><Icon name="check" /><span><strong>Your metadata, your choice.</strong> Location and other details are kept by default. Turn off Preserve metadata, or remove only some kinds.</span></li>
+          {show('ios') && <li><Icon name="check" /><span><strong>Know what changes.</strong> {pick('On iPhone, HDR', 'HDR', '')} becomes standard range, 3D becomes 2D and only the first audio track is kept.</span></li>}
         </ul>
         <p><a href={withBase(`${pages.support}#video-guide`)}>Read the video guide</a></p>
       </div>
       <div class="shot">
-        <Shots os={os} ios={{ src: videoShot, alt: 'Litenly on iPhone: video screen showing a 24.50 MB video with a size limit of 12.25 MB' }} harmony={{ src: harmonyVideo, alt: 'Litenly on HarmonyOS: Compress Video screen for choosing a video from Photos or Files' }} />
+        <Shots os={os} ios={{ src: videoShot, alt: 'Litenly on iPhone: video screen showing an 11.95 MB video with a size limit of 5.97 MB' }} harmony={{ src: harmonyVideo, alt: 'Litenly on HarmonyOS: Compress Video screen for choosing a video from Photos or Files' }} />
       </div>
     </Container>
   </section>
@@ -145,7 +141,7 @@ const title = pick('Litenly: Photo Compressor for iPhone and HarmonyOS', 'Litenl
       <div class="media">
       {show('ios') && (
       <div class="shot pair" data-os="ios">
-        <PhoneFrame src={pdfShot} alt="Litenly on iPhone: Edit PDF screen showing a 5-page, 141 KB document with an estimated new size of 138 KB" />
+        <PhoneFrame src={pdfShot} alt="Litenly on iPhone: Edit PDF screen showing a 3-page, 1.7 MB document with an estimated new size of 1.3 MB" />
         <PhoneFrame src={imagesPdfShot} alt="Litenly on iPhone: Images to PDF screen with three pictures that can be reordered" />
       </div>
       )}
@@ -179,15 +175,14 @@ const title = pick('Litenly: Photo Compressor for iPhone and HarmonyOS', 'Litenl
             ))}
           </ol>
         ))}
-        <Shots os={os} class="middle" ios={{ src: galleryShot, alt: 'Litenly on iPhone: Smart Gallery plan after a scan, showing 6 photos and an estimated saving of about 1.1 MB' }} harmony={{ src: harmonyGallery, alt: 'Litenly on HarmonyOS: Smart Gallery plan after a scan, showing 30 photos and an estimated saving of about 9.15 MB' }} />
+        <Shots os={os} class="middle" ios={{ src: galleryShot, alt: 'Litenly on iPhone: Smart Gallery plan after a scan, showing 10 photos and 1 video worth compressing and an estimated saving of about 20.6 MB' }} harmony={{ src: harmonyGallery, alt: 'Litenly on HarmonyOS: Smart Gallery plan after a scan, showing 621 photos worth compressing and an estimated saving of about 351.73 MB' }} />
       </div>
       <div class="after">
         <h3>Your originals, your decision</h3>
         <ul class="checks">
           <li><Icon name="check" /><span><strong>Smaller copy.</strong> Smaller copies are made and your originals are not changed.</span></li>
-          {show('ios') && <li><Icon name="check" /><span><strong>{pick('Replace original (iPhone only).', 'Replace original.', '')}</strong> Smaller photo replacements are saved first, and you decide whether the originals go.</span></li>}
+          <li><Icon name="check" /><span><strong>Delete when you choose.</strong> Originals that have a copy can be reviewed and deleted later, only after you confirm.</span></li>
           <li><Icon name="check" /><span><strong>Videos stay safe.</strong> Smart Gallery only makes smaller copies of videos.</span></li>
-          {show('ios') && <li><Icon name="check" /><span><strong>Stay in control.</strong> {pick('On iPhone, originals', 'Originals', '')} are removed only after review, confirmation and Apple’s own prompt.</span></li>}
         </ul>
         {show('ios') && <p>{pick('On iPhone, a', 'A', '')} Live Photo can be copied as a still picture and its original is not deleted. Bursts are left out.</p>}
         <p><a href={withBase(`${pages.support}#smart-gallery-guide`)}>Read the Smart Gallery guide</a></p>
@@ -206,11 +201,11 @@ const title = pick('Litenly: Photo Compressor for iPhone and HarmonyOS', 'Litenl
       <div class="benefits">
         <div data-os="ios">
           <h3>iPhone</h3>
-          <p>iOS 17 or later. Smaller copies, or replace a library photo or video after you confirm. Limited usage data that you can switch off, and in-app Help &amp; Support.</p>
+          <p>iOS 17 or later. Smaller copies, and originals deleted only after you confirm. Limited usage data that you can switch off, and in-app Help &amp; Support.</p>
         </div>
         <div data-os="harmony">
           <h3>HarmonyOS</h3>
-          <p>Phones and tablets. Every feature is free, originals are never changed or deleted, and there is no analytics. Not yet published in AppGallery.</p>
+          <p>Phones and tablets. Every feature is free, originals are deleted only when you ask and confirm, and there is no analytics. Not yet published in AppGallery.</p>
         </div>
       </div>
     </Container>

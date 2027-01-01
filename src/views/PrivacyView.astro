@@ -60,10 +60,10 @@ const title = (id: string) => `${num(id)}. ${sections[num(id) - 1][1]}`;
 
         <h3>Metadata and location</h3>
         <ul>
-          <li><strong>Saved to Files or shared:</strong> for single photos, metadata and location are removed by default. You can choose to keep supported metadata.</li>
-          <li><strong>Files already within your limit:</strong> such a file may be used as it is, with its metadata.</li>
-          <li><strong>Saved back to your photo library:</strong> a copy made from a library photo keeps the original’s date, location, favourite status and regular albums.</li>
-          <li><strong>Videos:</strong> location metadata is removed from smaller videos.</li>
+          <li><strong>Kept by default:</strong> a smaller photo or video keeps metadata, including location, camera details and dates. Turn off <strong>Preserve metadata</strong> to remove it, or keep and remove individual kinds.</li>
+          <li><strong>Files already within your limit:</strong> such a file may be used as it is.</li>
+          <li><strong>Saved back to your photo library:</strong> a copy made from a library photo keeps the original’s date, favourite status and regular albums, and its place if you keep metadata.</li>
+          <li><strong>PDF documents:</strong> document information can be kept or removed in the same way.</li>
         </ul>
 
         <h3>Usage data</h3>
@@ -94,23 +94,26 @@ const title = (id: string) => `${num(id)}. ${sections[num(id) - 1][1]}`;
         {show('harmony') && (
           <Fragment>
         <h2 id="harmonyos">{title('harmonyos')}</h2>
-        <p>The HarmonyOS app is free, with no purchases. It contains no analytics service and sends no usage data, including when the analytics switch in Settings is on. It never changes or deletes your original photos, videos or documents. It is not yet published in AppGallery.</p>
+        <p>The HarmonyOS app is free, with no purchases. It contains no analytics service and sends no usage data. It never deletes anything on its own. It is not yet published in AppGallery.</p>
 
         <h3>What the app keeps on your device</h3>
         <ul>
           <li><strong>Files you choose</strong> and temporary working files made while compressing them.</li>
           <li><strong>Photos and videos in Smart Gallery:</strong> the ones you choose, or your library if you scan it.</li>
           <li><strong>History:</strong> file names, sizes, formats, dates, copies of compressed outputs and preview thumbnails.</li>
+          <li><strong>Links between originals and copies:</strong> a list of originals in your photos and the smaller copies the app saved, so it can offer to delete one of them.</li>
           <li><strong>Preferences:</strong> settings such as appearance, language and reminders.</li>
           <li><strong>Support data:</strong> a random key that identifies this installation to the support server, and up to five reports saved while offline, kept for at most seven days and without screenshots.</li>
         </ul>
 
         <h3>Metadata and location</h3>
         <ul>
-          <li>Smaller photos are made without location and camera details by default.</li>
-          <li>A file you keep as it is retains its metadata.</li>
-          <li>Location metadata is removed from smaller videos, and the result screen says whether any location remains.</li>
+          <li>Smaller photos, videos and PDF documents keep their metadata by default, including camera details, dates and location.</li>
+          <li>Turn off <strong>Preserve metadata</strong> to remove it, or keep and remove individual kinds.</li>
         </ul>
+
+        <h3>Deleting originals and copies</h3>
+        <p>When you choose to delete an original or a smaller copy, you are asked to confirm, and the item moves to Recently Deleted in your photos app, where you can restore it for a limited time.</p>
 
         <h3>Network and support reports</h3>
         <p>The app uses the network for Help &amp; Support. Nothing is sent until you open it, which registers this installation with our support server. A report contains the category, subject and text you write, the app version, your HarmonyOS version, whether the device is a phone or tablet, and your language. You may add one screenshot, sent without its location or camera details. No diagnostics are sent. Links you tap, such as this policy, open in your browser.</p>
@@ -119,7 +122,8 @@ const title = (id: string) => `${num(id)}. ${sections[num(id) - 1][1]}`;
         <ul>
           <li><strong>Internet:</strong> for Help &amp; Support.</li>
           <li><strong>Read images and videos:</strong> for a full Smart Gallery scan. Choosing files with the system picker does not need it.</li>
-          <li><strong>Saving to your photos:</strong> the system asks you to confirm each time the app saves there. The app has no permission to change or delete your library.</li>
+          <li><strong>Change images and videos:</strong> to delete an original or a copy when you ask.</li>
+          <li><strong>Saving to your photos:</strong> if you have allowed access to your photos, smaller copies are saved without asking again. Otherwise the system asks you to confirm each save.</li>
           <li><strong>Notifications:</strong> only for reminders and alerts you turn on. They are created on your device, and the app may check free storage in the background.</li>
         </ul>
 
