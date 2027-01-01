@@ -157,6 +157,7 @@ const faqs: Question[] = [
           <li>Send the report. Replies appear in <strong>My tickets</strong>.</li>
         </ol>
         <p>A report also includes the app version and details of your device’s system. See the <a href={withBase(pages.privacy)}>Privacy Policy</a>.</p>
+        {os === 'harmony' && <p><a href={withBase('/terms/harmonyos/')}>Terms of Use</a></p>}
         {show('ios') && (
           <Fragment>
         <h3>{pick('Subscriptions from earlier iPhone versions', 'Subscriptions from earlier versions', '')}</h3>
