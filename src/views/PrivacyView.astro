@@ -25,8 +25,8 @@ const sections = [
 const num = (id: string) => sections.findIndex(([s]) => s === id) + 1;
 const title = (id: string) => `${num(id)}. ${sections[num(id) - 1][1]}`;
 ---
-<MainLayout title={pick('Privacy Policy | Litenly', 'Privacy Policy for iPhone | Litenly', 'Privacy Policy for HarmonyOS | Litenly')} description={`How Litenly handles your files and app data on ${pick('iPhone and HarmonyOS', 'iPhone', 'HarmonyOS')}, and what this website collects.`} os={os}>
-  <PageHeader title={pick('Privacy Policy', 'Privacy Policy for iPhone', 'Privacy Policy for HarmonyOS')}>
+<MainLayout title={pick('Privacy Policy | Litenly', 'Privacy Policy for iPhone and iPad | Litenly', 'Privacy Policy for HarmonyOS | Litenly')} description={`How Litenly handles your files and app data on ${pick('iPhone, iPad and HarmonyOS', 'iPhone and iPad', 'HarmonyOS')}, and what this website collects.`} os={os}>
+  <PageHeader title={pick('Privacy Policy', 'Privacy Policy for iPhone and iPad', 'Privacy Policy for HarmonyOS')}>
     <p>Last updated: <time datetime={updated.iso}>{updated.label}</time></p>
   </PageHeader>
 
@@ -39,12 +39,13 @@ const title = (id: string) => `${num(id)}. ${sections[num(id) - 1][1]}`;
 
       <article>
         <h2 id="introduction">{title('introduction')}</h2>
-        <p>This policy covers {pick(`the ${site.fullName} app for iPhone, the Litenly app for HarmonyOS,`, `the ${site.fullName} app for iPhone`, 'the Litenly app for HarmonyOS')} and this website. In this policy, “we” and “us” mean the publisher of the app.</p>
+        <p>This policy covers {pick(`the ${site.fullName} app for iPhone, the Litenly app for HarmonyOS,`, `the ${site.fullName} app for iPhone and iPad`, 'the Litenly app for HarmonyOS')} and this website. In this policy, “we” and “us” mean the publisher of the app.</p>
         <p>{pick('On both platforms the app', 'The app', 'The app')} processes your files on your device and does not upload your photos, videos or documents to do so. It has no user accounts or advertising, and it sends a support report only when you choose to. {!os && 'The two apps differ in what else they do, so each has its own section below.'}</p>
 
         {show('ios') && (
           <Fragment>
         <h2 id="iphone">{title('iphone')}</h2>
+        <p><strong>Still on version 1.2.1?</strong> It removes metadata by default, and it can replace an original after Photos asks you to confirm. This section describes the next update.</p>
         <p>The iPhone app also shares limited usage data through Google’s Firebase Analytics, which you can switch off.</p>
 
         <h3>What the app keeps on your iPhone</h3>

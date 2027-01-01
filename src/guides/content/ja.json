@@ -13,7 +13,7 @@
    "dark": "ダークモード"
   },
   "footer": {
-   "about": "軽いファイルで、シンプルな毎日。iPhoneとHarmonyOSで写真・動画・PDFを小さく。",
+   "about": "軽いファイルで、シンプルな毎日。iPhone・iPad・HarmonyOSで写真・動画・PDFを小さく。",
    "languages": "言語"
   },
   "guide": {
@@ -25,7 +25,7 @@
    "related": "関連ガイド",
    "all": "すべてのガイド",
    "breadcrumb": "パンくずリスト",
-   "ctaTitle": "iPhoneとHarmonyOS向けLitenly",
+   "ctaTitle": "iPhone・iPad・HarmonyOS向けLitenly",
    "ctaText": "KBまたはMBの上限を指定して写真を圧縮。ファイルはアップロードされません。",
    "platformTitle": "HarmonyOSの場合",
    "platform": {
@@ -38,14 +38,14 @@
    }
   },
   "directory": {
-   "title": "iPhoneとHarmonyOSの使い方ガイド | Litenly",
-   "description": "LitenlyでiPhoneとHarmonyOSの写真・動画・PDFを小さくする手順ガイド。KB・MB指定、サイズ変更、PDF、空き容量。",
+   "title": "iPhone・iPad・HarmonyOSの使い方ガイド | Litenly",
+   "description": "LitenlyでiPhone・iPad・HarmonyOSの写真・動画・PDFを小さくする手順ガイド。KB・MB指定、サイズ変更、PDF、空き容量。",
    "h1": "ガイド",
    "intro": "写真・動画・PDFを小さくする方法を、作業ごとに説明します。"
   },
   "landing": {
-   "title": "Litenly：iPhoneとHarmonyOSで写真・動画・PDFを圧縮",
-   "description": "Litenlyは、iPhoneとHarmonyOSで写真・動画・PDFを指定したKB・MBまで小さくします。ファイルはアップロードされません。",
+   "title": "Litenly：iPhone・iPad・HarmonyOSで写真・動画・PDFを圧縮",
+   "description": "Litenlyは、iPhone・iPad・HarmonyOSで写真・動画・PDFを指定したKB・MBまで小さくします。ファイルはアップロードされません。",
    "h1": "写真・動画・PDFを端末内で小さく",
    "intro": "サイズ上限やファイル形式ごとの、アプリでの手順ガイドです。",
    "points": [

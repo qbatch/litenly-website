@@ -13,7 +13,7 @@
    "dark": "Dark mode"
   },
   "footer": {
-   "about": "Lighter files. Simpler life. Make photos, videos and PDFs smaller on iPhone and HarmonyOS.",
+   "about": "Lighter files. Simpler life. Make photos, videos and PDFs smaller on iPhone, iPad and HarmonyOS.",
    "languages": "Languages"
   },
   "guide": {
@@ -25,7 +25,7 @@
    "related": "Related guides",
    "all": "All guides",
    "breadcrumb": "Breadcrumb",
-   "ctaTitle": "Litenly for iPhone and HarmonyOS",
+   "ctaTitle": "Litenly for iPhone, iPad and HarmonyOS",
    "ctaText": "Photo compression with a size limit in KB or MB. Your files are not uploaded.",
    "platformTitle": "On HarmonyOS",
    "platform": {
@@ -38,14 +38,14 @@
    }
   },
   "directory": {
-   "title": "Guides: compress photos on iPhone and HarmonyOS | Litenly",
-   "description": "Step-by-step guides for making photos, videos and PDFs smaller with Litenly on iPhone and HarmonyOS: KB and MB sizes, resizing, PDFs and storage.",
+   "title": "Guides: compress photos on iPhone, iPad and HarmonyOS | Litenly",
+   "description": "Step-by-step guides for making photos, videos and PDFs smaller with Litenly on iPhone, iPad and HarmonyOS: KB and MB sizes, resizing, PDFs and storage.",
    "h1": "Guides",
    "intro": "How to make a photo, video or PDF smaller, one task at a time."
   },
   "landing": {
-   "title": "Litenly: compress files on iPhone and HarmonyOS",
-   "description": "Litenly makes photos, videos and PDFs smaller on iPhone and HarmonyOS, to the size you choose in KB or MB. Your files are not uploaded.",
+   "title": "Litenly: compress files on iPhone, iPad and HarmonyOS",
+   "description": "Litenly makes photos, videos and PDFs smaller on iPhone, iPad and HarmonyOS, to the size you choose in KB or MB. Your files are not uploaded.",
    "h1": "Make photos, videos and PDFs smaller on your device",
    "intro": "Guides for every size limit and file type, with the app’s steps.",
    "points": [
@@ -62,7 +62,7 @@
    "storage": "Storage"
   },
   "llms": {
-   "summary": "Litenly makes photos, videos and PDFs smaller on the device, on iPhone (iOS 17 or later) and on HarmonyOS phones and tablets. The HarmonyOS version is not yet published in AppGallery. Set a size limit in KB or MB. There is no account, and your files are not uploaded to compress them.",
+   "summary": "Litenly makes photos, videos and PDFs smaller on the device, on iPhone and iPad (iOS or iPadOS 17 or later) and on HarmonyOS phones and tablets. The HarmonyOS version is not yet published in AppGallery. Set a size limit in KB or MB. There is no account, and your files are not uploaded to compress them.",
    "guides": "Each guide below explains one task step by step, with the app's real button names, what it costs, and what the app does not do."
   }
  },

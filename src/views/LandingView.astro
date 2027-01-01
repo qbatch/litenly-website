@@ -63,13 +63,13 @@ const benefits = [
   { title: 'You approve every removal', text: pick('Originals are removed only after you review them and confirm.', 'Originals are removed only after you review them, confirm, and approve Apple’s prompt.', 'Originals are removed only after you review them and confirm.') },
 ];
 
-const app = { '@context': 'https://schema.org', '@type': 'MobileApplication', name: site.fullName, applicationCategory: 'UtilitiesApplication', description: pick(site.description, 'Litenly makes photos, videos and PDFs smaller on your iPhone. Set a size limit, check the result, then save it.', 'Litenly makes photos, videos and PDFs smaller on your HarmonyOS device. Set a size limit, check the result, then save it.') };
+const app = { '@context': 'https://schema.org', '@type': 'MobileApplication', name: site.fullName, applicationCategory: 'UtilitiesApplication', description: pick(site.description, 'Litenly makes photos, videos and PDFs smaller on your iPhone or iPad. Set a size limit, check the result, then save it.', 'Litenly makes photos, videos and PDFs smaller on your HarmonyOS device. Set a size limit, check the result, then save it.') };
 // One entry per platform build of the same app.
 const jsonLd = [
-  ...(show('ios') ? [{ ...app, operatingSystem: 'iOS 17 or later', downloadUrl: site.appStoreUrl }] : []),
+  ...(show('ios') ? [{ ...app, operatingSystem: 'iOS 17 or later, iPadOS 17 or later', downloadUrl: site.appStoreUrl }] : []),
   ...(show('harmony') ? [{ ...app, operatingSystem: 'HarmonyOS' }] : []),
 ];
-const title = pick('Litenly: Photo Compressor for iPhone and HarmonyOS', 'Litenly: Photo Compressor for iPhone', 'Litenly: Photo Compressor for HarmonyOS');
+const title = pick('Litenly: Photo Compressor for iPhone, iPad and HarmonyOS', 'Litenly: Photo Compressor for iPhone and iPad', 'Litenly: Photo Compressor for HarmonyOS');
 ---
 <MainLayout title={title} description={app.description} alternates={os ? [] : alternates((l) => withBase(landingPath(l)), Astro.site!)} os={os}>
   {jsonLd.map((data) => <script type="application/ld+json" is:inline set:html={JSON.stringify(data)} />)}
@@ -195,13 +195,13 @@ const title = pick('Litenly: Photo Compressor for iPhone and HarmonyOS', 'Litenl
     <Container>
       <div class="section-head">
         <span class="eyebrow">Platforms</span>
-        <h2>On iPhone and on HarmonyOS</h2>
+        <h2>On iPhone, iPad and HarmonyOS</h2>
         <p>One app, built natively for each. These are the differences.</p>
       </div>
       <div class="benefits">
         <div data-os="ios">
-          <h3>iPhone</h3>
-          <p>iOS 17 or later. Smaller copies, and originals deleted only after you confirm. Limited usage data that you can switch off, and in-app Help &amp; Support.</p>
+          <h3>iPhone and iPad</h3>
+          <p>iOS or iPadOS 17 or later. Smaller copies, and originals deleted only after you confirm. Limited usage data that you can switch off, and in-app Help &amp; Support.</p>
         </div>
         <div data-os="harmony">
           <h3>HarmonyOS</h3>
