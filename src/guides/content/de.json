@@ -13,7 +13,7 @@
    "dark": "Dunkelmodus"
   },
   "footer": {
-   "about": "Leichtere Dateien. Einfacher leben. Fotos, Videos und PDFs auf iPhone und HarmonyOS verkleinern.",
+   "about": "Leichtere Dateien. Einfacher leben. Fotos, Videos und PDFs auf iPhone, iPad und HarmonyOS verkleinern.",
    "languages": "Sprachen"
   },
   "guide": {
@@ -25,7 +25,7 @@
    "related": "Ähnliche Anleitungen",
    "all": "Alle Anleitungen",
    "breadcrumb": "Brotkrümelnavigation",
-   "ctaTitle": "Litenly für iPhone und HarmonyOS",
+   "ctaTitle": "Litenly für iPhone, iPad und HarmonyOS",
    "ctaText": "Fotos komprimieren mit Größenlimit in KB oder MB. Deine Dateien werden nicht hochgeladen.",
    "platformTitle": "Unter HarmonyOS",
    "platform": {
@@ -38,14 +38,14 @@
    }
   },
   "directory": {
-   "title": "Anleitungen für iPhone und HarmonyOS | Litenly",
-   "description": "Schritt-für-Schritt-Anleitungen, um Fotos, Videos und PDFs mit Litenly auf iPhone und HarmonyOS zu verkleinern.",
+   "title": "Anleitungen für iPhone, iPad und HarmonyOS | Litenly",
+   "description": "Schritt-für-Schritt-Anleitungen, um Fotos, Videos und PDFs mit Litenly auf iPhone, iPad und HarmonyOS zu verkleinern.",
    "h1": "Anleitungen",
    "intro": "So verkleinerst du ein Foto, Video oder PDF, Aufgabe für Aufgabe."
   },
   "landing": {
-   "title": "Litenly: Dateien auf iPhone und HarmonyOS komprimieren",
-   "description": "Litenly verkleinert Fotos, Videos und PDFs auf iPhone und HarmonyOS auf die gewählte Größe in KB oder MB. Nichts wird hochgeladen.",
+   "title": "Litenly: Dateien auf iPhone, iPad und HarmonyOS komprimieren",
+   "description": "Litenly verkleinert Fotos, Videos und PDFs auf iPhone, iPad und HarmonyOS auf die gewählte Größe in KB oder MB. Nichts wird hochgeladen.",
    "h1": "Fotos, Videos und PDFs auf deinem Gerät verkleinern",
    "intro": "Anleitungen für jedes Größenlimit und jeden Dateityp, mit den Schritten in der App.",
    "points": [

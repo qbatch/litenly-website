@@ -17,8 +17,8 @@ const { show, pick } = forPlatform(os);
 <section class="hero">
   <Container class="grid">
     <div class="copy">
-      <p class="pill">Photo, video and PDF compressor for {pick('iPhone and HarmonyOS', 'iPhone', 'HarmonyOS')}</p>
-      <h1>{pick('Lighter files.', 'Lighter files on iPhone.', 'Lighter files on HarmonyOS.')}<br /><span>Simpler life.</span></h1>
+      <p class="pill">Photo, video and PDF compressor for {pick('iPhone, iPad and HarmonyOS', 'iPhone and iPad', 'HarmonyOS')}</p>
+      <h1>{pick('Lighter files.', 'Lighter files on iPhone and iPad.', 'Lighter files on HarmonyOS.')}<br /><span>Simpler life.</span></h1>
       <p class="lead">Litenly makes photos, videos and PDFs smaller right on your device. Set a size limit, check the result, then save it.</p>
       {!os && <PlatformSwitch />}
       <div class="actions">
@@ -28,7 +28,7 @@ const { show, pick } = forPlatform(os);
       <ul class="facts">
         <li><Icon name="check" size={18} /> Compresses on your device</li>
         <li><Icon name="check" size={18} /> Photos, videos and PDFs</li>
-        {show('ios') && <li data-os="ios"><Icon name="check" size={18} /> iOS 17 or later</li>}
+        {show('ios') && <li data-os="ios"><Icon name="check" size={18} /> iOS or iPadOS 17 or later</li>}
         {show('harmony') && <li data-os="harmony"><Icon name="check" size={18} /> HarmonyOS phones and tablets</li>}
       </ul>
     </div>

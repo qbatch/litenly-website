@@ -8,7 +8,7 @@ export const appJsonLd = (lang: Lang, description: string) => ({
   '@context': 'https://schema.org',
   '@type': 'MobileApplication',
   name: app.fullName,
-  operatingSystem: 'iOS 17 or later',
+  operatingSystem: 'iOS 17 or later, iPadOS 17 or later',
   applicationCategory: 'UtilitiesApplication',
   inLanguage: lang,
   description,
