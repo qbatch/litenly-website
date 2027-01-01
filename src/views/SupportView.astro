@@ -1,0 +1,197 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import Container from '../components/Container.astro';
+import PageHeader from '../components/PageHeader.astro';
+import FAQ, { type Question } from '../components/FAQ.astro';
+import { site, withBase } from '../data/site';
+import { forPlatform, pagePaths, type PlatformId } from '../data/platforms';
+interface Props { os?: PlatformId }
+const { os } = Astro.props;
+const { show, pick } = forPlatform(os);
+const pages = pagePaths(os);
+
+const topics = [
+  { href: '#getting-started', label: 'Getting started' },
+  ...(os ? [] : [{ href: '#harmonyos', label: 'HarmonyOS' }]),
+  { href: '#video-guide', label: 'Video' },
+  { href: '#pdf-guide', label: 'PDF' },
+  { href: '#smart-gallery-guide', label: 'Smart Gallery' },
+  { href: '#contact', label: 'Contact' },
+  { href: '#troubleshooting', label: 'Troubleshooting' },
+  { href: '#faq', label: 'FAQ' },
+];
+
+const troubleshooting: Question[] = [
+  { q: 'The size limit could not be met', a: 'For a photo, a size limit does not lower resolution on its own. Raise the limit, or choose smaller dimensions or another format.' },
+  { q: 'My PDF could not be made smaller', a: 'Some files cannot be made smaller. Quality and maximum size options appear only when they change the result.' },
+  { q: 'My PDF will not open', a: 'Password-protected and damaged files are not supported, and a document can have at most 300 pages.' },
+  { q: 'I cannot select text in my compressed PDF', a: 'Scanned documents, and documents a rewrite cannot shrink, are turned into page pictures. Their text is not selectable. Keep the original if you need it.' },
+  { q: 'There is no option to delete my original', a: pick('On iPhone, delete options appear for photos chosen from your photo library; a photo opened from Files has none. On HarmonyOS, Litenly never changes or deletes originals.', 'Delete options appear for photos chosen from your photo library; a photo opened from Files has none.', 'There is none. Litenly never changes or deletes originals.') },
+  { q: 'My result was not saved to Photos', a: pick('On iPhone, check Litenly’s Photos access in the iOS Settings app. On HarmonyOS, saving to your photos asks you to confirm in a system dialog; if you decline, nothing is saved.', 'Check Litenly’s Photos access in the iOS Settings app.', 'Saving to your photos asks you to confirm in a system dialog; if you decline, nothing is saved.') },
+  ...(show('ios') ? [{ q: pick('A photo stored in iCloud is not processed (iPhone)', 'A photo stored in iCloud is not processed', ''), a: 'The Smart Gallery scan does not download originals that are only in iCloud.' }] : []),
+  { q: 'A reminder or storage alert did not arrive', a: `Check that you turned it on in Litenly and that notifications are allowed for the app in your device’s settings.${pick(' On HarmonyOS the system decides when checks run, so a reminder may not arrive at an exact time.', '', ' The system decides when checks run, so a reminder may not arrive at an exact time.')}` },
+];
+
+const faqs: Question[] = [
+  { q: 'Are my files uploaded anywhere?', a: 'No. Litenly does not upload your files. A screenshot is sent only if you attach it to a support report. If you save or share a result to another app or cloud service, that service handles the copy you send.' },
+  { q: 'Which files can I open?', a: 'JPEG, PNG and HEIC photos, videos, and PDF documents. Pick them from your photos or your files.' },
+  { q: 'Which formats can I export?', a: pick('A photo can be exported as JPEG, PNG or HEIC, and a video as MP4. On HarmonyOS, HEIC is offered only if your device can write it. PDF pages can be exported as JPEG, PNG or HEIC on iPhone, and as a ZIP package of JPEG or PNG pages on HarmonyOS. To make a PDF from several photos, use Images to PDF. On iPhone a single photo can also be saved as a PDF.', 'A photo can be exported as JPEG, PNG or HEIC, and a video as MP4. PDF pages can be exported as JPEG, PNG or HEIC. To make a PDF from several photos, use Images to PDF. A single photo can also be saved as a PDF.', 'A photo can be exported as JPEG, PNG or HEIC, and a video as MP4. HEIC is offered only if your device can write it. PDF pages can be exported as a ZIP package of JPEG or PNG pages. To make a PDF from several photos, use Images to PDF.') },
+  { q: 'Does compressing change my original?', a: pick('On iPhone, the original is removed only if you choose it, for example with Replace original, and approve Apple’s prompt. On HarmonyOS, originals are never changed or deleted.', 'The original is removed only if you choose it, for example with Replace original, and approve Apple’s prompt.', 'No. Originals are never changed or deleted.') },
+  { q: 'Can the result be bigger than the original photo?', a: 'No. The output is never bigger than the original.' },
+  { q: 'What happens to location data and other metadata?', a: pick('On iPhone, Strip metadata is the default for a single photo and removes location with the rest; you can keep supported metadata, and a copy saved back to your photo library keeps the original’s date, location, favourite status and regular albums. On HarmonyOS, smaller photos are made without location and camera details by default. On both, a file you keep as it is retains its metadata, and location metadata is removed from smaller videos.', 'Strip metadata is the default for a single photo and removes location with the rest; you can keep supported metadata, and a copy saved back to your photo library keeps the original’s date, location, favourite status and regular albums. A file you keep as it is retains its metadata, and location metadata is removed from smaller videos.', 'Smaller photos are made without location and camera details by default. A file you keep as it is retains its metadata, and location metadata is removed from smaller videos.') },
+  { q: 'Do compressed PDFs keep everything?', a: 'Rewritten PDFs lose screen reader (accessibility) tags and document metadata. Keep the original if you need them.' },
+  { q: pick('Does Smart Gallery process videos and Live Photos?', 'Does Smart Gallery process videos and Live Photos?', 'Does Smart Gallery process videos?'), a: pick('Smart Gallery handles photos and videos on both platforms, and videos become smaller copies only. On iPhone, a Live Photo can be copied as a still picture and bursts are left out.', 'Smart Gallery handles photos and videos, and videos become smaller copies only. A Live Photo can be copied as a still picture and bursts are left out.', 'Smart Gallery handles photos and videos, and videos become smaller copies only.') },
+  { q: 'Is Litenly free?', a: 'Yes. Every feature is free to use, with no limits on jobs, photos or videos.' },
+  ...(show('ios') ? [{ q: 'Where do deleted photos go?', a: pick('This applies to iPhone only: deleted photos go to Recently Deleted in the Photos app, and nothing is deleted without your confirmation. The HarmonyOS app does not delete photos.', 'Deleted photos go to Recently Deleted in the Photos app, and nothing is deleted without your confirmation.', '') }] : []),
+  { q: 'How do I remove the data Litenly keeps?', a: pick('Open Settings in the app and choose Clear All Data. On iPhone it removes history, scan results, settings, reminders and temporary files; a record of free-plan use from an earlier version can stay in the Keychain. On HarmonyOS it removes history and the copies kept for it, unsent support drafts, appearance, reminders and onboarding. Saved copies and your originals stay on both.', 'Open Settings in the app and choose Clear All Data. It removes history, scan results, settings, reminders and temporary files; a record of free-plan use from an earlier version can stay in the Keychain. Saved copies and your originals stay.', 'Open Settings in the app and choose Clear All Data. It removes history and the copies kept for it, unsent support drafts, appearance, reminders and onboarding. Saved copies and your originals stay.') },
+  { q: 'Which devices are supported?', a: pick('iPhone with iOS 17 or later, and HarmonyOS phones and tablets. The HarmonyOS version is not yet published in AppGallery.', 'iPhone with iOS 17 or later.', 'HarmonyOS phones and tablets. The app is not yet published in AppGallery.') },
+];
+---
+<MainLayout title={pick('Support and FAQ | Litenly', 'iPhone Support and FAQ | Litenly', 'HarmonyOS Support and FAQ | Litenly')} description={`Usage guides, troubleshooting and answers to common questions about compressing photos, videos and PDFs with Litenly on ${pick('iPhone and HarmonyOS', 'iPhone', 'HarmonyOS')}.`} os={os}>
+  <PageHeader title={pick('How can we help?', 'iPhone support', 'HarmonyOS support')}>
+    <p>Guides, fixes and answers for using Litenly on {pick('iPhone and HarmonyOS', 'iPhone', 'HarmonyOS')}.</p>
+  </PageHeader>
+
+  <div class="section">
+    <Container narrow>
+      <nav class="topics" aria-label="Support topics">
+        {topics.map((t) => <a href={t.href}>{t.label}</a>)}
+      </nav>
+
+      <div class="note">
+        <h2>Where to find help</h2>
+        <p>This page is the guide to Litenly: how to use it, what to try when something goes wrong, and answers to common questions.</p>
+        <p>To report a problem, open <strong>Settings</strong> in the app and choose <strong>Help &amp; Support</strong>.</p>
+      </div>
+
+      <section id="getting-started">
+        <h2>Compress a photo</h2>
+        <ol>
+          <li>Tap <strong>Compress Image</strong>, or <strong>Select from Files</strong> for a JPEG, PNG or HEIC file.</li>
+          <li>Set the <strong>Size limit</strong>. A recommended value is already suggested.</li>
+          <li>Optionally choose Gentle, Balanced or Smallest quality, change the dimensions or format, or choose how metadata is handled.</li>
+          {show('ios') && <li>For a library photo, choose <strong>Smaller copy</strong> or <strong>Replace original</strong>.</li>}
+          <li>Tap <strong>Compress image</strong>.</li>
+          <li>Compare the result with the original, then save or share it.</li>
+        </ol>
+        <h3>Saving the result</h3>
+        <ul>
+          <li><strong>Smaller copy</strong> saves a copy to Photos next to your original.</li>
+          {show('ios') && <li><strong>Replace original</strong> {!os && '(iPhone only)'} saves the copy, then Photos asks to delete the original.</li>}
+          {show('ios') && <li>Nothing is deleted without confirmation, and deleted photos go to Recently Deleted.</li>}
+          <li>A photo opened from Files can be saved to Photos or Files, or shared.</li>
+          {os === 'harmony' && <li>Saving to your photos asks you to confirm in a system dialog. Your original is not changed.</li>}
+        </ul>
+      </section>
+
+      {!os && (
+      <section id="harmonyos">
+        <h2>Litenly on HarmonyOS</h2>
+        <p>The steps on this page use the iPhone app’s names. Most are the same on HarmonyOS. The differences:</p>
+        <ul>
+          <li>There is no <strong>Replace original</strong> and nothing is deleted. Litenly saves new copies only.</li>
+          <li>Saving to your photos asks you to confirm in a system dialog. You can also save to your files or share.</li>
+          <li>A full Smart Gallery scan needs permission to read your photos and videos. Choosing items yourself does not.</li>
+          <li>PDF pages turned into images are saved as a ZIP package.</li>
+          <li>The HarmonyOS version is not yet published in AppGallery.</li>
+        </ul>
+      </section>
+      )}
+
+      <section id="video-guide">
+        <h2>Compress a video</h2>
+        <ol>
+          <li>Tap <strong>Compress Video</strong>, or <strong>Select from Files</strong>.</li>
+          <li>Set the <strong>Size limit</strong>. A recommended value is already suggested.</li>
+          <li>Adjust quality, sound or other settings if you need to.</li>
+          <li>Tap <strong>Compress video</strong> and keep the app open while it works.</li>
+          <li>Check the result, then save or share it.</li>
+        </ol>
+        <p>The result is an MP4 no larger than your limit. Location metadata is removed. {show('ios') && `${pick('On iPhone, a', 'A', '')} video already within the limit is copied; HDR becomes standard range, 3D becomes 2D and only the first audio track is kept, and the original of such a copy is never deleted.`}</p>
+      </section>
+
+      <section id="pdf-guide">
+        <h2>Working with PDFs</h2>
+        <h3>Compress a PDF</h3>
+        <ol>
+          <li>Tap <strong>Select from Files</strong> and open the PDF.</li>
+          <li>Keep PDF as the output. Where they change the result, set quality and an optional maximum size.</li>
+          <li>Tap <strong>Compress PDF</strong> and check the result before saving.</li>
+        </ol>
+        <p>Documents with selectable text are rewritten and keep their text where that makes them smaller. Scanned documents, and those a rewrite cannot shrink, are turned into page pictures, so text is then not selectable. Rewritten PDFs lose screen reader (accessibility) tags and document metadata.</p>
+        <h3>Turn PDF pages into images</h3>
+        <ol>
+          <li>Open the PDF and choose {pick('JPEG, PNG or HEIC', 'JPEG, PNG or HEIC', 'JPEG or PNG')} as the output.</li>
+          <li>Choose all pages, or a range such as 1-3, 5.</li>
+          <li>Keep the original page size, or choose another size such as A4 or US Letter. Set quality and an optional size limit.</li>
+          <li>Convert the pages. Each page becomes its own file{pick('; HarmonyOS packs them into a ZIP and offers JPEG or PNG', '', ', packed into a ZIP')}.</li>
+        </ol>
+        <h3>Make a PDF from images</h3>
+        <ol>
+          <li>Tap <strong>Images to PDF</strong> and add up to 30 pictures.</li>
+          <li>Put them in order.</li>
+          <li>Choose Fit image, A4 or US Letter, optional margins, and either a size limit or Best quality.</li>
+          <li>Create the PDF.</li>
+        </ol>
+      </section>
+
+      <section id="smart-gallery-guide">
+        <h2>Using Smart Gallery</h2>
+        <ol>
+          <li>Open <strong>Smart Gallery</strong> and tap <strong>Choose Photos &amp; Videos</strong> or <strong>Scan Full Gallery</strong>. A full scan needs full Photos access.</li>
+          <li>Wait for the scan. It changes nothing.</li>
+          <li>Review the photos and videos, and leave out any you do not want.</li>
+          <li>Choose the quality{show('harmony') && !show('ios') ? '.' : ','} {show('ios') && <Fragment>and {!os && 'on iPhone '}choose <strong>Smaller copy</strong> or <strong>Replace original</strong> for photos.</Fragment>}</li>
+          <li>Tap <strong>Compress Selected</strong> and confirm.</li>
+          <li>{pick('On iPhone, originals are removed only after you review them, confirm, and approve Apple’s own prompt. HarmonyOS never removes them.', 'Originals are removed only after you review them, confirm, and approve Apple’s own prompt.', 'Your originals are never removed.')}</li>
+        </ol>
+        <p>Videos are made into smaller copies only. {show('ios') && 'A Live Photo can be copied as a still picture, and Litenly does not delete its original. Bursts are left out, and the scan does not download originals that are only in iCloud.'}</p>
+      </section>
+
+      <section id="contact">
+        <h2>Report a problem</h2>
+        <ol>
+          <li>Open <strong>Settings</strong>, then <strong>Help &amp; Support</strong>.</li>
+          <li>Choose the option to report a problem, then describe what happened.</li>
+          <li>If it helps, add one screenshot. {pick('On iPhone you can also review and include diagnostics. Both are optional.', 'You can also review and include diagnostics. Both are optional.', 'It is optional.')}</li>
+          <li>Send the report. Replies appear in <strong>My tickets</strong>.</li>
+        </ol>
+        <p>A report also includes the app version and details of your device’s system. See the <a href={withBase(pages.privacy)}>Privacy Policy</a>.</p>
+        {show('ios') && (
+          <Fragment>
+        <h3>{pick('Subscriptions from earlier iPhone versions', 'Subscriptions from earlier versions', '')}</h3>
+        <p>Litenly no longer asks for payment. A Litenly Pro subscription bought in an earlier version keeps renewing until you cancel it in your Apple Account settings. Deleting the app does not cancel it.</p>
+        <p><a href={os ? withBase('/terms/ios/') : site.termsUrl}>{pick('Terms of Use for iPhone (Apple’s standard licence agreement)', 'Terms of Use', '')}</a></p>
+          </Fragment>
+        )}
+      </section>
+
+      <section id="troubleshooting">
+        <h2>Troubleshooting</h2>
+        <FAQ items={troubleshooting} />
+      </section>
+
+      <section id="faq">
+        <h2>Frequently asked questions</h2>
+        <FAQ items={faqs} />
+        <p class="more">Questions about data? Read the <a href={withBase(pages.privacy)}>Privacy Policy</a>.</p>
+      </section>
+    </Container>
+  </div>
+</MainLayout>
+
+<style>
+  .topics { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin-bottom: 2.5rem; }
+  .topics a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 1.1rem; border-radius: 99px; background: var(--surface); border: 1px solid var(--line); font-weight: 650; font-size: 0.925rem; text-decoration: none; color: var(--ink); }
+  .topics a:hover { border-color: var(--accent); color: var(--accent); }
+  .note { background: var(--accent-tint); border-radius: var(--radius); padding: 1.5rem; }
+  .note h2 { font-size: 1.25rem; }
+  .note p:last-child { margin: 0; }
+  section { margin-top: 3.5rem; }
+  section h2 { font-size: clamp(1.5rem, 1.3rem + 0.9vw, 1.9rem); margin-bottom: 1.25rem; }
+  section h3 { margin-top: 1.75rem; }
+  ol, ul { padding-left: 1.35rem; }
+  li { margin-bottom: 0.5rem; }
+  li::marker { color: var(--accent); font-weight: 700; }
+  .more { margin-top: 1.5rem; }
+</style>

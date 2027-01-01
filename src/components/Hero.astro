@@ -9,37 +9,47 @@ import compare from '../assets/screens/compare.png';
 import home from '../assets/screens/home.png';
 import harmonyHome from '../assets/screens/harmony/home.jpg';
 import harmonyResult from '../assets/screens/harmony/result.jpg';
+import { forPlatform, type PlatformId } from '../data/platforms';
+interface Props { os?: PlatformId }
+const { os } = Astro.props;
+const { show, pick } = forPlatform(os);
 ---
 <section class="hero">
   <Container class="grid">
     <div class="copy">
-      <p class="pill">Photo, video and PDF compressor for iPhone and HarmonyOS</p>
-      <h1>Lighter files.<br /><span>Simpler life.</span></h1>
+      <p class="pill">Photo, video and PDF compressor for {pick('iPhone and HarmonyOS', 'iPhone', 'HarmonyOS')}</p>
+      <h1>{pick('Lighter files.', 'Lighter files on iPhone.', 'Lighter files on HarmonyOS.')}<br /><span>Simpler life.</span></h1>
       <p class="lead">Litenly makes photos, videos and PDFs smaller right on your device. Set a size limit, check the result, then save it.</p>
-      <PlatformSwitch />
+      {!os && <PlatformSwitch />}
       <div class="actions">
-        <StoreButtons />
+        <StoreButtons os={os} />
         <Button href="#features" variant="ghost-light">Explore features <Icon name="arrow" size={18} /></Button>
       </div>
       <ul class="facts">
         <li><Icon name="check" size={18} /> Compresses on your device</li>
         <li><Icon name="check" size={18} /> Photos, videos and PDFs</li>
-        <li data-os="ios"><Icon name="check" size={18} /> iOS 17 or later</li>
-        <li data-os="harmony"><Icon name="check" size={18} /> HarmonyOS phones and tablets</li>
+        {show('ios') && <li data-os="ios"><Icon name="check" size={18} /> iOS 17 or later</li>}
+        {show('harmony') && <li data-os="harmony"><Icon name="check" size={18} /> HarmonyOS phones and tablets</li>}
       </ul>
     </div>
+    {show('ios') && (
     <div class="visual" data-os="ios">
       <PhoneFrame src={home} alt="Litenly on iPhone: home screen with Compress Image, Compress Video, Compress PDF, Select from Files, Images to PDF and Smart Gallery" eager class="back" />
       <PhoneFrame src={compare} alt="Litenly on iPhone: result screen showing 68% saved, comparing an original and a compressed photo" eager class="front" />
     </div>
+    )}
+    {show('harmony') && (
     <div class="visual" data-os="harmony">
       <PhoneFrame src={harmonyHome} alt="Litenly on HarmonyOS: home screen with Compress Image, Compress Video, Compress PDF, Select from Files, Images to PDF and Smart Gallery" dark={false} class="back" />
       <PhoneFrame src={harmonyResult} alt="Litenly on HarmonyOS: result screen showing 51% saved, comparing an original and a compressed picture" dark={false} class="front" />
     </div>
+    )}
+    {!os && (
     <div class="visual both">
       <PhoneFrame src={harmonyHome} alt="Litenly on HarmonyOS: home screen" dark={false} class="back" />
       <PhoneFrame src={home} alt="Litenly on iPhone: home screen" class="front" />
     </div>
+    )}
   </Container>
 </section>
 <style>

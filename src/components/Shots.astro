@@ -1,14 +1,15 @@
 ---
 import PhoneFrame from './PhoneFrame.astro';
-import { platforms, type Shot } from '../data/platforms';
-interface Props { ios: Shot; harmony: Shot; eager?: boolean; class?: string }
-const { eager = false, class: className, ...shots } = Astro.props;
+import { forPlatform, platforms, type PlatformId, type Shot } from '../data/platforms';
+interface Props { ios: Shot; harmony: Shot; eager?: boolean; class?: string; os?: PlatformId }
+const { eager = false, class: className, os, ...shots } = Astro.props;
+const { show } = forPlatform(os);
 ---
 <div class:list={['shots', className]}>
-  {platforms.map((p) => (
+  {platforms.filter((p) => show(p.id)).map((p) => (
     <figure data-os={p.id}>
       <PhoneFrame src={shots[p.id].src} alt={shots[p.id].alt} eager={eager} dark={p.id === 'ios'} />
-      <figcaption>{p.label}</figcaption>
+      {!os && <figcaption>{p.label}</figcaption>}
     </figure>
   ))}
 </div>

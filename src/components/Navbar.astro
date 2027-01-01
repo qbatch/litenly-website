@@ -6,8 +6,10 @@ import Icon from './Icon.astro';
 import { site, withBase } from '../data/site';
 import { ui, directoryPath, landingPath } from '../guides/guides';
 import type { Lang } from '../guides/i18n';
-interface Props { lang?: Lang }
-const { lang = 'en' } = Astro.props;
+import { pagePaths, type PlatformId } from '../data/platforms';
+interface Props { lang?: Lang; os?: PlatformId }
+const { lang = 'en', os } = Astro.props;
+const pages = pagePaths(os);
 const t = ui(lang).nav;
 // Homepage sections, named in each guide language.
 const sections = {
@@ -19,20 +21,21 @@ const sections = {
   ko: ['기능', '사용 방법', 'FAQ'],
 }[lang];
 const navLinks = [
-  { href: withBase(landingPath(lang)), label: t.home },
-  { href: withBase('/#features'), label: sections[0] },
-  { href: withBase('/#how-it-works'), label: sections[1] },
-  { href: withBase('/support/#faq'), label: sections[2] },
-  { href: withBase(directoryPath(lang)), label: t.guides },
+  { href: withBase(os ? pages.home : landingPath(lang)), label: t.home },
+  { href: withBase(`${pages.home}#features`), label: sections[0] },
+  { href: withBase(`${pages.home}#how-it-works`), label: sections[1] },
+  { href: withBase(`${pages.support}#faq`), label: sections[2] },
+  // Guides cover both apps, so a platform page does not link to them.
+  ...(os ? [] : [{ href: withBase(directoryPath(lang)), label: t.guides }]),
   ...(site.paywall ? [{ href: withBase('/#pro'), label: t.pricing }] : []),
-  { href: withBase('/support/'), label: t.support },
+  { href: withBase(pages.support), label: t.support },
 ];
 const path = Astro.url.pathname.replace(/\/$/, '');
-const cta = { href: withBase('/#download'), label: t.download };
+const cta = { href: withBase(`${pages.home}#download`), label: t.download };
 ---
 <header class="header">
   <Container class="bar">
-    <Logo />
+    <Logo href={pages.home} />
     <div class="end">
     <nav class="desktop" aria-label="Main">
       {navLinks.map((l) => <a href={l.href} aria-current={(l.href.replace(/\/$/, '') === path || (l.href.endsWith('guides/') && path.startsWith(l.href.replace(/\/$/, '')))) ? 'page' : undefined}>{l.label}</a>)}

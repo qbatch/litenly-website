@@ -1,0 +1,6 @@
+---
+import SupportView from '../../views/SupportView.astro';
+import { platforms } from '../../data/platforms';
+export const getStaticPaths = () => platforms.map((p) => ({ params: { platform: p.slug }, props: { os: p.id } }));
+---
+<SupportView os={Astro.props.os} />

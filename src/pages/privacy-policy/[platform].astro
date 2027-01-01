@@ -1,0 +1,6 @@
+---
+import PrivacyView from '../../views/PrivacyView.astro';
+import { platforms } from '../../data/platforms';
+export const getStaticPaths = () => platforms.map((p) => ({ params: { platform: p.slug }, props: { os: p.id } }));
+---
+<PrivacyView os={Astro.props.os} />

@@ -1,10 +1,11 @@
 ---
 import Button from './Button.astro';
-import { platforms } from '../data/platforms';
-interface Props { variant?: 'primary' | 'light'; label?: string }
-const { variant = 'light', label } = Astro.props;
+import { forPlatform, platforms, type PlatformId } from '../data/platforms';
+interface Props { variant?: 'primary' | 'light'; label?: string; os?: PlatformId }
+const { variant = 'light', label, os } = Astro.props;
+const { show } = forPlatform(os);
 ---
-{platforms.map((p) => (
+{platforms.filter((p) => show(p.id)).map((p) => (
   <span data-os={p.id}>
     {p.storeUrl
       ? <Button href={p.storeUrl} variant={variant}>{label ?? p.storeLabel}</Button>

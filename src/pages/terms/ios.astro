@@ -1,0 +1,22 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Container from '../../components/Container.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { pagePaths } from '../../data/platforms';
+import { site, withBase } from '../../data/site';
+const pages = pagePaths('ios');
+---
+<MainLayout title="Terms of Use for iPhone | Litenly" description="The terms that apply to Litenly on iPhone: Apple’s standard licence agreement, and notes on subscriptions from earlier versions." os="ios">
+  <PageHeader title="Terms of Use for iPhone">
+    <p>{site.fullName}</p>
+  </PageHeader>
+  <div class="section">
+    <Container narrow>
+      <h2>Licence agreement</h2>
+      <p>Litenly on iPhone is licensed under <a href={site.termsUrl}>Apple’s standard licence agreement (EULA)</a>.</p>
+      <h2>Subscriptions from earlier versions</h2>
+      <p>Litenly no longer asks for payment. A Litenly Pro subscription bought in an earlier version keeps renewing until you cancel it in your Apple Account settings. Deleting the app does not cancel it.</p>
+      <p>See also the <a href={withBase(pages.privacy)}>Privacy Policy</a> and <a href={withBase(pages.support)}>Support</a>.</p>
+    </Container>
+  </div>
+</MainLayout>

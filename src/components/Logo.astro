@@ -2,10 +2,10 @@
 import { Image } from 'astro:assets';
 import mark from '../assets/litenly-mark.png';
 import { site, withBase } from '../data/site';
-interface Props { size?: number }
-const { size = 36 } = Astro.props;
+interface Props { size?: number; href?: string }
+const { size = 36, href = '/' } = Astro.props;
 ---
-<a class="logo" href={withBase('/')}>
+<a class="logo" href={withBase(href)}>
   <Image src={mark} alt="" width={size} height={size} densities={[1, 2, 3]} loading="eager" />
   <span>{site.name}</span>
 </a>
