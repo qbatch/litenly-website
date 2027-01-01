@@ -24,8 +24,8 @@ export const pagePaths = (os?: PlatformId) => {
     home: slug ? `/${slug}/` : '/',
     support: under('/support/'),
     privacy: under('/privacy-policy/'),
-    // Only the iPhone app has terms (Apple's standard licence agreement).
-    terms: os === 'ios' ? '/terms/ios/' : undefined,
+    // No combined terms page: the two apps are licensed differently.
+    terms: slug ? `/terms/${slug}/` : undefined,
   };
 };
 
